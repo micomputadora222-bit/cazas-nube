@@ -3,14 +3,16 @@
 Dos rutinas (scheduled tasks de Claude Code en la nube), una por sesión. Corren solas 2 veces por día
 y escriben en este repo. Zona horaria del dueño: **America/Guatemala (UTC-6)**.
 
-| sesión | id de la rutina | cron (UTC) | hora local (Guatemala) | modelo |
-|--------|-----------------|------------|------------------------|--------|
-| BR  | _pendiente_ | `30 0,12 * * *` | 06:30 y 18:30 | claude-sonnet-5-5 |
-| ES  | _pendiente_ | `35 0,12 * * *` | 06:30 y 18:30 (+5 min) | claude-sonnet-5-5 |
+| sesión | id de la rutina | cron | hora local (Guatemala) | modelo |
+|--------|-----------------|------|------------------------|--------|
+| BR  | `trig_01DthtsDXikXo5DehvDfRPtW` | `CRON_TZ=America/Guatemala 30 6,18 * * *` | 06:30 y 18:30 | claude-sonnet-5-5 |
+| ES  | `trig_01TqnNNuA19EajJUP13fjxeD` | `CRON_TZ=America/Guatemala 35 6,18 * * *` | 06:30 y 18:30 (+5 min) | claude-sonnet-5-5 |
 
-> **Estado:** las rutinas todavía no están creadas. Falta un paso único: crear un **entorno de nube**
-> (environment) en claude.ai/code y pegar su id `env_…`. Con ese id, las dos rutinas se crean al instante
-> y esta tabla se completa con los `trig_…`.
+> **Estado: ACTIVAS en la nube desde 2026-12-21.** Entorno `cazarsiempre`
+> (`env_01RJmuPSfmdUpUcz7edmMabL`). Corren solas aunque la compu esté apagada. Conectores que el servidor
+> adjuntó: Facebook_MCP (Meta Ads), Claude_Docs, Claude_Code_Remote. Panel:
+> https://claude.ai/code/routines/trig_01DthtsDXikXo5DehvDfRPtW (BR) ·
+> https://claude.ai/code/routines/trig_01TqnNNuA19EajJUP13fjxeD (ES).
 
 ## Cómo se crea el entorno (una sola vez)
 1. Entrar a **https://claude.ai/code**
