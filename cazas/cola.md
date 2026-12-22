@@ -106,4 +106,5 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | ES | A huella (Mar=C pero no hay operadores/agenda: cola vacía → A) | — | en curso | en curso | — |
 | | | | | | | |
