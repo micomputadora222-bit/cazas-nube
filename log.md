@@ -1,2 +1,3 @@
 # Log
 ## [2026-12-21] caza | Programa de caza en la nube instalado desde el kit — nichos excluidos: recetarios, neurokits, actividades-adultos-mayores, manualidades, relaciones, religion, obra-y-taller, literatura, relojes, ciclismo, artesania-diy, crochet, reparacion-electrodomesticos, community-manager-social-media, musica, juegos-de-mesa-y-rol, misterio
+## [2026-12-22] caza-auto | ES huella (sin nodo; cola vacía) → 0 candidatos a bandeja

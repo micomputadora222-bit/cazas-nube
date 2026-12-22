@@ -28,6 +28,13 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-22: nada que pase la vara; se barrió acceso inmediato PDF, guía PDF paso a paso, plantillas editables pack, te lo envío WhatsApp PDF, plantillas Excel kit, hotmart método, planner imprimible PDF.
+
+**Señales del día ES**
+- Obrakit (Kit Contable Chile/Guatemala, plantillas Excel): cohorte 7/15, operador vivo, a 3 de la vara; misma familia con Kit Contable México y Kit RR.HH. Chile (0 de cohorte, ads de ≤2,5 días) → re-medir en ~1 semana.
+- Aprendia y Aprende con Guías Profesionales (MX, PDF «consulta visual» multitema): 50+ ads cada una pero todos nacidos en las últimas 24 h, cohorte 0; posible reciclaje de creativos, parte cae en obra-y-taller (excluido).
+- Finanzas Claras (BO, pack de plantillas por WhatsApp): 20 ads de ≤1 día, nombre de persona → marca personal probable, no pasa el gate.
+
 ---
 
 ## Revisiones

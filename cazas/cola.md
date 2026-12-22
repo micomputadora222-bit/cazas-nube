@@ -52,6 +52,9 @@ los nichos que emergen.
 | musica | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
 | juegos-de-mesa-y-rol | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
 | misterio | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
+| contabilidad-kits-excel-por-pais | — | ES | superficial | 2026-12-22: 2 keywords; Obrakit 7/15 (CL/GT), Kit Contable México y Kit RR.HH. Chile 0 cohorte | perforar: `kit contable`, `planillas Excel`, `plantillas RRHH`, por país |
+| consulta-visual-pdf-multitema | — | ES | virgen | 2026-12-22: apareció por huella (Aprendia / Guias Profesionales, MX, volumen 50+ ads nacidos hoy) | re-medir en 7 días: ¿sobreviven? |
+| finanzas-deudas-plantillas-wa | — | ES | virgen | 2026-12-22: apareció por huella (Valdivia BO, WA «PACK») | marca personal probable; perforar `deudas plantilla` |
 
 ---
 
@@ -73,6 +76,8 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | `ad_creation_time` viejo sin impresiones | ads zombis | abrir el snapshot: «isn't in the Ad Library / no impressions» no cuenta |
 | follow ads («Visit Instagram profile») | infl an la longevidad | la longevidad se lee **sobre el ad que vende** |
 | `limit: 50` que devuelve 50 ads de hoy | cohorte truncada | reportar como piso, repetir con `page_ids` + `countries` |
+| `hotmart método` (ES) | marcas personales y clases gratuitas | entregable + tema |
+| `planner imprimible PDF` (ES) | casi vacío (est. 9) | `agenda 2027`, `planner 2027` |
 | snapshot sin espera | `get_page_text` devuelve solo el encabezado | `wait` 4 s antes de leer |
 | landing de operador 🇧🇷 | geo-redirige por idioma | el precio del mercado cazado se mira desde el checkout |
 | página que devuelve **0 con `ALL`** | no está pausada: ya no existe | anotarla como desaparecida |
@@ -106,5 +111,5 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-22 | ES | A huella (Mar=C pero no hay operadores/agenda: cola vacía → A) | — | en curso | en curso | — |
+| 2026-12-22 | ES | A huella (Mar=C sin operadores/agenda → A) | — | 7 huellas × 9 países; 5 page_ids contados | 0 tarjetas; Obrakit 7/15 (señal) | nodos nuevos abajo |
 | | | | | | | |
