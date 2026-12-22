@@ -55,6 +55,9 @@ los nichos que emergen.
 | contabilidad-kits-excel-por-pais | — | ES | superficial | 2026-12-22: 2 keywords; Obrakit 7/15 (CL/GT), Kit Contable México y Kit RR.HH. Chile 0 cohorte | perforar: `kit contable`, `planillas Excel`, `plantillas RRHH`, por país |
 | consulta-visual-pdf-multitema | — | ES | virgen | 2026-12-22: apareció por huella (Aprendia / Guias Profesionales, MX, volumen 50+ ads nacidos hoy) | re-medir en 7 días: ¿sobreviven? |
 | finanzas-deudas-plantillas-wa | — | ES | virgen | 2026-12-22: apareció por huella (Valdivia BO, WA «PACK») | marca personal probable; perforar `deudas plantilla` |
+| docs-gestao-escolar | — | BR | superficial | 2026-12-22: Coordenação Pronta 11+/73, Coordenação em Dia 14/30; Resumoverso, Juliana Prado, Marina Educadora sin cohorte aún (apareció por huella `documentos editáveis`) | perforar: `plano de gestão`, `PDDE`, `conselho de classe`, `planner coordenação`; luego ES/MX/AR (planeación docente) |
+| pdf-visual-R$3,90-multisku (MZ Materiais) | — | BR | virgen | 2026-12-22: page_id 844848748719291 14/20, repartido en 3-4 SKUs (MTC, dietas, NRs) | modo C: seguir como operador |
+| mapas-mentais-concursos | — | BR | virgen | 2026-12-22: apareció por huella `mapas mentais`; todo < 3 días | re-medir 2026-12-29 |
 
 ---
 
@@ -72,6 +75,8 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | keywords amplias en nichos de churn | solo devuelven las últimas 48 h | **angosto para ver la cola** |
 | frases largas en `search_terms` | el matcher es **AND por token** | pares de palabras |
 | huellas anchas en 🇧🇷 (`acesso imediato`, `apostila`, `kiwify`, precios) | decenas de miles de ads, los 50 primeros son de hoy: sirven para leer nombres de página, no para medir | barrer → anotar ~30 páginas → contar cada una con `page_ids` + `countries`; rinden `guia prático pdf`, `planilha pronta`, `ebook completo`, `material digital` |
+| `guia prático pdf` en 🇧🇷 | trae guías de hoy, cohortes vacías | `documentos editáveis`, `planilha pronta` revelan verticales de «documentos prontos» |
+| página BR con > 50 ads | la API ordena por creación desc y corta en 50: la cola vieja no se ve | `page_ids` + `search_terms` angosto (ej. `PDDE`, `direção pronta`) |
 | bloque `es` sin BO / EC / GT | subcuenta a los operadores andinos | `countries: ["MX","CO","AR","PE","CL","BO","EC","GT","ES"]` |
 | `ad_creation_time` viejo sin impresiones | ads zombis | abrir el snapshot: «isn't in the Ad Library / no impressions» no cuenta |
 | follow ads («Visit Instagram profile») | infl an la longevidad | la longevidad se lee **sobre el ad que vende** |
