@@ -7,11 +7,12 @@ y escriben en este repo. Zona horaria del dueño: **America/Guatemala (UTC-6)**.
 |--------|-----------------|------|------------------------|--------|
 | BR  | `trig_01DthtsDXikXo5DehvDfRPtW` | `CRON_TZ=America/Guatemala 30 6,18 * * *` | 06:30 y 18:30 | claude-sonnet-5-5 |
 | ES  | `trig_01TqnNNuA19EajJUP13fjxeD` | `CRON_TZ=America/Guatemala 35 6,18 * * *` | 06:30 y 18:30 (+5 min) | claude-sonnet-5-5 |
-| EU  | `trig_0199PWwWPxCa9LmhJFxha4cY` | `CRON_TZ=America/Guatemala 40 6,18 * * *` | 06:40 y 18:40 (+10 min) | claude-sonnet-5-5 |
+| EU  | `trig_0199PWwWPxCa9LmhJFxha4cY` | `CRON_TZ=America/Guatemala 40 6 * * *` | 06:40 (1×/día) | claude-sonnet-5-5 |
 
-> **Sesión EU (creada 2026-12-23):** caza como **fuente** Italia (IT), Francia (FR), Rumania (RO), Israel (IL)
-> y Hong Kong (HK), **un país por corrida** rotando por día (ver `cazas/nube/prompts/eu.md` y la tabla de
-> rotación de `cazas/cola.md`). Mismo entorno y conectores que BR/ES.
+> **Sesión EU (creada 2026-12-23):** caza **SOLO como fuente** (no es destino de venta) Italia (IT), Francia (FR),
+> Rumania (RO), Israel (IL) y Hong Kong (HK), **un país por día** rotando (ver `cazas/nube/prompts/eu.md` y la tabla
+> de rotación de `cazas/cola.md`). Corre **1 vez por día** (06:40) para gastar menos que BR/ES. Mismo entorno y
+> conectores que BR/ES.
 
 > **Estado: ACTIVAS en la nube desde 2026-12-21.** Entorno `cazarsiempre`
 > (`env_01RJmuPSfmdUpUcz7edmMabL`). Corren solas aunque la compu esté apagada. Conectores que el servidor

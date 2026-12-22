@@ -123,7 +123,7 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 | Sáb | C agenda | A huella | re-medición / país más cerca de la vara |
 | Dom | lint de la cola | lint de la cola | lint de la cola |
 
-> EU caza **un país por corrida** (el del día); la corrida de la tarde toma el siguiente país de la lista que no se tocó hoy. Keywords en el idioma nativo de cada país (ver `cazas/nube/prompts/eu.md`).
+> EU caza **un país por día** (el del día) y corre **1 sola corrida por día** (06:40). Es solo fuente: Italia/Francia/Rumania/Israel/Hong Kong no son destino de venta. Keywords en el idioma nativo de cada país (ver `cazas/nube/prompts/eu.md`).
 
 ## Bitácora de la cola
 
