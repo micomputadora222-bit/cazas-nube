@@ -26,6 +26,28 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Biblioteca de «100 mapas/guías visuales» en PDF multi-tema — Mapas Visuais & ilustrados 🇧🇷 · `pdf-visual-R$3,90-multisku` · 2026-12-22 (tarde) · sesión BR
+- **Qué es:** fábrica de PDFs ilustrados «+100 mapas/guías» a ticket bajo en muchos temas profesionales y de estudio (concursos, fisioterapia, análisis clínicos, instrumentación, refrigeración, etiqueta). Precio no verificado (referencia de la vertical: R$ 19,90 por 36 mapas).
+- **Por qué es ganador:** cohorte ≥ 9 verificada en los 50 ads visibles y la API oculta 45 más viejos → piso inferido ~54 / 95 activos · ad más viejo ~54 días · ads nacidos en las últimas 24 h (operador vivo, ≥ 8 fechas de creación) · marca de producto, sin cara.
+- **Qué hacer:** modelar el formato «biblioteca visual de 100 mapas por tema» en nichos profesionales no excluidos · destino sugerido: México (estudiantes de salud, concursos) y España (oposiciones); Argentina tercera · ángulo: «todo el temario en mapas, en el celular».
+- **Ads Library:** [Mapas Visuais & ilustrados](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1316538911539485)
+- **Landing:** no verificada desde la nube: verificar en la PC antes de decidir (qué SKU empuja los ads «⭐ 4.8/5» no se ve por API). Parte de los SKU (runas/bruxas) cae en nichos excluidos: ignorarlos.
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-22-br-perforar-pdf-visual-multisku-tarde.md`.
+
+### 🎯 PDF visual a R$ 3,90 (MTC, nutrición, NRs) — MZ Materiais 🇧🇷 · `pdf-visual-R$3,90-multisku` · 2026-12-22 (tarde) · sesión BR
+- **Qué es:** PDFs ilustrados de 40-70 páginas a R$ 3,90 (11,99 el pack de 38 NRs): mapas de MTC, prescripción de dietas, micronutrientes, botánica.
+- **Por qué es ganador:** cohorte 12 / 24 a nivel de página (repartida en 2 SKU: dieta ≥ 7, NRs ≥ 5; ayer 14 / 20: baja) · NRs ~25 días y dieta ~9 días · 12 ads nuevos en 48 h (operador vivo). Justo sobre la vara.
+- **Qué hacer:** usarlo como molde de ticket ancla ~US$ 1 para validar tema: «páginas ilustradas de MTC / nutrición» · destino sugerido: México y España.
+- **Ads Library:** [MZ Materiais](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=844848748719291)
+- **Landing:** no verificada desde la nube. La página alterna el nombre «Fernanda Ribeiro» ↔ «MZ Materiais»; los creativos son de producto, sin cara.
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-22-br-perforar-pdf-visual-multisku-tarde.md`.
+
+**Señales del día BR (2026-12-22, tarde)**
+- Danilo Santos (1182794948231012): «20 Mapas Visuais de SketchUp», 4 ads de 4-12 días, nombre de persona → marca personal probable, sin cohorte.
+- Mapeia Estudos, Mapa das unhas, Ficando bonita (mapas mentais / mapas visuais, 1 ad cada una): sin cohorte.
+
 ### 🎯 Kit de documentos prontos para dirección/coordinación escolar — Coordenação Pronta + Coordenação em Dia 🇧🇷 · `docs-gestao-escolar` · 2026-12-22 · sesión BR
 - **Qué es:** kit digital (PDF/Word/planilha) de 100-220 documentos listos para directoras y coordinadoras de escuela: plan de gestión, prestación de cuentas PDDE, actas, conselho de classe, planner 2027, «falas prontas» para conversaciones difíciles. Precio no verificado (referencia de la vertical: desde R$ 19,90).
 - **Por qué es ganador:** Coordenação Pronta ≥ 11 ads con 7+ días / 73 activos (piso) · Coordenação em Dia 14 / 30 · el ad más viejo de ambas ~30 días y ads nuevos de las últimas 48 h (operador vivo) · 5 operadores con el mismo molde (Resumoverso, Juliana Prado y Marina Educadora lanzaron esta semana) · pico de demanda: arranque del año escolar 2027.

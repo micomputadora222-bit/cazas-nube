@@ -56,7 +56,7 @@ los nichos que emergen.
 | consulta-visual-pdf-multitema | — | ES | virgen | 2026-12-22: apareció por huella (Aprendia / Guias Profesionales, MX, volumen 50+ ads nacidos hoy) | re-medir en 7 días: ¿sobreviven? |
 | finanzas-deudas-plantillas-wa | — | ES | virgen | 2026-12-22: apareció por huella (Valdivia BO, WA «PACK») | marca personal probable; perforar `deudas plantilla` |
 | docs-gestao-escolar | — | BR | superficial | 2026-12-22: Coordenação Pronta 11+/73, Coordenação em Dia 14/30; Resumoverso, Juliana Prado, Marina Educadora sin cohorte aún (apareció por huella `documentos editáveis`) | perforar: `plano de gestão`, `PDDE`, `conselho de classe`, `planner coordenação`; luego ES/MX/AR (planeación docente) |
-| pdf-visual-R$3,90-multisku (MZ Materiais) | — | BR | virgen | 2026-12-22: page_id 844848748719291 14/20, repartido en 3-4 SKUs (MTC, dietas, NRs) | modo C: seguir como operador |
+| pdf-visual-R$3,90-multisku (MZ Materiais) | — | BR | superficial | 2026-12-22 tarde: MZ 12/24 (2 SKU); nuevo operador Mapas Visuais & ilustrados (1316538911539485) ≥54/95, multi-tema «100 mapas» | perforar con `search_terms` angostos + page_id (cola vieja >50); medir destino ES/MX |
 | mapas-mentais-concursos | — | BR | virgen | 2026-12-22: apareció por huella `mapas mentais`; todo < 3 días | re-medir 2026-12-29 |
 
 ---
@@ -76,6 +76,7 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | frases largas en `search_terms` | el matcher es **AND por token** | pares de palabras |
 | huellas anchas en 🇧🇷 (`acesso imediato`, `apostila`, `kiwify`, precios) | decenas de miles de ads, los 50 primeros son de hoy: sirven para leer nombres de página, no para medir | barrer → anotar ~30 páginas → contar cada una con `page_ids` + `countries`; rinden `guia prático pdf`, `planilha pronta`, `ebook completo`, `material digital` |
 | `guia prático pdf` en 🇧🇷 | trae guías de hoy, cohortes vacías | `documentos editáveis`, `planilha pronta` revelan verticales de «documentos prontos» |
+| creativos de fábricas BR con título «⭐ 4.8/5» | el título no dice qué SKU venden | `search_terms` de la oferta + `page_ids` |
 | página BR con > 50 ads | la API ordena por creación desc y corta en 50: la cola vieja no se ve | `page_ids` + `search_terms` angosto (ej. `PDDE`, `direção pronta`) |
 | bloque `es` sin BO / EC / GT | subcuenta a los operadores andinos | `countries: ["MX","CO","AR","PE","CL","BO","EC","GT","ES"]` |
 | `ad_creation_time` viejo sin impresiones | ads zombis | abrir el snapshot: «isn't in the Ad Library / no impressions» no cuenta |
@@ -95,6 +96,8 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 
 | Operador | page_id | País | Por qué se lo sigue |
 |---|---|---|---|
+| Mapas Visuais & ilustrados | 1316538911539485 | BR | fábrica multi-SKU «100 mapas», 95 ads, ~54 d |
+| MZ Materiais / Fernanda Ribeiro | 844848748719291 | BR | PDF R$ 3,90 multi-SKU, 24 ads |
 | | | | |
 
 ## Rotación vigente
@@ -116,7 +119,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-22 (tarde) | BR | B perforar | pdf-visual-R$3,90-multisku (MZ Materiais) | en curso | en curso | — |
+| 2026-12-22 (tarde) | BR | B perforar | pdf-visual-R$3,90-multisku (MZ Materiais) | page_ids MZ + Mapas Visuais; `mapas ilustrados PDF R$ 3,90`, `páginas ilustradas` | 2 tarjetas (Mapas Visuais & ilustrados ≥54/95; MZ 12/24) | pdf-visual: superficial |
 | 2026-12-22 | BR | A huella (cola vacía; martes sería B) | — | guia prático pdf, planilha pronta, documentos editáveis, mapas mentais + 15 page_ids | 1 tarjeta (docs gestão escolar, 2 operadores) | docs-gestao-escolar: superficial |
 | 2026-12-22 | ES | A huella (Mar=C sin operadores/agenda → A) | — | 7 huellas × 9 países; 5 page_ids contados | 0 tarjetas; Obrakit 7/15 (señal) | nodos nuevos abajo |
 | | | | | | | |
