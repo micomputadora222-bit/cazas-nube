@@ -54,7 +54,8 @@ los nichos que emergen.
 | misterio | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
 | contabilidad-kits-excel-por-pais | — | ES | superficial | 2026-12-22: 2 keywords; Obrakit 7/15 (CL/GT), Kit Contable México y Kit RR.HH. Chile 0 cohorte | perforar: `kit contable`, `planillas Excel`, `plantillas RRHH`, por país |
 | consulta-visual-pdf-multitema | — | ES | virgen | 2026-12-22: apareció por huella (Aprendia / Guias Profesionales, MX, volumen 50+ ads nacidos hoy) | re-medir en 7 días: ¿sobreviven? |
-| finanzas-deudas-plantillas-wa | — | ES | virgen | 2026-12-22: apareció por huella (Valdivia BO, WA «PACK») | marca personal probable; perforar `deudas plantilla` |
+| finanzas-deudas-plantillas-wa | — | ES | superficial | 2026-12-22 tarde: 4 keywords + page_ids; Academia Contable 37/47 CO → tarjeta; Mis Finanzas Pro / Cuentas en Orden cohorte 0; Valdivia BO marca personal | perforar `deudas` nativo (`salir de deudas` solo devolvió ruido), `ahorro 2027`, `planilla finanzas personales`; re-medir Mis Finanzas Pro 2026-12-29 |
+| academia-contable-mapas-legales | — | ES | virgen | 2026-12-22 tarde: Academia Contable (CO), mapas Estatuto Tributario / Derecho Administrativo / Penal, ≤ 6 días | re-medir 2026-12-29; candidato modo C |
 | docs-gestao-escolar | — | BR | superficial | 2026-12-22: Coordenação Pronta 11+/73, Coordenação em Dia 14/30; Resumoverso, Juliana Prado, Marina Educadora sin cohorte aún (apareció por huella `documentos editáveis`) | perforar: `plano de gestão`, `PDDE`, `conselho de classe`, `planner coordenação`; luego ES/MX/AR (planeación docente) |
 | pdf-visual-R$3,90-multisku (MZ Materiais) | — | BR | superficial | 2026-12-22 tarde: MZ 12/24 (2 SKU); nuevo operador Mapas Visuais & ilustrados (1316538911539485) ≥54/95, multi-tema «100 mapas» | perforar con `search_terms` angostos + page_id (cola vieja >50); medir destino ES/MX |
 | mapas-mentais-concursos | — | BR | virgen | 2026-12-22: apareció por huella `mapas mentais`; todo < 3 días | re-medir 2026-12-29 |
@@ -82,6 +83,7 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | `ad_creation_time` viejo sin impresiones | ads zombis | abrir el snapshot: «isn't in the Ad Library / no impressions» no cuenta |
 | follow ads («Visit Instagram profile») | infl an la longevidad | la longevidad se lee **sobre el ad que vende** |
 | `limit: 50` que devuelve 50 ads de hoy | cohorte truncada | reportar como piso, repetir con `page_ids` + `countries` |
+| `salir de deudas` (ES) | 3.800+ resultados, short-dramas y financieras (Blinkdrama) | `plantilla finanzas`, `presupuesto plantilla`, page_ids |
 | `hotmart método` (ES) | marcas personales y clases gratuitas | entregable + tema |
 | `planner imprimible PDF` (ES) | casi vacío (est. 9) | `agenda 2027`, `planner 2027` |
 | snapshot sin espera | `get_page_text` devuelve solo el encabezado | `wait` 4 s antes de leer |
@@ -119,7 +121,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-22 (tarde) | ES | B perforar | finanzas-deudas-plantillas-wa | en curso | en curso | — |
+| 2026-12-22 (tarde) | ES | B perforar | finanzas-deudas-plantillas-wa | `plantilla deudas`, `presupuesto plantilla`, `control de gastos excel`, `salir de deudas` + page_ids Academia Contable (CO/MX) y Mis Finanzas Pro | 1 tarjeta (Academia Contable 37/47 CO, plantilla finanzas 2027) | finanzas-deudas-plantillas-wa: superficial |
 | 2026-12-22 (tarde) | BR | B perforar | pdf-visual-R$3,90-multisku (MZ Materiais) | page_ids MZ + Mapas Visuais; `mapas ilustrados PDF R$ 3,90`, `páginas ilustradas` | 2 tarjetas (Mapas Visuais & ilustrados ≥54/95; MZ 12/24) | pdf-visual: superficial |
 | 2026-12-22 | BR | A huella (cola vacía; martes sería B) | — | guia prático pdf, planilha pronta, documentos editáveis, mapas mentais + 15 page_ids | 1 tarjeta (docs gestão escolar, 2 operadores) | docs-gestao-escolar: superficial |
 | 2026-12-22 | ES | A huella (Mar=C sin operadores/agenda → A) | — | 7 huellas × 9 países; 5 page_ids contados | 0 tarjetas; Obrakit 7/15 (señal) | nodos nuevos abajo |

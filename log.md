@@ -3,3 +3,4 @@
 ## [2026-12-22] caza-auto | ES huella (sin nodo; cola vacía) → 0 candidatos a bandeja
 ## [2026-12-22] caza-auto | BR huella (sin nodo; cola vacía) → 1 candidato a bandeja
 ## [2026-12-22] caza-auto | BR B perforar pdf-visual-R$3,90-multisku (tarde) → 2 candidatos a bandeja
+## [2026-12-22] caza-auto | ES B perforar finanzas-deudas-plantillas-wa (tarde) → 1 candidato a bandeja

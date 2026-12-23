@@ -64,6 +64,22 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Plantilla «Mis Finanzas en Orden 2027» — Academia Contable 🇨🇴 · `finanzas-deudas-plantillas-wa` · 2026-12-22 (tarde) · sesión ES
+- **Qué es:** plantilla digital de finanzas personales para 2027 (presupuesto, gastos, ahorro; formato exacto no verificado, probable hoja de cálculo). Precio no verificado; referencia de la vertical en CO: «pago único $35.000 COP» (≈ USD 9, La Plantilleria).
+- **Por qué es ganador:** cohorte **37 / 47 activos en CO** (piso, límite 50) de un solo page_id · el ad más viejo lleva ~21 días y hay oleadas de lanzamiento de 3, 7, 14 y 21 días atrás más ads de las últimas 72 h (operador vivo, ≥ 3 fechas distintas) · página de marca, sin cara de persona · pico de demanda: arranque de 2027.
+- **Qué hacer:** modelar tal cual: plantilla de «orden financiero 2027» a ticket bajo · destino sugerido: México (aguinaldo, deudas, quincenas) y España; Argentina como tercera opción (ajustar a inflación/dólar) · ángulo: «empezá 2027 con tu plata en orden».
+- **Ads Library:** [Academia Contable (CO)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=1118542624667712) · también corre en MX (7 ads).
+- **Landing:** no verificada desde la nube (la API no trae URL ni copy): verificar en la PC embudo y precio antes de decidir. La misma página vende «mapas» de derecho/tributario (otro SKU, ver señales).
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-22-es-B-finanzas-deudas-plantillas-wa-tarde.md`.
+
+**Señales del día ES (tarde)**
+- Academia Contable (1118542624667712) es fábrica multi-SKU: «Mapas del Estatuto Tributario», «Esquema/Guía visual de Derecho Administrativo», «Derecho Penal: un tema, una página», «Más de 100 páginas del DOF… o un mapa» (MX); ninguno con cohorte 7+ aún (más viejos ~5-6 días) → re-medir 2026-12-29; candidato a operador de modo C.
+- Mis Finanzas Pro (930127610190546) y Cuentas en Orden / Dinero Organizado: mismo molde «¿Sientes que el dinero desaparece cada mes?», copy en español, ≥ 50 ads de ≤ 2 días, cohorte 0 → re-medir en 7 días.
+- La Plantilleria (COP, «plantilla de presupuesto, pago único $35.000») y Centavo (MX, «Banquito 2027 en Excel»): ads de < 1 día → re-medir.
+- Reynaldo Valdivia - Finanzas Claras (BO, pack por WhatsApp): nombre de persona, 20+ ads de ≤ 2 días → marca personal, no pasa.
+
+
 ES 2026-12-22: nada que pase la vara; se barrió acceso inmediato PDF, guía PDF paso a paso, plantillas editables pack, te lo envío WhatsApp PDF, plantillas Excel kit, hotmart método, planner imprimible PDF.
 
 **Señales del día ES**
