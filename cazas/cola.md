@@ -59,6 +59,7 @@ los nichos que emergen.
 | docs-gestao-escolar | — | BR | superficial | 2026-12-22: Coordenação Pronta 11+/73, Coordenação em Dia 14/30; Resumoverso, Juliana Prado, Marina Educadora sin cohorte aún (apareció por huella `documentos editáveis`) | perforar: `plano de gestão`, `PDDE`, `conselho de classe`, `planner coordenação`; luego ES/MX/AR (planeación docente) |
 | pdf-visual-R$3,90-multisku (MZ Materiais) | — | BR | superficial | 2026-12-22 tarde: MZ 12/24 (2 SKU); nuevo operador Mapas Visuais & ilustrados (1316538911539485) ≥54/95, multi-tema «100 mapas» | perforar con `search_terms` angostos + page_id (cola vieja >50); medir destino ES/MX |
 | mapas-mentais-concursos | — | BR | virgen | 2026-12-22: apareció por huella `mapas mentais`; todo < 3 días | re-medir 2026-12-29 |
+| docs-profesionales-salud-br | docs-gestao-escolar (mismo molde) | BR | superficial | 2026-12-23: Larissa M 32/63 (odontología); Rafa Souza (contadores/ingenieros) 50+ ads ≤ 5 d, cohorte 0 | perforar: `documentos odontológicos`, `prontuário`, `termo de consentimento`, `laudo pronto`; luego MX/AR; re-medir Rafa Souza 2026-12-29 |
 
 ---
 
@@ -90,6 +91,7 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | landing de operador 🇧🇷 | geo-redirige por idioma | el precio del mercado cazado se mira desde el checkout |
 | página que devuelve **0 con `ALL`** | no está pausada: ya no existe | anotarla como desaparecida |
 | un whale migra de página sin apagar el negocio | contar solo la página madre lo da por muerto | contar también las páginas hermanas de su ficha |
+| `acesso vitalício PDF` en 🇧🇷 | 3.352 resultados, mayoría cursos/persona | sirve para leer nombres de página; `planilha pronta` rinde mejor para verticales de documentos prontos |
 
 ## Operadores a seguir (modo C)
 
@@ -99,6 +101,8 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 | Operador | page_id | País | Por qué se lo sigue |
 |---|---|---|---|
 | Mapas Visuais & ilustrados | 1316538911539485 | BR | fábrica multi-SKU «100 mapas», 95 ads, ~54 d |
+| Larissa M | 100994798301898 | BR | docs odontológicos, 63 ads, ~62 d |
+| Rafa Souza | 754051071116622 | BR | kits de documentos prontos multi-SKU, 50+ ads de ≤ 5 d |
 | MZ Materiais / Fernanda Ribeiro | 844848748719291 | BR | PDF R$ 3,90 multi-SKU, 24 ads |
 | | | | |
 
@@ -122,7 +126,7 @@ la completa al terminar.
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
 | 2026-12-23 | ES | A huella (Mié) | — | en curso | en curso | — |
-| 2026-12-23 | BR | C operadores | Mapas Visuais + MZ Materiais | en curso | en curso | — |
+| 2026-12-23 | BR | C operadores | Mapas Visuais + MZ Materiais (+ huellas `acesso vitalício PDF`, `planilha pronta`) | page_ids MZ, Mapas Visuais, Larissa M, Rafa Souza, Rota da Coordenação, Planilha de Controle Financeiro, Amanda G. Silva | 1 tarjeta (Larissa M, docs odontológicos ≥ 32/63); Mapas Visuais y MZ sin cambios | docs-profesionales-salud-br: superficial |
 | 2026-12-22 (tarde) | ES | B perforar | finanzas-deudas-plantillas-wa | `plantilla deudas`, `presupuesto plantilla`, `control de gastos excel`, `salir de deudas` + page_ids Academia Contable (CO/MX) y Mis Finanzas Pro | 1 tarjeta (Academia Contable 37/47 CO, plantilla finanzas 2027) | finanzas-deudas-plantillas-wa: superficial |
 | 2026-12-22 (tarde) | BR | B perforar | pdf-visual-R$3,90-multisku (MZ Materiais) | page_ids MZ + Mapas Visuais; `mapas ilustrados PDF R$ 3,90`, `páginas ilustradas` | 2 tarjetas (Mapas Visuais & ilustrados ≥54/95; MZ 12/24) | pdf-visual: superficial |
 | 2026-12-22 | BR | A huella (cola vacía; martes sería B) | — | guia prático pdf, planilha pronta, documentos editáveis, mapas mentais + 15 page_ids | 1 tarjeta (docs gestão escolar, 2 operadores) | docs-gestao-escolar: superficial |

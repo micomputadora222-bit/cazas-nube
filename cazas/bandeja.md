@@ -26,6 +26,20 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Kit de 76 documentos odontológicos prontos — Larissa M 🇧🇷 · `docs-profesionales-salud-br` · 2026-12-23 · sesión BR
+- **Qué es:** kit digital editable de ~76 documentos para consultorios odontológicos (consentimientos, presupuestos, indicaciones pós-procedimiento, fichas), «menos de R$ 1,28 cada» ≈ R$ 97 en total (precio derivado del copy, no verificado).
+- **Por qué es ganador:** cohorte ≥ 32 / 63 activos (piso, 50 visibles) de un solo page_id · ad más viejo ~62 días, ≥ 11 fechas de creación y 14 ads nuevos en 48 h (operador vivo) · mismo molde «documentos prontos» que ya valida gestión escolar (otro vertical, mismo formato).
+- **Qué hacer:** modelar «kit de documentos de consultorio» a ticket bajo para profesionales de salud independientes · destino sugerido: México (odontólogos y clínicas) y Argentina; España tercera · ángulo: «no esperes la inspección para tener tus documentos en orden».
+- **Ads Library:** [Larissa M](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=100994798301898)
+- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC embudo, precio real y si hay cara de persona (el nombre de página es de persona; los títulos son de producto).
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-23-br-operadores-mapas-mz.md`.
+
+**Señales del día BR (2026-12-23)**
+- Mapas Visuais & ilustrados: sin cambios (≥ 54/95, ~54 d, ads nacidos hoy) → la tarjeta de ayer sigue vigente. MZ Materiais: cohorte 12/38; pivotó a R$ 3,99 multi-nicho (ortografía, quadros 3D, etc.; la mayoría cae en excluidos).
+- Rafa Souza (754051071116622): kits de documentos para contadores/ingenieros («laudos prontos», «dossiês de IR R$ 10», «Pasta CAC»), 50+ ads pero todos ≤ 5 días, nombre de persona → re-medir 2026-12-29.
+- Rota da Coordenação (1604315689428346): sexto operador de gestión escolar, 9 ads ≤ 3 días, cohorte 0.
+
 ### 🎯 Biblioteca de «100 mapas/guías visuales» en PDF multi-tema — Mapas Visuais & ilustrados 🇧🇷 · `pdf-visual-R$3,90-multisku` · 2026-12-22 (tarde) · sesión BR
 - **Qué es:** fábrica de PDFs ilustrados «+100 mapas/guías» a ticket bajo en muchos temas profesionales y de estudio (concursos, fisioterapia, análisis clínicos, instrumentación, refrigeración, etiqueta). Precio no verificado (referencia de la vertical: R$ 19,90 por 36 mapas).
 - **Por qué es ganador:** cohorte ≥ 9 verificada en los 50 ads visibles y la API oculta 45 más viejos → piso inferido ~54 / 95 activos · ad más viejo ~54 días · ads nacidos en las últimas 24 h (operador vivo, ≥ 8 fechas de creación) · marca de producto, sin cara.
