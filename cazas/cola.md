@@ -58,6 +58,8 @@ los nichos que emergen.
 | academia-contable-mapas-legales | — | ES | virgen | 2026-12-22 tarde: Academia Contable (CO), mapas Estatuto Tributario / Derecho Administrativo / Penal, ≤ 6 días | re-medir 2026-12-29; candidato modo C |
 | docs-gestao-escolar | — | BR | superficial | 2026-12-22: Coordenação Pronta 11+/73, Coordenação em Dia 14/30; Resumoverso, Juliana Prado, Marina Educadora sin cohorte aún (apareció por huella `documentos editáveis`) | perforar: `plano de gestão`, `PDDE`, `conselho de classe`, `planner coordenação`; luego ES/MX/AR (planeación docente) |
 | pdf-visual-R$3,90-multisku (MZ Materiais) | — | BR | superficial | 2026-12-22 tarde: MZ 12/24 (2 SKU); nuevo operador Mapas Visuais & ilustrados (1316538911539485) ≥54/95, multi-tema «100 mapas» | perforar con `search_terms` angostos + page_id (cola vieja >50); medir destino ES/MX |
+| carpetas-docentes-2027-hispano | — | ES | superficial | 2026-12-23: Pequeños Genios (MX) 0/28 (más viejo 6,5 d), Material Educativo (AR) 0/9, Mis Gia (PE) 0/10, marketcri's, Edunova; apareció por huella `agenda 2027` | re-medir Pequeños Genios 2026-12-26; perforar `carpeta del director`, `planeaciones NEM`, `agenda docente`; vínculo con docs-gestao-escolar (BR) |
+| mapas-mentales-multitema-ES | — | ES | virgen | 2026-12-23: NovaDigitals (500 mapas), Aula Digital Pro (+300), Mapasmentales MX (303 inglés), Momentos Mágicos; todo ≤ 3,4 d | re-medir 2026-12-30 |
 | mapas-mentais-concursos | — | BR | virgen | 2026-12-22: apareció por huella `mapas mentais`; todo < 3 días | re-medir 2026-12-29 |
 | docs-profesionales-salud-br | docs-gestao-escolar (mismo molde) | BR | superficial | 2026-12-23: Larissa M 32/63 (odontología); Rafa Souza (contadores/ingenieros) 50+ ads ≤ 5 d, cohorte 0 | perforar: `documentos odontológicos`, `prontuário`, `termo de consentimento`, `laudo pronto`; luego MX/AR; re-medir Rafa Souza 2026-12-29 |
 
@@ -87,6 +89,9 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | `salir de deudas` (ES) | 3.800+ resultados, short-dramas y financieras (Blinkdrama) | `plantilla finanzas`, `presupuesto plantilla`, page_ids |
 | `hotmart método` (ES) | marcas personales y clases gratuitas | entregable + tema |
 | `planner imprimible PDF` (ES) | casi vacío (est. 9) | `agenda 2027`, `planner 2027` |
+| `agenda 2027` (ES) | eventos, autos, bodas dominan los 50 | solo para leer nombres de página; contar con page_ids |
+| `planner 2027` (ES) | calendarios EN de páginas-spam | `planner semanal ilustrado`, page_ids |
+| `guía completa descarga` (ES) | marcas personales y remedios naturales | entregable + tema |
 | snapshot sin espera | `get_page_text` devuelve solo el encabezado | `wait` 4 s antes de leer |
 | landing de operador 🇧🇷 | geo-redirige por idioma | el precio del mercado cazado se mira desde el checkout |
 | página que devuelve **0 con `ALL`** | no está pausada: ya no existe | anotarla como desaparecida |
@@ -125,7 +130,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-23 | ES | A huella (Mié) | — | en curso | en curso | — |
+| 2026-12-23 | ES | A huella (Mié) | — | agenda 2027, planner 2027, pack digital PDF, material digital descarga, mapas mentales PDF, cuadernillo digital, guía completa descarga + 12 page_ids | 0 tarjetas; señales Obrakit (0/17, cruza 7 d mañana), Pequeños Genios 0/28 | nodos nuevos abajo |
 | 2026-12-23 | BR | C operadores | Mapas Visuais + MZ Materiais (+ huellas `acesso vitalício PDF`, `planilha pronta`) | page_ids MZ, Mapas Visuais, Larissa M, Rafa Souza, Rota da Coordenação, Planilha de Controle Financeiro, Amanda G. Silva | 1 tarjeta (Larissa M, docs odontológicos ≥ 32/63); Mapas Visuais y MZ sin cambios | docs-profesionales-salud-br: superficial |
 | 2026-12-22 (tarde) | ES | B perforar | finanzas-deudas-plantillas-wa | `plantilla deudas`, `presupuesto plantilla`, `control de gastos excel`, `salir de deudas` + page_ids Academia Contable (CO/MX) y Mis Finanzas Pro | 1 tarjeta (Academia Contable 37/47 CO, plantilla finanzas 2027) | finanzas-deudas-plantillas-wa: superficial |
 | 2026-12-22 (tarde) | BR | B perforar | pdf-visual-R$3,90-multisku (MZ Materiais) | page_ids MZ + Mapas Visuais; `mapas ilustrados PDF R$ 3,90`, `páginas ilustradas` | 2 tarjetas (Mapas Visuais & ilustrados ≥54/95; MZ 12/24) | pdf-visual: superficial |

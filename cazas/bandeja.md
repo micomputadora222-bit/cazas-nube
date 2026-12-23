@@ -78,6 +78,15 @@ histórico.
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-23: nada que pase la vara; se barrió agenda 2027, planner 2027, pack digital PDF, material digital descarga, mapas mentales PDF, cuadernillo digital, guía completa descarga + 12 page_ids contados (todos con cohorte 0: nada pasa de ~6,5 días).
+
+**Señales del día ES (2026-12-23)**
+- Obrakit (755738174283765): 0 / 17 hoy, pero 8 ads cruzan 7 días entre hoy y mañana (más viejo ≈ 6,5 d) → re-medir 2026-12-25; con Kit Contable México (0/15) y Kit RR.HH. Chile (0/7) sigue siendo la familia más cerca de la vara.
+- Pequeños Genios Imprimibles (1496184110235066, MX, carpetas docentes 2027 / cuadernillos): 28 ads activos, más viejo ≈ 6,5 d, 11 ads «Carpeta del Director 2027» de 3,5–4,5 d → re-medir 2026-12-26; mismo molde que docs-gestao-escolar de BR (destino natural MX/AR).
+- Carpetas/agendas docentes 2027 en bloque hispano (Material Educativo AR 9 ads, Mis Gia Educación PE 10, marketcri's PE, Edunova): todo < 5 días, cohorte 0.
+- Momentos Mágicos (PEN, 50+ ads «OFERTA + BONOS») y Conocimiento para todos (COP): ≤ 2 días, producto no visible por API → re-medir.
+- Mapas mentales ES (NovaDigitals «500 mapas», Aula Digital Pro «+300», Mapasmentales MX «303 de inglés»): ≤ 3,4 d, cohorte 0.
+
 ### 🎯 Plantilla «Mis Finanzas en Orden 2027» — Academia Contable 🇨🇴 · `finanzas-deudas-plantillas-wa` · 2026-12-22 (tarde) · sesión ES
 - **Qué es:** plantilla digital de finanzas personales para 2027 (presupuesto, gastos, ahorro; formato exacto no verificado, probable hoja de cálculo). Precio no verificado; referencia de la vertical en CO: «pago único $35.000 COP» (≈ USD 9, La Plantilleria).
 - **Por qué es ganador:** cohorte **37 / 47 activos en CO** (piso, límite 50) de un solo page_id · el ad más viejo lleva ~21 días y hay oleadas de lanzamiento de 3, 7, 14 y 21 días atrás más ads de las últimas 72 h (operador vivo, ≥ 3 fechas distintas) · página de marca, sin cara de persona · pico de demanda: arranque de 2027.
