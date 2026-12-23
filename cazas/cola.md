@@ -121,6 +121,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | ES | A huella (Mié) | — | en curso | en curso | — |
 | 2026-12-23 | BR | C operadores | Mapas Visuais + MZ Materiais | en curso | en curso | — |
 | 2026-12-22 (tarde) | ES | B perforar | finanzas-deudas-plantillas-wa | `plantilla deudas`, `presupuesto plantilla`, `control de gastos excel`, `salir de deudas` + page_ids Academia Contable (CO/MX) y Mis Finanzas Pro | 1 tarjeta (Academia Contable 37/47 CO, plantilla finanzas 2027) | finanzas-deudas-plantillas-wa: superficial |
 | 2026-12-22 (tarde) | BR | B perforar | pdf-visual-R$3,90-multisku (MZ Materiais) | page_ids MZ + Mapas Visuais; `mapas ilustrados PDF R$ 3,90`, `páginas ilustradas` | 2 tarjetas (Mapas Visuais & ilustrados ≥54/95; MZ 12/24) | pdf-visual: superficial |
