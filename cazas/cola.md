@@ -119,6 +119,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-22 (tarde) | ES | B perforar | finanzas-deudas-plantillas-wa | en curso | en curso | — |
 | 2026-12-22 (tarde) | BR | B perforar | pdf-visual-R$3,90-multisku (MZ Materiais) | page_ids MZ + Mapas Visuais; `mapas ilustrados PDF R$ 3,90`, `páginas ilustradas` | 2 tarjetas (Mapas Visuais & ilustrados ≥54/95; MZ 12/24) | pdf-visual: superficial |
 | 2026-12-22 | BR | A huella (cola vacía; martes sería B) | — | guia prático pdf, planilha pronta, documentos editáveis, mapas mentais + 15 page_ids | 1 tarjeta (docs gestão escolar, 2 operadores) | docs-gestao-escolar: superficial |
 | 2026-12-22 | ES | A huella (Mar=C sin operadores/agenda → A) | — | 7 huellas × 9 países; 5 page_ids contados | 0 tarjetas; Obrakit 7/15 (señal) | nodos nuevos abajo |
