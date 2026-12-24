@@ -26,6 +26,13 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concursos`, `mapas mentais PDF`, `mapas mentais OAB` + 4 page_ids (todo ≤ 6,4 días).
+
+**Señales del día BR (2026-12-23 tarde)**
+- Ana Luíza Medeiros (353994724464976, «Mapa da OAB 2027», mapas mentais OAB): 54 activos, 51 nacidos en las últimas 24 h y 3 de 6,4 días → cruza los 7 días mañana; re-medir 2026-12-25.
+- Vinicius Mota de Jesus (236412786969475, «240 Mapas Mentais para a OAB» + «1.500 Questões INSS»): 14 activos, el más viejo 5,3 d; nombre de persona.
+- Nuevos operadores de mapas mentais ≤ 1 d: Inglês em Mapas Mentais (1668541126337586, R$ 19,90–49,90), Mapas de Yoga (1642605532260307, «300 mapas»), Direito Desenhado (6 ads, OAB).
+
 ### 🎯 Kit de 76 documentos odontológicos prontos — Larissa M 🇧🇷 · `docs-profesionales-salud-br` · 2026-12-23 · sesión BR
 - **Qué es:** kit digital editable de ~76 documentos para consultorios odontológicos (consentimientos, presupuestos, indicaciones pós-procedimiento, fichas), «menos de R$ 1,28 cada» ≈ R$ 97 en total (precio derivado del copy, no verificado).
 - **Por qué es ganador:** cohorte ≥ 32 / 63 activos (piso, 50 visibles) de un solo page_id · ad más viejo ~62 días, ≥ 11 fechas de creación y 14 ads nuevos en 48 h (operador vivo) · mismo molde «documentos prontos» que ya valida gestión escolar (otro vertical, mismo formato).

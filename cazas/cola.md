@@ -60,7 +60,7 @@ los nichos que emergen.
 | pdf-visual-R$3,90-multisku (MZ Materiais) | — | BR | superficial | 2026-12-22 tarde: MZ 12/24 (2 SKU); nuevo operador Mapas Visuais & ilustrados (1316538911539485) ≥54/95, multi-tema «100 mapas» | perforar con `search_terms` angostos + page_id (cola vieja >50); medir destino ES/MX |
 | carpetas-docentes-2027-hispano | — | ES | superficial | 2026-12-23: Pequeños Genios (MX) 0/28 (más viejo 6,5 d), Material Educativo (AR) 0/9, Mis Gia (PE) 0/10, marketcri's, Edunova; apareció por huella `agenda 2027` | re-medir Pequeños Genios 2026-12-26; perforar `carpeta del director`, `planeaciones NEM`, `agenda docente`; vínculo con docs-gestao-escolar (BR) |
 | mapas-mentales-multitema-ES | — | ES | virgen | 2026-12-23: NovaDigitals (500 mapas), Aula Digital Pro (+300), Mapasmentales MX (303 inglés), Momentos Mágicos; todo ≤ 3,4 d | re-medir 2026-12-30 |
-| mapas-mentais-concursos | — | BR | virgen | 2026-12-22: apareció por huella `mapas mentais`; todo < 3 días | re-medir 2026-12-29 |
+| mapas-mentais-concursos | — | BR | superficial | 2026-12-23 tarde: 3 keywords; Ana Luíza Medeiros (OAB 2027) 54 activos, 3 ads de 6,4 d, resto ≤ 1 d; Vinicius Mota de Jesus 240 mapas OAB 14 activos ≤ 1 d (persona); Inglês em Mapas Mentais (5, R$ 19,90) y Mapas de Yoga (300 mapas) nuevos, ≤ 1 d | re-medir Ana Luíza Medeiros 2026-12-25 (page_id 353994724464976); perforar `mapas mentais INSS`, `mapas mentais ENEM`, `mapas mentais enfermagem`, `resumo ilustrado` |
 | docs-profesionales-salud-br | docs-gestao-escolar (mismo molde) | BR | superficial | 2026-12-23: Larissa M 32/63 (odontología); Rafa Souza (contadores/ingenieros) 50+ ads ≤ 5 d, cohorte 0 | perforar: `documentos odontológicos`, `prontuário`, `termo de consentimento`, `laudo pronto`; luego MX/AR; re-medir Rafa Souza 2026-12-29 |
 
 ---
@@ -97,6 +97,7 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | página que devuelve **0 con `ALL`** | no está pausada: ya no existe | anotarla como desaparecida |
 | un whale migra de página sin apagar el negocio | contar solo la página madre lo da por muerto | contar también las páginas hermanas de su ficha |
 | `acesso vitalício PDF` en 🇧🇷 | 3.352 resultados, mayoría cursos/persona | sirve para leer nombres de página; `planilha pronta` rinde mejor para verticales de documentos prontos |
+| `mapas mentais concursos` en 🇧🇷 | dominado por Decorando a Lei Seca (cursos/suscripción) y 1.363 resultados de hoy | `mapas mentais OAB`, `mapas mentais INSS` + page_ids |
 
 ## Operadores a seguir (modo C)
 
@@ -132,7 +133,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-23 (tarde) | BR | B perforar | mapas-mentais-concursos | en curso | — | — |
+| 2026-12-23 (tarde) | BR | B perforar | mapas-mentais-concursos | `mapas mentais concursos`, `mapas mentais PDF`, `mapas mentais OAB` + page_ids Ana Luíza Medeiros, Vinicius Mota de Jesus, Direito Desenhado, Inglês em Mapas Mentais | 0 tarjetas; Ana Luíza Medeiros 54 activos, más viejo 6,4 d (cruza 7 d ~mañana) | mapas-mentais-concursos: superficial |
 | 2026-12-23 | ES | A huella (Mié) | — | agenda 2027, planner 2027, pack digital PDF, material digital descarga, mapas mentales PDF, cuadernillo digital, guía completa descarga + 12 page_ids | 0 tarjetas; señales Obrakit (0/17, cruza 7 d mañana), Pequeños Genios 0/28 | nodos nuevos abajo |
 | 2026-12-23 | BR | C operadores | Mapas Visuais + MZ Materiais (+ huellas `acesso vitalício PDF`, `planilha pronta`) | page_ids MZ, Mapas Visuais, Larissa M, Rafa Souza, Rota da Coordenação, Planilha de Controle Financeiro, Amanda G. Silva | 1 tarjeta (Larissa M, docs odontológicos ≥ 32/63); Mapas Visuais y MZ sin cambios | docs-profesionales-salud-br: superficial |
 | 2026-12-22 (tarde) | ES | B perforar | finanzas-deudas-plantillas-wa | `plantilla deudas`, `presupuesto plantilla`, `control de gastos excel`, `salir de deudas` + page_ids Academia Contable (CO/MX) y Mis Finanzas Pro | 1 tarjeta (Academia Contable 37/47 CO, plantilla finanzas 2027) | finanzas-deudas-plantillas-wa: superficial |
