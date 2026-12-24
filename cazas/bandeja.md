@@ -85,6 +85,15 @@ BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concurso
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Atlas/guía de auriculoterapia («Auriculoterapia fácil») — Edukla 🇨🇴 · `auriculoterapia-atlas` · 2026-12-23 (tarde) · sesión ES
+- **Qué es:** material digital «Auriculoterapia fácil» (atlas/guía de puntos de la oreja) a ticket bajo; la página es una fábrica multi-SKU (la mayoría de sus otros SKU —partituras, guitarra, teología— cae en nichos excluidos: se ignoran). Precio y formato (PDF vs curso grabado) no verificados.
+- **Por qué es ganador:** cohorte 10 / 59 activos de un solo page_id, solo del SKU de auriculoterapia (ads de 7,2 a 7,7 días; en la API se ven 50 de 59, así que es un piso) · ≥ 6 fechas de creación en la página y varios SKU vivos (no zombi) · segundo operador en el mismo tema: Atlas de Auriculoterapia (USD, 69 ads, ≤ 3,7 d, cohorte 0 todavía) y Magic Digital Store en PE.
+- **Qué hacer:** modelar «atlas visual de auriculoterapia/puntos» como PDF de ticket ancla · destino sugerido: España (hispanohablantes y terapeutas holísticos); el hispano no se propone mientras siga en pausa · ángulo: «encontrá los puntos más fácil, de un vistazo».
+- **Ads Library:** [Edukla](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=105761638107328)
+- **Landing:** no verificada desde la nube (la API no trae URL ni copy): verificar en la PC el embudo (checkout o WhatsApp), precio real y si es PDF o curso en vivo/servicio; si es curso en vivo o terapia con sede, cae.
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API; los 10 ads del SKU se crearon en un mismo lote (1 fecha) y no hay ads nuevos del SKU en 8 días (señal débil de operador vivo). Informe: `RAW/cazas-auto/2026-12-23-es-perforar-consulta-visual-pdf-multitema-tarde.md`.
+
 ES 2026-12-23: nada que pase la vara; se barrió agenda 2027, planner 2027, pack digital PDF, material digital descarga, mapas mentales PDF, cuadernillo digital, guía completa descarga + 12 page_ids contados (todos con cohorte 0: nada pasa de ~6,5 días).
 
 **Señales del día ES (2026-12-23)**
@@ -102,6 +111,11 @@ ES 2026-12-23: nada que pase la vara; se barrió agenda 2027, planner 2027, pack
 - **Landing:** no verificada desde la nube (la API no trae URL ni copy): verificar en la PC embudo y precio antes de decidir. La misma página vende «mapas» de derecho/tributario (otro SKU, ver señales).
 - Score 3/4 · escalera n/e · Decisión: —
 - Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-22-es-B-finanzas-deudas-plantillas-wa-tarde.md`.
+
+**Señales del día ES (2026-12-23, tarde)**
+- Red «consulta visual» (Aprende con Guias Profesionales 1380966491766673: 836 ads est.; Guías Paso a Paso Aprendia 1381808071689792: 275 est.; + 4 páginas hermanas Aprendia): todo nacido en ≤ 1,7 d, cohorte 0 → rotación de creativos, no se puede medir; re-medir 2026-12-30.
+- Fenix Library (1455853117614278, ES: guías visuales de oposiciones/contratos/IEE-ITE en 58 págs, USD): 2.893 ads est., 50 visibles todos ≤ 1,3 d, cohorte 0 → re-medir 2026-12-30.
+- Javier Molina (1569705136225721, ES, «300 esquemas» oposiciones): 8 ads, más viejo 4,5 d; nombre de persona, a vigilar. Adrián Gallego (Guardia Civil, ilustrado): 6 ads ≤ 2 d.
 
 **Señales del día ES (tarde)**
 - Academia Contable (1118542624667712) es fábrica multi-SKU: «Mapas del Estatuto Tributario», «Esquema/Guía visual de Derecho Administrativo», «Derecho Penal: un tema, una página», «Más de 100 páginas del DOF… o un mapa» (MX); ninguno con cohorte 7+ aún (más viejos ~5-6 días) → re-medir 2026-12-29; candidato a operador de modo C.

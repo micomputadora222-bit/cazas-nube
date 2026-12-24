@@ -7,3 +7,4 @@
 ## [2026-12-23] caza-auto | BR C operadores Mapas Visuais + MZ Materiais → 1 candidato a bandeja
 ## [2026-12-23] caza-auto | ES A huella (sin nodo) → 0 candidatos a bandeja
 ## [2026-12-23] caza-auto | BR B perforar mapas-mentais-concursos (tarde) → 0 candidatos a bandeja
+## [2026-12-23] caza-auto | ES B perforar consulta-visual-pdf-multitema (tarde) → 1 candidato a bandeja

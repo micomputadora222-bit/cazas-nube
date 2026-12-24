@@ -53,7 +53,8 @@ los nichos que emergen.
 | juegos-de-mesa-y-rol | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
 | misterio | — | todas | 🔴 | — | **EXCLUIDO por el dueño en la instalación: no se busca, no se perfora, no se agrega como hijo** |
 | contabilidad-kits-excel-por-pais | — | ES | superficial | 2026-12-22: 2 keywords; Obrakit 7/15 (CL/GT), Kit Contable México y Kit RR.HH. Chile 0 cohorte | perforar: `kit contable`, `planillas Excel`, `plantillas RRHH`, por país |
-| consulta-visual-pdf-multitema | — | ES | virgen | 2026-12-22: apareció por huella (Aprendia / Guias Profesionales, MX, volumen 50+ ads nacidos hoy) | re-medir en 7 días: ¿sobreviven? |
+| consulta-visual-pdf-multitema | — | ES | superficial | 2026-12-23 tarde: 4 keywords + 5 page_ids; red Aprendia (6 páginas, MX) y Fenix Library (ES, 2.893 est.) todo ≤ 1,7 d, cohorte 0 | re-medir 2026-12-30; perforar `temario ilustrado`, `mapas visuales`, `atlas visual` por país |
+| auriculoterapia-atlas | consulta-visual-pdf-multitema | ES | superficial | 2026-12-23 tarde: Edukla 10/59 (CO) → tarjeta; Atlas de Auriculoterapia 0/69 (≤ 3,7 d); Magic Digital Store (PE) | re-medir Atlas 2026-12-30; perforar `auriculoterapia mapas`, `puntos auriculares PDF` por país |
 | finanzas-deudas-plantillas-wa | — | ES | superficial | 2026-12-22 tarde: 4 keywords + page_ids; Academia Contable 37/47 CO → tarjeta; Mis Finanzas Pro / Cuentas en Orden cohorte 0; Valdivia BO marca personal | perforar `deudas` nativo (`salir de deudas` solo devolvió ruido), `ahorro 2027`, `planilla finanzas personales`; re-medir Mis Finanzas Pro 2026-12-29 |
 | academia-contable-mapas-legales | — | ES | virgen | 2026-12-22 tarde: Academia Contable (CO), mapas Estatuto Tributario / Derecho Administrativo / Penal, ≤ 6 días | re-medir 2026-12-29; candidato modo C |
 | docs-gestao-escolar | — | BR | superficial | 2026-12-22: Coordenação Pronta 11+/73, Coordenação em Dia 14/30; Resumoverso, Juliana Prado, Marina Educadora sin cohorte aún (apareció por huella `documentos editáveis`) | perforar: `plano de gestão`, `PDDE`, `conselho de classe`, `planner coordenação`; luego ES/MX/AR (planeación docente) |
@@ -86,6 +87,7 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | `ad_creation_time` viejo sin impresiones | ads zombis | abrir el snapshot: «isn't in the Ad Library / no impressions» no cuenta |
 | follow ads («Visit Instagram profile») | infl an la longevidad | la longevidad se lee **sobre el ad que vende** |
 | `limit: 50` que devuelve 50 ads de hoy | cohorte truncada | reportar como piso, repetir con `page_ids` + `countries` |
+| `consulta visual` / `guía visual PDF` (ES) | 8-9 mil resultados: clínicas oftalmológicas, ópticas y la red Aprendia/Fenix con ads de ≤ 1 día | `esquemas ilustrados`, `apuntes ilustrados` (136-193) dan la cola vieja; contar con page_ids |
 | `salir de deudas` (ES) | 3.800+ resultados, short-dramas y financieras (Blinkdrama) | `plantilla finanzas`, `presupuesto plantilla`, page_ids |
 | `hotmart método` (ES) | marcas personales y clases gratuitas | entregable + tema |
 | `planner imprimible PDF` (ES) | casi vacío (est. 9) | `agenda 2027`, `planner 2027` |
@@ -134,7 +136,7 @@ la completa al terminar.
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
 | 2026-12-23 (tarde) | BR | B perforar | mapas-mentais-concursos | `mapas mentais concursos`, `mapas mentais PDF`, `mapas mentais OAB` + page_ids Ana Luíza Medeiros, Vinicius Mota de Jesus, Direito Desenhado, Inglês em Mapas Mentais | 0 tarjetas; Ana Luíza Medeiros 54 activos, más viejo 6,4 d (cruza 7 d ~mañana) | mapas-mentais-concursos: superficial |
-| 2026-12-23 (tarde) | ES | B perforar | consulta-visual-pdf-multitema | en curso | — | — |
+| 2026-12-23 (tarde) | ES | B perforar | consulta-visual-pdf-multitema | `consulta visual`, `guía visual PDF`, `esquemas ilustrados`, `apuntes ilustrados` + page_ids Guias Profesionales, Aprendia, Edukla, Atlas de Auriculoterapia, Fenix Library | 1 tarjeta (Edukla, auriculoterapia 10/59); red Aprendia y Fenix cohorte 0 (≤ 1,7 d) | consulta-visual-pdf-multitema: superficial; auriculoterapia-atlas: superficial |
 | 2026-12-23 | ES | A huella (Mié) | — | agenda 2027, planner 2027, pack digital PDF, material digital descarga, mapas mentales PDF, cuadernillo digital, guía completa descarga + 12 page_ids | 0 tarjetas; señales Obrakit (0/17, cruza 7 d mañana), Pequeños Genios 0/28 | nodos nuevos abajo |
 | 2026-12-23 | BR | C operadores | Mapas Visuais + MZ Materiais (+ huellas `acesso vitalício PDF`, `planilha pronta`) | page_ids MZ, Mapas Visuais, Larissa M, Rafa Souza, Rota da Coordenação, Planilha de Controle Financeiro, Amanda G. Silva | 1 tarjeta (Larissa M, docs odontológicos ≥ 32/63); Mapas Visuais y MZ sin cambios | docs-profesionales-salud-br: superficial |
 | 2026-12-22 (tarde) | ES | B perforar | finanzas-deudas-plantillas-wa | `plantilla deudas`, `presupuesto plantilla`, `control de gastos excel`, `salir de deudas` + page_ids Academia Contable (CO/MX) y Mis Finanzas Pro | 1 tarjeta (Academia Contable 37/47 CO, plantilla finanzas 2027) | finanzas-deudas-plantillas-wa: superficial |
