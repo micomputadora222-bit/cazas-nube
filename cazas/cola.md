@@ -137,6 +137,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-24 | ES | B perforar (Jue) | academia-contable-mapas-legales | en curso | — | — |
 | 2026-12-24 | BR | A huella (Jue) | — | `checklist pronto pdf`, `modelos editáveis`, `planner digital` + page_ids Info Produtos, Mapa do Autismo, Dr Ricardo, Escola da Caligrafia, Portal da prof | 0 tarjetas; todo ≤ 4 d, cohorte 7+ = 0 | nodos nuevos abajo |
 | 2026-12-23 (tarde) | BR | B perforar | mapas-mentais-concursos | `mapas mentais concursos`, `mapas mentais PDF`, `mapas mentais OAB` + page_ids Ana Luíza Medeiros, Vinicius Mota de Jesus, Direito Desenhado, Inglês em Mapas Mentais | 0 tarjetas; Ana Luíza Medeiros 54 activos, más viejo 6,4 d (cruza 7 d ~mañana) | mapas-mentais-concursos: superficial |
 | 2026-12-23 (tarde) | ES | B perforar | consulta-visual-pdf-multitema | `consulta visual`, `guía visual PDF`, `esquemas ilustrados`, `apuntes ilustrados` + page_ids Guias Profesionales, Aprendia, Edukla, Atlas de Auriculoterapia, Fenix Library | 1 tarjeta (Edukla, auriculoterapia 10/59); red Aprendia y Fenix cohorte 0 (≤ 1,7 d) | consulta-visual-pdf-multitema: superficial; auriculoterapia-atlas: superficial |
