@@ -26,6 +26,16 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-24: nada que pase la vara; se barrió `checklist pronto pdf`, `modelos editáveis`, `planner digital` + 6 page_ids (todo ≤ 4 días, cohorte 7+ = 0).
+
+**Señales del día BR (2026-12-24)**
+- Ana Luíza Medeiros (353994724464976, OAB): sin re-medir hoy; toca 2026-12-25.
+- Escola da Caligrafia Classica (1254773264381473, «+600 modelos escolares editáveis»): 10 activos, el más viejo ~3,7 d → candidato a re-medir 2026-12-28.
+- Info Produtos (574455955760074, «Planner 2027 completo R$ 29,90»): 13 activos, más viejo ~4 d → re-medir 2026-12-28.
+- Mapa do Autismo (1513170165211276, «manual do autismo»): 16 activos ≤ 2,3 d; nicho salud/familia, re-medir 2026-12-29.
+- Dr Ricardo (1275707688966066, 36 requerimentos INSS en Word): 11 activos ≤ 2,3 d; molde «documentos prontos» (vertical jurídico), re-medir 2026-12-29.
+- Kit Pronto (1538875015971011, «Desafio 7 Dias de Hábitos»): 20+ ads nacidos juntos hace 1,5 d.
+
 BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concursos`, `mapas mentais PDF`, `mapas mentais OAB` + 4 page_ids (todo ≤ 6,4 días).
 
 **Señales del día BR (2026-12-23 tarde)**

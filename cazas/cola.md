@@ -63,6 +63,8 @@ los nichos que emergen.
 | mapas-mentales-multitema-ES | — | ES | virgen | 2026-12-23: NovaDigitals (500 mapas), Aula Digital Pro (+300), Mapasmentales MX (303 inglés), Momentos Mágicos; todo ≤ 3,4 d | re-medir 2026-12-30 |
 | mapas-mentais-concursos | — | BR | superficial | 2026-12-23 tarde: 3 keywords; Ana Luíza Medeiros (OAB 2027) 54 activos, 3 ads de 6,4 d, resto ≤ 1 d; Vinicius Mota de Jesus 240 mapas OAB 14 activos ≤ 1 d (persona); Inglês em Mapas Mentais (5, R$ 19,90) y Mapas de Yoga (300 mapas) nuevos, ≤ 1 d | re-medir Ana Luíza Medeiros 2026-12-25 (page_id 353994724464976); perforar `mapas mentais INSS`, `mapas mentais ENEM`, `mapas mentais enfermagem`, `resumo ilustrado` |
 | docs-profesionales-salud-br | docs-gestao-escolar (mismo molde) | BR | superficial | 2026-12-23: Larissa M 32/63 (odontología); Rafa Souza (contadores/ingenieros) 50+ ads ≤ 5 d, cohorte 0 | perforar: `documentos odontológicos`, `prontuário`, `termo de consentimento`, `laudo pronto`; luego MX/AR; re-medir Rafa Souza 2026-12-29 |
+| docs-juridico-previsional-br | docs-gestao-escolar (mismo molde) | BR | virgen | 2026-12-24: Dr Ricardo 11 activos ≤ 2,3 d (36 requerimentos INSS Word) | re-medir 2026-12-29; perforar `requerimento INSS`, `modelos petição` |
+| planner-2027-br-multi | — | BR | virgen | 2026-12-24: Info Produtos 13 ≤ 4 d; Escola da Caligrafia 10 ≤ 3,7 d (modelos escolares) | re-medir 2026-12-28 |
 
 ---
 
@@ -135,7 +137,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-24 | BR | A huella (Jue) | — | en curso | en curso | — |
+| 2026-12-24 | BR | A huella (Jue) | — | `checklist pronto pdf`, `modelos editáveis`, `planner digital` + page_ids Info Produtos, Mapa do Autismo, Dr Ricardo, Escola da Caligrafia, Portal da prof | 0 tarjetas; todo ≤ 4 d, cohorte 7+ = 0 | nodos nuevos abajo |
 | 2026-12-23 (tarde) | BR | B perforar | mapas-mentais-concursos | `mapas mentais concursos`, `mapas mentais PDF`, `mapas mentais OAB` + page_ids Ana Luíza Medeiros, Vinicius Mota de Jesus, Direito Desenhado, Inglês em Mapas Mentais | 0 tarjetas; Ana Luíza Medeiros 54 activos, más viejo 6,4 d (cruza 7 d ~mañana) | mapas-mentais-concursos: superficial |
 | 2026-12-23 (tarde) | ES | B perforar | consulta-visual-pdf-multitema | `consulta visual`, `guía visual PDF`, `esquemas ilustrados`, `apuntes ilustrados` + page_ids Guias Profesionales, Aprendia, Edukla, Atlas de Auriculoterapia, Fenix Library | 1 tarjeta (Edukla, auriculoterapia 10/59); red Aprendia y Fenix cohorte 0 (≤ 1,7 d) | consulta-visual-pdf-multitema: superficial; auriculoterapia-atlas: superficial |
 | 2026-12-23 | ES | A huella (Mié) | — | agenda 2027, planner 2027, pack digital PDF, material digital descarga, mapas mentales PDF, cuadernillo digital, guía completa descarga + 12 page_ids | 0 tarjetas; señales Obrakit (0/17, cruza 7 d mañana), Pequeños Genios 0/28 | nodos nuevos abajo |
