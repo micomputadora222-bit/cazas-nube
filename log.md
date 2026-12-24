@@ -10,3 +10,5 @@
 ## [2026-12-23] caza-auto | ES B perforar consulta-visual-pdf-multitema (tarde) → 1 candidato a bandeja
 ## [2026-12-24] caza-auto | BR A huella (sin nodo) → 0 candidatos a bandeja
 ## [2026-12-24] caza-auto | ES B perforar academia-contable-mapas-legales → 0 candidatos a bandeja
+
+## [2026-12-24] caza-auto | EU A huella Israel → 1 candidato a bandeja

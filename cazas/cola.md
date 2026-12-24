@@ -65,6 +65,9 @@ los nichos que emergen.
 | docs-profesionales-salud-br | docs-gestao-escolar (mismo molde) | BR | superficial | 2026-12-23: Larissa M 32/63 (odontología); Rafa Souza (contadores/ingenieros) 50+ ads ≤ 5 d, cohorte 0 | perforar: `documentos odontológicos`, `prontuário`, `termo de consentimento`, `laudo pronto`; luego MX/AR; re-medir Rafa Souza 2026-12-29 |
 | docs-juridico-previsional-br | docs-gestao-escolar (mismo molde) | BR | virgen | 2026-12-24: Dr Ricardo 11 activos ≤ 2,3 d (36 requerimentos INSS Word) | re-medir 2026-12-29; perforar `requerimento INSS`, `modelos petição` |
 | planner-2027-br-multi | — | BR | virgen | 2026-12-24: Info Produtos 13 ≤ 4 d; Escola da Caligrafia 10 ≤ 3,7 d (modelos escolares) | re-medir 2026-12-28 |
+| actividades-arteterapia-regulacion-emocional | — | EU | superficial | 2026-12-24 (IL): Alma Ferrer 25/49 → tarjeta; Escuela Saludable 0/50 visibles (74 est.; 8 ads cruzan 7 d el 12-25, un ad ≈ 15 d); apareció por huella `מדריך PDF` | re-medir Escuela Saludable 2026-12-26 (page_id 100723261734448, `search_terms` «פעילות 55»); perforar por país: `actividades arteterapia`, `regolazione emotiva schede`, `fiches régulation émotions`, `activități art-terapie` |
+| mapas-matematica-gramatica-IL | — | EU | virgen | 2026-12-24 (IL): Maestrías Digitales 7/13 («toda la gramática en 55 mapas», «toda la matemática en 120 mapas») | re-medir 2026-12-29 (page_id 1242730725591726) |
+| protocolos-atlas-multiidioma-bookbay | — | EU | virgen | 2026-12-24 (IL): Bookbay Digital 106 est., multi-idioma (HU/UA/RU/RO/TR/HE/FR/PL), todo ≤ 3 d en IL; 3 ads ≈ 20 d | re-medir 2026-12-29 (page_id 1339613552570777) |
 
 ---
 
@@ -138,7 +141,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-24 | EU | A huella (Jue = Israel) | — | en curso | — | — |
+| 2026-12-24 | EU | A huella (Jue = Israel) | — | `תבנית אקסל`, `מדריך PDF`, `קובץ להדפסה`, `קורס דיגיטלי`, `מחברת עבודה PDF` + page_ids Alma Ferrer, Escuela Saludable, Noa Levi, Maestrías Digitales, Bookbay Digital | 1 tarjeta (Alma Ferrer 25/49 IL, arte-terapia/regulación emocional); Escuela Saludable 0/50 vis. (cruza 7 d mañana) | nodos nuevos abajo |
 | 2026-12-24 | ES | B perforar (Jue) | academia-contable-mapas-legales | `mapas derecho`, `esquemas jurídicos`, `NIIF resumen`, `kit contable`, `planillas Excel` + page_ids Academia Contable, Obrakit, Pequeños Genios | 0 tarjetas; Academia Contable 0/50 (≈ 6,8 d), Obrakit 3/16, Pequeños Genios 1/16 | academia-contable-mapas-legales: superficial |
 | 2026-12-24 | BR | A huella (Jue) | — | `checklist pronto pdf`, `modelos editáveis`, `planner digital` + page_ids Info Produtos, Mapa do Autismo, Dr Ricardo, Escola da Caligrafia, Portal da prof | 0 tarjetas; todo ≤ 4 d, cohorte 7+ = 0 | nodos nuevos abajo |
 | 2026-12-23 (tarde) | BR | B perforar | mapas-mentais-concursos | `mapas mentais concursos`, `mapas mentais PDF`, `mapas mentais OAB` + page_ids Ana Luíza Medeiros, Vinicius Mota de Jesus, Direito Desenhado, Inglês em Mapas Mentais | 0 tarjetas; Ana Luíza Medeiros 54 activos, más viejo 6,4 d (cruza 7 d ~mañana) | mapas-mentais-concursos: superficial |

@@ -151,6 +151,23 @@ ES 2026-12-22: nada que pase la vara; se barrió acceso inmediato PDF, guía PDF
 
 <!-- TARJETAS-EU: la sesión EU (Italia · Francia · Rumania · Israel · Hong Kong) inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Pack de actividades de arte-terapia y regulación emocional («120 actividades listas para la sesión») — Alma Ferrer 🇮🇱 · `actividades-arteterapia-regulacion-emocional` · 2026-12-24 · sesión EU
+- **Qué es:** pack digital (PDF/fichas) de 120 actividades de arte-terapia y regulación emocional listas para usar, para terapeutas, orientadores y docentes («no hace falta saber dibujar»); hay variantes por segmento (adolescentes, clase). Precio no verificado; el operador hermano Escuela Saludable lo anuncia a 52 ₪ (≈ € 13) «PDF directo al mail».
+- **Por qué es ganador:** cohorte **25 / 49 activos en IL** de un solo page_id (conteo completo, < 50) · lotes de creación del 12-01 (≈ 23 d), 12-13 y 12-16 y 24 ads de los últimos 7 d (≥ 3 fechas, operador vivo) · el mismo molde lo corre Escuela Saludable (74 ads, más viejo visible ≈ 6,2 d; 8 ads cruzan 7 d mañana).
+- **Qué hacer:** modelar tal cual (pack de actividades en PDF de ticket bajo) · destino sugerido: España, Italia, Francia (terapeutas, psicólogos, docentes; Rumania como cuarta) · ángulo: «una actividad lista por sesión, sin saber dibujar».
+- **Ads Library:** [Alma Ferrer (IL)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IL&view_all_page_id=871403989384528) · [Escuela Saludable (IL)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IL&view_all_page_id=100723261734448)
+- **Landing:** no verificada desde la nube (la API no trae URL ni copy): verificar en la PC el embudo, el precio real, si es PDF y que no sea marca personal («Alma Ferrer» suena a persona; los títulos venden el producto).
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-24-eu-huella-israel.md`.
+
+**Señales del día EU (2026-12-24, Israel)**
+- Escuela Saludable (100723261734448): 74 ads, 0/50 visibles pero 8 ads «פעילות 55» (2026-12-18) cruzan 7 d entre hoy y mañana y 1 ad de ≈ 15 d → re-medir 2026-12-26 con `search_terms` + page_id.
+- Maestrías Digitales (1242730725591726): mapas «toda la gramática en 55 mapas / toda la matemática en 120 mapas», 7/13 en IL → re-medir 2026-12-29.
+- Bookbay Digital (1339613552570777): fábrica multi-idioma de protocolos/atlas (masaje, kinesio, colorista), 106 ads ≤ 3 d en IL, cohorte 0 → re-medir 2026-12-29.
+- Noa Levi (1400983909764952, «31 historias para el encuentro» ≈ ₪4 c/u): 0/15, ≤ 1,7 d, nombre de persona.
+- Red «⭐⭐⭐⭐⭐» USD (Drawn Guides, Doitvisual, Workbench Guides, Visual Page Studio…): ≤ 3 d, cohorte 0 (ya vista en BR/ES).
+- Israel: `תבנית אקסל` y `מחברת עבודה PDF` = 0 con ACTIVE (falta `ALL`); `קורס דיגיטלי` = ruido de cursos locales/personas.
+
 ---
 
 ## Revisiones
