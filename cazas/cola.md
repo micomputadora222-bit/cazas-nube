@@ -135,6 +135,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-24 | BR | A huella (Jue) | — | en curso | en curso | — |
 | 2026-12-23 (tarde) | BR | B perforar | mapas-mentais-concursos | `mapas mentais concursos`, `mapas mentais PDF`, `mapas mentais OAB` + page_ids Ana Luíza Medeiros, Vinicius Mota de Jesus, Direito Desenhado, Inglês em Mapas Mentais | 0 tarjetas; Ana Luíza Medeiros 54 activos, más viejo 6,4 d (cruza 7 d ~mañana) | mapas-mentais-concursos: superficial |
 | 2026-12-23 (tarde) | ES | B perforar | consulta-visual-pdf-multitema | `consulta visual`, `guía visual PDF`, `esquemas ilustrados`, `apuntes ilustrados` + page_ids Guias Profesionales, Aprendia, Edukla, Atlas de Auriculoterapia, Fenix Library | 1 tarjeta (Edukla, auriculoterapia 10/59); red Aprendia y Fenix cohorte 0 (≤ 1,7 d) | consulta-visual-pdf-multitema: superficial; auriculoterapia-atlas: superficial |
 | 2026-12-23 | ES | A huella (Mié) | — | agenda 2027, planner 2027, pack digital PDF, material digital descarga, mapas mentales PDF, cuadernillo digital, guía completa descarga + 12 page_ids | 0 tarjetas; señales Obrakit (0/17, cruza 7 d mañana), Pequeños Genios 0/28 | nodos nuevos abajo |
