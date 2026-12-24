@@ -95,6 +95,14 @@ BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concurso
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-24: nada que pase la vara; se barrió Academia Contable (0/50), `mapas derecho`, `esquemas jurídicos`, `NIIF resumen`, `kit contable`, `planillas Excel` + Obrakit (3/16) y Pequeños Genios (1/16).
+
+**Señales del día ES (2026-12-24)**
+- Academia Contable (1118542624667712): 0 cohorte / 50+ activos (est. 183), más viejo ≈ 6,8 d; SKU nuevo «Guía visual de Revisoría Fiscal en Colombia» → re-medir 2026-12-26 (cruza 7 d con decenas de ads: candidato fuerte).
+- Familia «kits profesionales» (Kit del Tasador, Linde Digital, Mind Digital Studio RRHH +120, Ready Kits Club RRHH 83, Legajo Listo HyS, Campo Práctico): todos ≤ 3 d, cohorte 0 → re-medir 2026-12-28.
+- Productos Digitales ANT (guías prácticas e ilustradas por país: Chile herencias, AR sucesiones, GT penal) y Derecho Claro Digital (Código Civil CO): ≤ 3 d, cohorte 0.
+- Obrakit: 3/16 (3 ads de ~12 d); Pequeños Genios: 1/16 (más viejo ≈ 7,0 d) → ninguno llega a 10.
+
 ### 🎯 Atlas/guía de auriculoterapia («Auriculoterapia fácil») — Edukla 🇨🇴 · `auriculoterapia-atlas` · 2026-12-23 (tarde) · sesión ES
 - **Qué es:** material digital «Auriculoterapia fácil» (atlas/guía de puntos de la oreja) a ticket bajo; la página es una fábrica multi-SKU (la mayoría de sus otros SKU —partituras, guitarra, teología— cae en nichos excluidos: se ignoran). Precio y formato (PDF vs curso grabado) no verificados.
 - **Por qué es ganador:** cohorte 10 / 59 activos de un solo page_id, solo del SKU de auriculoterapia (ads de 7,2 a 7,7 días; en la API se ven 50 de 59, así que es un piso) · ≥ 6 fechas de creación en la página y varios SKU vivos (no zombi) · segundo operador en el mismo tema: Atlas de Auriculoterapia (USD, 69 ads, ≤ 3,7 d, cohorte 0 todavía) y Magic Digital Store en PE.
