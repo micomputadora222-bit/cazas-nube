@@ -142,6 +142,7 @@ la completa al terminar.
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
 | 2026-12-24 (tarde) | ES | B perforar | contabilidad-kits-excel-por-pais | en curso | en curso | — |
+| 2026-12-24 (tarde) | BR | B perforar | docs-juridico-previsional-br | en curso | — | — |
 | 2026-12-24 | EU | A huella (Jue = Israel) | — | `תבנית אקסל`, `מדריך PDF`, `קובץ להדפסה`, `קורס דיגיטלי`, `מחברת עבודה PDF` + page_ids Alma Ferrer, Escuela Saludable, Noa Levi, Maestrías Digitales, Bookbay Digital | 1 tarjeta (Alma Ferrer 25/49 IL, arte-terapia/regulación emocional); Escuela Saludable 0/50 vis. (cruza 7 d mañana) | nodos nuevos abajo |
 | 2026-12-24 | ES | B perforar (Jue) | academia-contable-mapas-legales | `mapas derecho`, `esquemas jurídicos`, `NIIF resumen`, `kit contable`, `planillas Excel` + page_ids Academia Contable, Obrakit, Pequeños Genios | 0 tarjetas; Academia Contable 0/50 (≈ 6,8 d), Obrakit 3/16, Pequeños Genios 1/16 | academia-contable-mapas-legales: superficial |
 | 2026-12-24 | BR | A huella (Jue) | — | `checklist pronto pdf`, `modelos editáveis`, `planner digital` + page_ids Info Produtos, Mapa do Autismo, Dr Ricardo, Escola da Caligrafia, Portal da prof | 0 tarjetas; todo ≤ 4 d, cohorte 7+ = 0 | nodos nuevos abajo |
