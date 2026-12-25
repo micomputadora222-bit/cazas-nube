@@ -26,6 +26,16 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-25: nada que pase la vara; se barrió `planner 2027` (ACTIVE, 2.867 est.) + 10 page_ids (mejor cohorte: Mundo Saudável 7/10).
+
+**Señales del día BR (2026-12-25)**
+- Mundo Saudável (1547426271779871, Planner Digital 2027 R$ 37, promo «até 20/12» vencida y aún activa): 7/10, más viejo ≈ 19 d, multi-tema (también freezer/vendas) → re-medir 2026-12-28; si suma 3 ads cruza 10 (ojo posible zombi de promo vencida).
+- Ana Luíza Medeiros (353994724464976, Mapa da OAB 2027): re-medición pedida para hoy → 7/11, más viejo ≈ 11 d, 4 ads nuevos de ≤ 3 d; sigue < 10 → re-medir 2026-12-29.
+- Educa Sempre BR (1320975471108834, WhatsApp «Converse conosco», Planner da Coordenadora 2027 / Planejamento Anual / Kit Semana Pedagógica; 811 est.): `planner` 3/10, resto de los 50 visibles ≤ 4 d; cola vieja no visible por el tope de 50 → operador a seguir (vínculo con docs-gestao-escolar), WA sin precio.
+- Maria Silva (726684397201563, Planner da Professora 2027 + Kit Volta às Aulas R$ 14,90; AEE/PEI): 1/12 activos, 63 est.; molde escolar, ads nuevos ≤ 4 d → re-medir 2026-12-29.
+- Postar Pra Vender (2304495839569379, conteúdo con IA): 8 ads de ≤ 2 d → sin cohorte. Papelaria Pronta/EducaVende (1352303724641117): solo 1 activo, el resto apagado. Alê Soares, dabiaachadinhos, Luiza M., Ano em Dia 2027: ≤ 3 ads, ≤ 4 d.
+- Filhas Firmes y Mãe_desajustada (planner devocional / leitura bíblica): nicho religión excluido → ignorados.
+
 BR 2026-12-24 (tarde): nada que pase la vara; se barrió `requerimento INSS`, `modelos petição`, `petições prontas editáveis` + 7 page_ids (mejor cohorte: Editora Axios 7/14).
 
 **Señales del día BR (2026-12-24 tarde)**
