@@ -20,3 +20,6 @@
 ## [2026-12-25] caza-auto | ES C operadores academia-contable-mapas-legales → 1 candidato a bandeja
 
 ## [2026-12-25] caza-auto | EU A-huella hongkong → 2 candidatos a bandeja
+
+
+## [2026-12-25] auditoría local | 12 tarjetas pasadas por auditor-supremo → 4 validadas (靈數師 1º, Larissa M HOF, Ebookify, Alma Ferrer); informes en RAW/auditorias/

@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auditoría de la bandeja de caza — 2026-12-23</title>
+<style>
+  :root{
+    --negro:#111111;
+    --gris-1:#555555;
+    --gris-2:#999999;
+    --gris-3:#e8e8e8;
+    --gris-4:#f6f6f6;
+    --blanco:#ffffff;
+    --rojo:#d92323;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    background:var(--blanco);
+    color:var(--negro);
+    -webkit-font-smoothing:antialiased;
+    line-height:1.55;
+  }
+  .hoja{max-width:60rem;margin:0 auto;padding:7vh 6vw 12vh;}
+  .kicker{font-size:.8rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gris-2);font-weight:600;}
+  .kicker .num{color:var(--rojo);}
+  h1{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:800;line-height:1.03;letter-spacing:-.02em;margin:1.6rem 0 0;text-wrap:balance;}
+  h2{font-size:clamp(1.7rem,3.8vw,2.6rem);font-weight:800;line-height:1.1;letter-spacing:-.02em;}
+  h3{font-size:clamp(1.15rem,2vw,1.5rem);font-weight:800;line-height:1.2;letter-spacing:-.01em;}
+  h1 em,h2 em,h3 em{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:500;color:var(--rojo);letter-spacing:0;}
+  .it{font-family:Georgia,"Times New Roman",serif;font-style:italic;}
+  .sub{font-size:clamp(1.05rem,1.7vw,1.3rem);color:var(--gris-1);margin-top:1.4rem;max-width:52ch;line-height:1.5;}
+  p,li{font-size:1.02rem;line-height:1.6;}
+  .b{font-weight:700;}
+  .r{color:var(--rojo);font-weight:700;}
+  .mute{color:var(--gris-1);}
+  .mono{font-family:"Courier New",monospace;font-variant-numeric:tabular-nums;}
+  header.masthead{border-bottom:3px solid var(--negro);padding-bottom:2.4rem;}
+  .tablero{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1px;background:var(--gris-3);border:1px solid var(--gris-3);margin-top:2.6rem;}
+  .tablero div{background:var(--blanco);padding:1.1rem 1.2rem;}
+  .tablero .n{font-size:2.2rem;font-weight:800;line-height:1;display:block;font-variant-numeric:tabular-nums;letter-spacing:-.03em;}
+  .tablero .n.ok{color:var(--rojo);}
+  .tablero .k{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gris-2);font-weight:600;margin-top:.7rem;display:block;}
+  section{margin-top:5.5rem;}
+  .sec-head{border-bottom:1px solid var(--gris-3);padding-bottom:.9rem;margin-bottom:2rem;}
+  .sec-head .kicker{display:block;margin-bottom:.7rem;}
+  .lede{color:var(--gris-1);max-width:62ch;margin-top:1.2rem;}
+  .lede .b{color:var(--negro);}
+  .caja{border:1px solid var(--gris-3);padding:1.4rem 1.6rem;margin-top:1.4rem;}
+  .caja.negra{background:var(--negro);color:var(--blanco);border:none;}
+  .caja.negra p,.caja.negra li{color:var(--blanco);}
+  .caja.negra p+p{margin-top:.8rem;}
+  .caja.negra .b{color:var(--blanco);}
+  .caja.roja{border-left:3px solid var(--rojo);}
+  .caja .etq{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--rojo);display:block;margin-bottom:.7rem;}
+  .caja.negra .etq{color:var(--blanco);opacity:.6;}
+  .cita{border-left:3px solid var(--rojo);padding:.4rem 0 .4rem 1.4rem;font-size:clamp(1.05rem,1.7vw,1.3rem);color:var(--gris-1);margin:1.4rem 0;line-height:1.5;font-family:Georgia,"Times New Roman",serif;font-style:italic;max-width:56ch;}
+  .chip{display:inline-flex;align-items:center;gap:.6rem;padding:.5rem 1rem;border:1.5px solid var(--negro);font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;color:var(--negro);background:var(--blanco);}
+  .chip .dot{width:.55em;height:.55em;background:var(--rojo);border-radius:50%;flex:none;}
+  a.chip:hover{background:var(--negro);color:var(--blanco);}
+  a.chip:focus-visible{outline:2px solid var(--rojo);outline-offset:2px;}
+  .chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem;}
+  .urls{margin-top:1rem;padding-top:.8rem;border-top:1px dashed var(--gris-3);}
+  .urls .u{font-family:"Courier New",monospace;font-size:.72rem;color:var(--gris-1);word-break:break-all;display:block;margin-bottom:.45rem;line-height:1.5;}
+  .urls .u:last-child{margin-bottom:0;}
+  .aviso{border:1px solid var(--negro);padding:1rem 1.2rem;margin-top:1.6rem;display:flex;gap:.9rem;align-items:flex-start;}
+  .aviso .pt{width:.6em;height:.6em;background:var(--rojo);border-radius:50%;flex:none;margin-top:.55em;}
+  .aviso p{font-size:.95rem;margin:0;}
+  .aviso .etq{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--rojo);display:block;margin-bottom:.6rem;}
+  .aviso p+p{margin-top:.7rem;}
+  .dirs .fila-dir{padding:.7rem 0;border-bottom:1px solid var(--gris-3);}
+  .dirs .fila-dir:last-child{border-bottom:none;}
+  .dirs .nom{font-weight:700;font-size:.95rem;}
+  .dirs .u{font-family:"Courier New",monospace;font-size:.72rem;color:var(--gris-1);word-break:break-all;display:block;margin-top:.2rem;line-height:1.5;}
+  ul.limpia{list-style:none;}
+  ul.limpia li{padding:.75rem 0;border-bottom:1px solid var(--gris-3);display:flex;gap:.9rem;align-items:baseline;}
+  ul.limpia li:last-child{border-bottom:none;}
+  ul.limpia .n{color:var(--rojo);font-weight:800;font-size:.9em;min-width:1.6em;font-variant-numeric:tabular-nums;flex:none;}
+  .rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:2.2rem;}
+  .rejilla article{border-top:2px solid var(--negro);padding-top:1rem;}
+  .rejilla article.alerta{border-top-color:var(--rojo);}
+  .rejilla .cifra{font-size:1.9rem;font-weight:800;line-height:1;color:var(--rojo);font-variant-numeric:tabular-nums;display:block;margin-bottom:.6rem;}
+  .rejilla h3{font-size:1rem;font-weight:700;margin-bottom:.5rem;letter-spacing:0;}
+  .rejilla p{color:var(--gris-1);font-size:.95rem;}
+  .rejilla p+p{margin-top:.5rem;}
+  .mapa{display:flex;flex-direction:column;gap:.45rem;}
+  .mapa .fila{display:flex;align-items:center;gap:1.2rem;padding:.6rem .9rem;border:1px solid var(--gris-3);}
+  .mapa .fila .fn{color:var(--rojo);font-weight:800;min-width:1.6em;font-variant-numeric:tabular-nums;}
+  .mapa .fila .ft{font-weight:700;flex:1;}
+  .mapa .fila .fg{font-size:.7rem;font-weight:800;letter-spacing:.08em;background:var(--negro);color:var(--blanco);padding:.25rem .6rem;white-space:nowrap;}
+  .mapa .fila.destacada{border-color:var(--negro);}
+  .tablewrap{overflow-x:auto;border:1px solid var(--gris-3);}
+  table{border-collapse:collapse;width:100%;min-width:62rem;}
+  th,td{text-align:left;padding:.75rem .9rem;border-bottom:1px solid var(--gris-3);vertical-align:top;font-size:.9rem;}
+  thead th{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gris-2);font-weight:700;background:var(--gris-4);border-bottom:1px solid var(--gris-2);}
+  tbody tr:last-child td{border-bottom:none;}
+  td.num{font-family:"Courier New",monospace;font-variant-numeric:tabular-nums;font-weight:700;}
+  td.idx{font-family:"Courier New",monospace;color:var(--gris-2);width:1%;}
+  td.que{font-weight:700;min-width:11rem;}
+  tr.valida{background:var(--gris-4);}
+  a.inline{color:var(--negro);text-decoration:none;border-bottom:2px solid var(--rojo);}
+  a.inline:hover{background:var(--rojo);color:var(--blanco);border-bottom-color:var(--rojo);}
+  a.inline:focus-visible{outline:2px solid var(--rojo);outline-offset:2px;}
+  .dato{font-family:"Courier New",monospace;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--gris-2);display:block;margin-top:.25rem;font-weight:400;}
+  .tag{display:inline-block;font-size:.66rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;padding:.28rem .55rem;white-space:nowrap;}
+  .tag-ok{background:var(--negro);color:var(--blanco);}
+  .tag-medio{border:1px solid var(--gris-2);color:var(--gris-1);}
+  .tag-no{border:1px solid var(--rojo);color:var(--rojo);}
+  .ficha{border:1px solid var(--gris-3);margin-top:1.6rem;}
+  .ficha.top{border:1px solid var(--negro);}
+  .ficha-head{display:flex;gap:1.4rem;align-items:flex-start;padding:1.6rem 1.8rem 1.3rem;border-bottom:1px solid var(--gris-3);flex-wrap:wrap;}
+  .puesto{font-size:2.6rem;font-weight:800;line-height:.85;color:var(--gris-3);font-variant-numeric:tabular-nums;}
+  .ficha.top .puesto{color:var(--rojo);}
+  .ficha-titulo{flex:1;min-width:15rem;}
+  .ficha-titulo h3{margin-bottom:.4rem;}
+  .ficha-titulo .meta{font-family:"Courier New",monospace;font-size:.8rem;color:var(--gris-2);font-variant-numeric:tabular-nums;}
+  .ficha-cuerpo{padding:1.6rem 1.8rem 1.8rem;}
+  .ficha-cuerpo p{margin-bottom:.9rem;max-width:64ch;}
+  .ficha-cuerpo p:last-child{margin-bottom:0;}
+  .ficha-cuerpo .caja p{margin-bottom:.6rem;}
+  .serie{font-family:"Courier New",monospace;font-size:.82rem;font-weight:700;background:var(--negro);color:var(--blanco);padding:.8rem 1.1rem;margin:0 0 1.2rem;overflow-x:auto;white-space:nowrap;}
+  .serie .r{color:#ff6b6b;}
+  footer{margin-top:6rem;padding-top:1.4rem;border-top:1px solid var(--gris-3);display:flex;flex-wrap:wrap;gap:.5rem 2rem;font-size:.75rem;letter-spacing:.06em;color:var(--gris-2);}
+  @media (max-width:820px){
+    .hoja{padding:5vh 6vw 8vh;}
+    .ficha-head,.ficha-cuerpo{padding-left:1.2rem;padding-right:1.2rem;}
+    .puesto{font-size:2rem;}
+  }
+  @media print{
+    body{font-size:11pt;}
+    .hoja{max-width:none;padding:0;}
+    section{page-break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+  <!-- ============ 1 · ENCABEZADO ============ -->
+  <header class="masthead">
+    <div class="kicker">Auditoría de shortlist · <span class="num">2026-12-23</span> · Meta Ads Library</div>
+    <h1>Seis cazados, <em>uno pasa</em>:<br>y no es el de la tarjeta</h1>
+    <p class="sub">El que sostiene la página de Larissa M desde hace <span class="b">115 días</span> es el
+      <span class="b">kit de documentos para HOF (estética)</span>, no el kit odontológico que mostraba la tarjeta.
+      Los otros cinco no llegan al umbral o fallan por estructura.</p>
+    <div class="tablero">
+      <div><span class="n">06</span><span class="k">Filas recibidas</span></div>
+      <div><span class="n">06</span><span class="k">Anunciantes reales</span></div>
+      <div><span class="n">05</span><span class="k">Fuera</span></div>
+      <div><span class="n ok">01</span><span class="k">Validados</span></div>
+    </div>
+  </header>
+
+  <!-- ============ NOTA DE APERTURA ============ -->
+  <div class="aviso">
+    <span class="pt"></span>
+    <div>
+      <span class="etq">Cómo abrir este informe</span>
+      <p><b>Abrilo en Google Chrome</b> — doble clic sobre el archivo, o arrastralo a una pestaña del
+        navegador. Así funcionan todos los botones.</p>
+      <p>Si lo mirás dentro de un <b>visor de vista previa</b> —el de Claude, el del gestor de archivos,
+        el de un cliente de correo— <b>los botones de Ads Library no van a funcionar</b>: esos visores
+        abren el enlace sin la parte que va después del signo de pregunta, y ahí es justamente donde
+        viaja el anunciante, así que la biblioteca muestra su pantalla de inicio en vez de la página que
+        buscabas. Los botones de landing sí funcionan, porque esas direcciones no tienen esa parte.</p>
+      <p>Y si aun así un botón no abre lo que dice: <b>la dirección está escrita debajo de cada botón</b>
+        y al final, en <b>Direcciones completas</b>. Se copia y se pega en el navegador.</p>
+    </div>
+  </div>
+
+  <!-- ============ 2 · EL HALLAZGO ============ -->
+  <div class="caja negra" style="margin-top:2.6rem">
+    <span class="etq">El hallazgo que ordena la lista</span>
+    <p><span class="b">La tarjeta y el ganador no son el mismo producto.</span> La tarjeta de Larissa M hablaba del
+      kit de 76 documentos odontológicos (R$ 97). Medido: <span class="b">0 de 11</span> anuncios odontológicos
+      llevan 8 días o más (10 nacieron hoy, uno hace 7). Lo que sostiene la página es el
+      <span class="b">Kit de Documentos para HOF</span> (R$ 147): <span class="b">≥ 22 anuncios</span> con 8+ días,
+      apilados en tandas a 9 · 31 · 33 · 60 · 115 días, todos hacia la misma vitrina y el mismo checkout.</p>
+    <p>Del resto, el más cercano es Coordenação Pronta: 30 de 74 anuncios con 8+ días, pero repartidos en
+      <span class="b">cuatro landings distintas</span> (máximo medido por oferta: 8). Y la segunda página con más
+      evidencia por oferta —Academia Contable, 40 de 47— vende por <span class="b">WhatsApp</span>, un embudo que
+      esta auditoría descarta.</p>
+  </div>
+
+  <!-- ============ 3 · EL UMBRAL ============ -->
+  <section>
+    <div class="sec-head">
+      <span class="kicker">Criterio</span>
+      <h2>El umbral que se <em>aplicó</em></h2>
+    </div>
+    <div class="mapa">
+      <div class="fila"><span class="fn">15</span><span class="ft">anuncios activos</span><span class="fg">ARSENAL</span></div>
+      <div class="fila"><span class="fn">8</span><span class="ft">días o más corriendo (creados antes del 2026-12-16)</span><span class="fg">PERMANENCIA</span></div>
+      <div class="fila destacada"><span class="fn">1</span><span class="ft">sola oferta, verificada en el embudo</span><span class="fg">LA QUE NADIE MIRA</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 4 · DIAGNÓSTICO DE MÉTODO ============ -->
+  <section>
+    <div class="sec-head">
+      <span class="kicker">Diagnóstico</span>
+      <h2>Cómo se <em>armó la lista</em></h2>
+    </div>
+    <p class="lede">La lista salió de una caza automática que mide con la API, sin entrar al embudo.
+      <span class="b">Esto conviene corregir</span> antes de la próxima ronda.</p>
+    <div class="rejilla" style="margin-top:2rem">
+      <article class="alerta">
+        <span class="cifra">1 de 6</span>
+        <h3>El producto de la tarjeta no era el ganador</h3>
+        <p>Larissa M: la tarjeta describía el kit odontológico (nacido esta semana); la cohorte de 115 días es del kit HOF. Sin abrir la landing y recontar por oferta, se modela el producto equivocado.</p>
+      </article>
+      <article class="alerta">
+        <span class="cifra">4 de 6</span>
+        <h3>Páginas que corren varias ofertas</h3>
+        <p>Mapas Visuais (≥ 10 micrositios <span class="mono">.pages.dev</span>, 3-6 anuncios cada uno), Coordenação Pronta (4 landings), MZ Materiais (MTC, dietas, NRs, jardinería, velas, jabón) y Academia Contable (4 productos). El conteo de página suma ofertas que no se suman.</p>
+      </article>
+      <article class="alerta">
+        <span class="cifra">5 de 6</span>
+        <h3>Cifras de la bandeja eran pisos o estaban viejas</h3>
+        <p>Larissa «≥ 32 / 63» → real 31 / 49. Coordenação Pronta «≥ 11 / 73» → real 30 / 74. Coordenação em Dia «14 / 30» → hoy 0 activos. Mapas Visuais «~54 / 95» → real 39 / 78. Academia Contable «37 / 47» → real 40 / 47. Todas se reemplazaron por conteo exacto.</p>
+      </article>
+      <article class="alerta">
+        <span class="cifra">1</span>
+        <h3>Criterios distintos entre la caza y la auditoría</h3>
+        <p>La caza acepta embudo por WhatsApp y vara de 10 anuncios con 7+ días; esta auditoría descarta el embudo por DM y pide 15 con 8+ días. Academia Contable cae solo por esa diferencia: conviene decidir cuál criterio manda.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 5 · LA TABLA COMPLETA ============ -->
+  <section>
+    <div class="sec-head">
+      <span class="kicker">Todas, medidas</span>
+      <h2>Cohorte 8+ / <em>activos</em></h2>
+    </div>
+    <p class="lede">Van <span class="b">todas</span> las filas, incluidas las descartadas. El nombre
+      de cada anunciante abre su biblioteca, con el mismo país con que se contó.</p>
+    <div class="tablewrap" style="margin-top:1.6rem">
+      <table>
+        <thead>
+          <tr><th>#</th><th>Producto</th><th>Cohorte 8+ / activos</th><th>Antigüedad</th>
+              <th>Oferta verificada</th><th>Motivo</th><th>Veredicto</th></tr>
+        </thead>
+        <tbody>
+          <tr class="valida">
+            <td class="idx">01</td>
+            <td class="que"><a class="inline" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=BR&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=100994798301898">Larissa M</a><span class="dato">kit documentos HOF · portugués · BR</span></td>
+            <td class="num">≥ 22 / 29 (HOF)<span class="dato">piso por palabra clave</span>31 / 49 (página)<span class="dato">exacta · API completa</span>0 / 11 (odonto)<span class="dato">exacta</span></td>
+            <td class="num">115 d (HOF)<span class="dato">181 d en la página</span>6,9 d (odonto)</td>
+            <td>Una: kit HOF, vitrina → Hotmart</td>
+            <td>Tandas escalonadas 9·31·33·60·115 d. El kit odonto (el de la tarjeta) nació esta semana. 9 anuncios viejos sin clasificar.</td>
+            <td><span class="tag tag-ok">Validado</span><span class="dato">solo el kit HOF</span></td>
+          </tr>
+          <tr>
+            <td class="idx">02</td>
+            <td class="que"><a class="inline" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=BR&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=1316538911539485">Mapas Visuais &amp; ilustrados</a><span class="dato">PDF multi-tema · portugués · BR</span></td>
+            <td class="num">39 / 78<span class="dato">exacta · biblioteca web</span>máx. 6 por tema<span class="dato">exacta por palabra clave</span></td>
+            <td class="num">≥ 42 d<span class="dato">piso (50 de 78 vistos)</span></td>
+            <td><span class="b">≥ 10 ofertas</span> (cada tema, su <span class="mono">.pages.dev</span>)</td>
+            <td>Catálogo: dibujo mecánico 6 anuncios, anatomía 5, refrigeración 3. Parte (runas y brujas, etiqueta) cae en nichos excluidos.</td>
+            <td><span class="tag tag-no">Descartado</span></td>
+          </tr>
+          <tr>
+            <td class="idx">03</td>
+            <td class="que"><a class="inline" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=BR&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=844848748719291">MZ Materiais</a> («Fernanda Ribeiro»)<span class="dato">PDF visual R$ 3,90 · portugués · BR</span></td>
+            <td class="num">12 / 40<span class="dato">exacta · API completa</span></td>
+            <td class="num">28 d<span class="dato">exacta</span></td>
+            <td>Varias: MTC, dietas, NRs, botánica, jardinería, velas, jabón, ortografía</td>
+            <td>28 de 40 son de esta semana; los 12 con 8+ días se reparten en 2-3 temas. Precio en el piso del mercado (R$ 3,90). Landing no abierta.</td>
+            <td><span class="tag tag-medio">No validado</span></td>
+          </tr>
+          <tr>
+            <td class="idx">04a</td>
+            <td class="que"><a class="inline" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=BR&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=1367251416473570">Coordenação Pronta</a><span class="dato">kit gestión escolar · portugués · BR</span></td>
+            <td class="num">30 / 74<span class="dato">exacta · biblioteca web</span>máx. 8 por oferta<span class="dato">piso por palabra clave</span></td>
+            <td class="num">≥ 37 d<span class="dato">piso</span></td>
+            <td><span class="b">4 landings</span> <span class="mono">.vercel.app</span>: coordenação, direção, orientação, PDDE</td>
+            <td>Por palabra clave: «direção» 8 de 33, coordenadora 7 de 15, PDDE 4 de 11, orientadora 2 de 4 (se solapan). Ninguna llega a 15. Ocho anuncios de «coordenadora» cruzan los 8 días entre hoy y el 30/12.</td>
+            <td><span class="tag tag-medio">No validado</span><span class="dato">re-medir 2026-12-30</span></td>
+          </tr>
+          <tr>
+            <td class="idx">04b</td>
+            <td class="que"><a class="inline" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=BR&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=1400073156518188">Coordenação em Dia</a><span class="dato">kit gestión escolar · portugués · BR</span></td>
+            <td class="num">0 / 0<span class="dato">exacta · API y web</span></td>
+            <td class="num">—</td>
+            <td>No medible hoy</td>
+            <td>Sin anuncios activos hoy. La bandeja de ayer decía 14 / 30: los apagó o cambió de página.</td>
+            <td><span class="tag tag-medio">No validado</span></td>
+          </tr>
+          <tr>
+            <td class="idx">05</td>
+            <td class="que"><a class="inline" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=CO&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=1118542624667712">Academia Contable</a><span class="dato">plantilla finanzas 2027 · español · CO</span></td>
+            <td class="num">40 / 47 (Mis Finanzas)<span class="dato">exacta · API completa</span>55 / 110 (página)<span class="dato">exacta · web</span></td>
+            <td class="num">~23 d<span class="dato">exacta (oferta)</span></td>
+            <td>La página corre 4 productos; «Mis Finanzas en Orden 2027» es una</td>
+            <td>El botón del anuncio va a <span class="mono">api.whatsapp.com</span>: la plantilla se entrega «por WhatsApp» y el pago es un «aporte» posterior. Embudo por DM: la venta la cierra una persona.</td>
+            <td><span class="tag tag-no">Descartado</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ============ 6 · EL RANKING ============ -->
+  <section>
+    <div class="sec-head">
+      <span class="kicker">Ordenados por evidencia</span>
+      <h2>El que <em>pasa</em></h2>
+    </div>
+
+    <article class="ficha top">
+      <div class="ficha-head">
+        <div class="puesto">1</div>
+        <div class="ficha-titulo">
+          <h3>Kit de Documentos para HOF — Larissa M</h3>
+          <p class="meta">Estética / harmonização orofacial · portugués · R$ 147 · cohorte ≥ 22 / 29 · 115 días · puntaje 8/9</p>
+          <div class="chips">
+            <a class="chip" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=BR&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=100994798301898"><span class="dot"></span>Ads Library</a>
+            <a class="chip" target="_blank" rel="noopener" href="https://vitrinedaestetica.com.br/estetica-premium/"><span class="dot"></span>Landing HOF</a>
+            <a class="chip" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?id=1071014772240365"><span class="dot"></span>Creativo de 115 días</a>
+            <a class="chip" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?id=1288829623379497"><span class="dot"></span>Creativo de 62 días</a>
+            <a class="chip" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?id=2236055523612187"><span class="dot"></span>Creativo de 9 días</a>
+          </div>
+          <div class="urls">
+            <span class="u">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=BR&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=100994798301898</span>
+            <span class="u">https://vitrinedaestetica.com.br/estetica-premium/</span>
+            <span class="u">https://www.facebook.com/ads/library/?id=1071014772240365</span>
+            <span class="u">https://www.facebook.com/ads/library/?id=1288829623379497</span>
+            <span class="u">https://www.facebook.com/ads/library/?id=2236055523612187</span>
+          </div>
+        </div>
+      </div>
+      <div class="ficha-cuerpo">
+        <p><span class="b">El hallazgo medido.</span> De los 49 anuncios activos de la página, 29 son del kit HOF y 22 de esos
+          llevan 8 días o más (piso: otros 9 anuncios viejos no se pudieron clasificar y probablemente son del mismo kit,
+          lo que subiría la cohorte hasta 31). El más viejo de la oferta tiene 115 días; el más viejo de la página, 181.
+          Las tandas se apilan mes a mes: cada una se dejó viva porque pagó.</p>
+        <div class="serie">cohortes: <span class="r">115</span> · 62 · 60 · 33 · 31 · 10 · 9 días &nbsp;·&nbsp; página: 181 · ~100 · 59</div>
+        <p class="cita">«Atender bem não basta. É preciso parecer profissional.» — el título repetido en 23 de los 49 anuncios.</p>
+        <p class="cita">«Você pode ser excelente tecnicamente. Mas se o seu atendimento é confuso, improvisado ou mal explicado, a paciente sente, mesmo sem falar nada.»</p>
+        <p class="cita">«“Dra., esse valor era de qual etapa mesmo?” Abre o orçamento que você entregou e vê se dá pra entender.»</p>
+        <p><span class="b">Embudo verificado.</span> El anuncio lleva a <span class="mono">vitrinedaestetica.com.br</span>: página larga de venta
+          («Mais de 120 documentos e materiais visuais prontos para transformar seus atendimentos», editables en Canva + PDF,
+          acceso vitalicio) → <span class="b">checkout directo en Hotmart</span>: <span class="b">R$ 147 a la vista o 12x R$ 15,20</span>,
+          ancla tachada R$ 497, 15 días de garantía. Tras la compra: upsell de <span class="b">«Personalização Profissional»</span>
+          (servicio de personalizar los documentos con la identidad del profesional) a R$ 847 (de R$ 997), downsell a R$ 397, y un segundo kit
+          (pasta sanitaria / vigilancia) a R$ 147. Es el mismo checkout detrás de todas las versiones de la landing.</p>
+        <div class="caja roja">
+          <span class="etq">Lo que hay que mirar</span>
+          <p><span class="b">1 · El producto de la tarjeta (odonto, R$ 97) no está validado:</span> 11 anuncios, todos de los últimos 7 días. Es la misma operadora expandiendo el molde; sirve como señal de que lo siguen probando, no como oferta a copiar hoy.</p>
+          <p><span class="b">2 · El upsell grande es un servicio manual</span> de diseño. El kit se modela solo; esa parte no se copia sin alguien que la entregue.</p>
+          <p><span class="b">3 · Son documentos clínicos con peso legal</span> (consentimientos, contratos, plan de tratamiento). La normativa de cada mercado cambia: el contenido hay que validarlo localmente, no traducirlo.</p>
+          <p><span class="b">4 · La página lleva nombre de persona</span> (Larissa M) aunque el producto se anuncia con marca de producto; no se vio una escalera de mentoría. Falta confirmar si hay cara fija en los creativos.</p>
+          <p><span class="b">5 · Ya existe una versión en español</span> (página «Kit de Documentos para AOF (Español)» con checkout propio): el hueco de arbitraje hacia el mercado hispano está parcialmente ocupado por la misma operadora.</p>
+        </div>
+        <div class="caja negra">
+          <span class="etq">Por qué se modela</span>
+          <p>Un producto, un avatar, un entregable digital reproducible, con precio y checkout visibles y una escalera de upsell/downsell que ya se probó. Y tiene lo que no se falsifica: tandas de anuncios a 9, 31, 60 y 115 días, apiladas mes a mes. Es la única oferta de las seis con permanencia sostenida y una sola landing.</p>
+        </div>
+        <p style="margin-top:1.2rem"><span class="b">Puntaje (0-3):</span> Evidencia <span class="r">3</span> (escalonamiento con anuncios de 60 y 115 días) ·
+          Modelabilidad <span class="r">2</span> (documentos con peso legal y un upsell que es servicio) ·
+          Economía <span class="r">3</span> (precio visible, checkout directo, upsell y downsell).</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- ============ 7 · FUERA Y PENDIENTE ============ -->
+  <section>
+    <div class="sec-head">
+      <span class="kicker">Cierre</span>
+      <h2>Lo que queda <em>fuera</em></h2>
+    </div>
+    <div class="rejilla">
+      <article class="alerta">
+        <h3>Descartados por estructura</h3>
+        <p><span class="b">Mapas Visuais &amp; ilustrados</span> — catálogo. Cada anuncio lleva a un micrositio distinto (<span class="mono">mecanico-visual</span>, <span class="mono">anatomia-descomplicada</span>, <span class="mono">mapas-refrigeracao</span>…); ningún tema pasa de 6 anuncios.</p>
+        <p><span class="b">Academia Contable</span> — embudo por WhatsApp: el anuncio abre <span class="mono">api.whatsapp.com</span> y la plantilla se entrega «por WhatsApp», con pago posterior como «aporte». Con 40 de 47 en cohorte sería la segunda mejor medición de la lista.</p>
+      </article>
+      <article class="alerta">
+        <h3>No validados, con su número</h3>
+        <p><span class="b">Coordenação Pronta</span> — 30 / 74 sumados en 4 landings; máximo medido por oferta, 8. Es la familia más cercana y la única que puede cruzar la línea: re-medir el 2026-12-30.</p>
+        <p><span class="b">MZ Materiais</span> — 12 / 40, 28 días de antigüedad máxima, varios temas.</p>
+        <p><span class="b">Coordenação em Dia</span> — 0 activos hoy.</p>
+        <p><span class="b">Larissa M · kit odonto</span> — 0 / 11, nacido esta semana.</p>
+      </article>
+      <article class="alerta">
+        <h3>Sin verificar y qué falta</h3>
+        <p>Larissa M: 9 anuncios de 33 a 181 días sin clasificar (ni «HOF» ni «odontológicos» en el texto). Para cerrarlos hay que abrir cada uno y leer el dominio.</p>
+        <p>Coordenação Pronta: 12 anuncios de la cohorte sin asignar a una landing. Para cerrarlo, abrir los ~30 anuncios de la cohorte uno por uno.</p>
+        <p>MZ Materiais: no se abrieron sus landings ni su checkout.</p>
+      </article>
+    </div>
+    <div class="caja" style="margin-top:2.2rem">
+      <span class="etq">Veredicto de competencia (parcial)</span>
+      <p>El molde «kit de documentos prontos para un profesional» aparece en varios operadores de la misma lista (estética, odontología, gestión escolar) y, según la bandeja de la caza, en al menos cinco más de gestión escolar y uno de contabilidad. <span class="b">Esto no se midió en esta auditoría.</span> Si se confirma, el formato está validado pero abarrotado en su mercado de origen, y la ventaja está en llevarlo a un mercado donde nadie lo venda.</p>
+    </div>
+  </section>
+
+  <!-- ============ DIRECCIONES COMPLETAS ============ -->
+  <section class="dirs">
+    <div class="sec-head">
+      <span class="kicker">Para copiar y pegar</span>
+      <h2>Direcciones <em>completas</em></h2>
+    </div>
+    <p class="lede">Cada acceso del informe, escrito. <span class="b">Si el botón no funciona, esto siempre funciona.</span>
+      Una fila por anunciante, con su biblioteca y su landing, más los creativos citados. Sin acortar.</p>
+    <div style="margin-top:1.6rem">
+      <div class="fila-dir">
+        <span class="nom">Larissa M — Ads Library (BR)</span>
+        <span class="u">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=BR&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=100994798301898</span>
+        <span class="u">https://vitrinedaestetica.com.br/estetica-premium/</span>
+        <span class="u">https://vitrinedaestetica.com.br/kit-odonto-06/</span>
+      </div>
+      <div class="fila-dir">
+        <span class="nom">Larissa M — creativos citados</span>
+        <span class="u">https://www.facebook.com/ads/library/?id=1071014772240365</span>
+        <span class="u">https://www.facebook.com/ads/library/?id=1288829623379497</span>
+        <span class="u">https://www.facebook.com/ads/library/?id=2236055523612187</span>
+        <span class="u">https://www.facebook.com/ads/library/?id=1472436938388651</span>
+      </div>
+      <div class="fila-dir">
+        <span class="nom">Mapas Visuais &amp; ilustrados — Ads Library (BR)</span>
+        <span class="u">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=BR&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=1316538911539485</span>
+        <span class="u">https://mecanico-visual.pages.dev</span>
+        <span class="u">https://anatomia-descomplicada.pages.dev</span>
+        <span class="u">https://mapas-refrigeracao.pages.dev</span>
+      </div>
+      <div class="fila-dir">
+        <span class="nom">MZ Materiais — Ads Library (BR)</span>
+        <span class="u">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=BR&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=844848748719291</span>
+      </div>
+      <div class="fila-dir">
+        <span class="nom">Coordenação Pronta — Ads Library (BR)</span>
+        <span class="u">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=BR&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=1367251416473570</span>
+        <span class="u">https://coordenacao-pronta-2027.vercel.app</span>
+        <span class="u">https://direcao-pronta-2027.vercel.app</span>
+        <span class="u">https://orientacao-pronta-2027.vercel.app</span>
+        <span class="u">https://pdde-pronto-2027.vercel.app</span>
+      </div>
+      <div class="fila-dir">
+        <span class="nom">Coordenação em Dia — Ads Library (BR)</span>
+        <span class="u">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=BR&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=1400073156518188</span>
+      </div>
+      <div class="fila-dir">
+        <span class="nom">Academia Contable — Ads Library (CO)</span>
+        <span class="u">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=CO&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=1118542624667712</span>
+        <span class="u">https://www.facebook.com/ads/library/?id=2328184441445512</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Auditoría de shortlist</span>
+    <span>Fuente: Meta Ads Library, 2026-12-23</span>
+    <span>Umbral: 15 anuncios · 8+ días · misma oferta</span>
+  </footer>
+
+</div>
+</body>
+</html>

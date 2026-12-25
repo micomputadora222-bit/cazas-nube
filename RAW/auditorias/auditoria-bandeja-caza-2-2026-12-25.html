@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auditoría de la bandeja de caza (2.ª tanda) — 2026-12-25</title>
+<style>
+  :root{--negro:#111111;--gris-1:#555555;--gris-2:#999999;--gris-3:#e8e8e8;--gris-4:#f6f6f6;--blanco:#ffffff;--rojo:#d92323;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;background:var(--blanco);color:var(--negro);-webkit-font-smoothing:antialiased;line-height:1.55;}
+  .hoja{max-width:60rem;margin:0 auto;padding:7vh 6vw 12vh;}
+  .kicker{font-size:.8rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gris-2);font-weight:600;}
+  .kicker .num{color:var(--rojo);}
+  h1{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:800;line-height:1.03;letter-spacing:-.02em;margin:1.6rem 0 0;text-wrap:balance;}
+  h2{font-size:clamp(1.7rem,3.8vw,2.6rem);font-weight:800;line-height:1.1;letter-spacing:-.02em;}
+  h3{font-size:clamp(1.15rem,2vw,1.5rem);font-weight:800;line-height:1.2;letter-spacing:-.01em;}
+  h1 em,h2 em,h3 em{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:500;color:var(--rojo);letter-spacing:0;}
+  .sub{font-size:clamp(1.05rem,1.7vw,1.3rem);color:var(--gris-1);margin-top:1.4rem;max-width:54ch;line-height:1.5;}
+  p,li{font-size:1.02rem;line-height:1.6;}
+  .b{font-weight:700;}
+  .r{color:var(--rojo);font-weight:700;}
+  .mono{font-family:"Courier New",monospace;font-variant-numeric:tabular-nums;}
+  header.masthead{border-bottom:3px solid var(--negro);padding-bottom:2.4rem;}
+  .tablero{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1px;background:var(--gris-3);border:1px solid var(--gris-3);margin-top:2.6rem;}
+  .tablero div{background:var(--blanco);padding:1.1rem 1.2rem;}
+  .tablero .n{font-size:2.2rem;font-weight:800;line-height:1;display:block;font-variant-numeric:tabular-nums;letter-spacing:-.03em;}
+  .tablero .n.ok{color:var(--rojo);}
+  .tablero .k{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gris-2);font-weight:600;margin-top:.7rem;display:block;}
+  section{margin-top:5.5rem;}
+  .sec-head{border-bottom:1px solid var(--gris-3);padding-bottom:.9rem;margin-bottom:2rem;}
+  .sec-head .kicker{display:block;margin-bottom:.7rem;}
+  .lede{color:var(--gris-1);max-width:62ch;margin-top:1.2rem;}
+  .lede .b{color:var(--negro);}
+  .caja{border:1px solid var(--gris-3);padding:1.4rem 1.6rem;margin-top:1.4rem;}
+  .caja.negra{background:var(--negro);color:var(--blanco);border:none;}
+  .caja.negra p{color:var(--blanco);}
+  .caja.negra p+p{margin-top:.8rem;}
+  .caja.roja{border-left:3px solid var(--rojo);}
+  .caja p+p{margin-top:.6rem;}
+  .caja .etq{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--rojo);display:block;margin-bottom:.7rem;}
+  .caja.negra .etq{color:var(--blanco);opacity:.6;}
+  .cita{border-left:3px solid var(--rojo);padding:.4rem 0 .4rem 1.4rem;font-size:1.02rem;color:var(--gris-1);margin:1rem 0;line-height:1.5;font-family:Georgia,"Times New Roman",serif;font-style:italic;max-width:62ch;}
+  .chip{display:inline-flex;align-items:center;gap:.6rem;padding:.5rem 1rem;border:1.5px solid var(--negro);font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;color:var(--negro);background:var(--blanco);}
+  .chip .dot{width:.55em;height:.55em;background:var(--rojo);border-radius:50%;flex:none;}
+  a.chip:hover{background:var(--negro);color:var(--blanco);}
+  a.chip:focus-visible{outline:2px solid var(--rojo);outline-offset:2px;}
+  .chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem;}
+  .urls{margin-top:1rem;padding-top:.8rem;border-top:1px dashed var(--gris-3);}
+  .urls .u{font-family:"Courier New",monospace;font-size:.72rem;color:var(--gris-1);word-break:break-all;display:block;margin-bottom:.45rem;line-height:1.5;}
+  .aviso{border:1px solid var(--negro);padding:1rem 1.2rem;margin-top:1.6rem;display:flex;gap:.9rem;align-items:flex-start;}
+  .aviso .pt{width:.6em;height:.6em;background:var(--rojo);border-radius:50%;flex:none;margin-top:.55em;}
+  .aviso p{font-size:.95rem;margin:0;}
+  .aviso .etq{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--rojo);display:block;margin-bottom:.6rem;}
+  .aviso p+p{margin-top:.7rem;}
+  .dirs .fila-dir{padding:.7rem 0;border-bottom:1px solid var(--gris-3);}
+  .dirs .fila-dir:last-child{border-bottom:none;}
+  .dirs .nom{font-weight:700;font-size:.95rem;}
+  .dirs .u{font-family:"Courier New",monospace;font-size:.72rem;color:var(--gris-1);word-break:break-all;display:block;margin-top:.2rem;line-height:1.5;}
+  .rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:2.2rem;}
+  .rejilla article{border-top:2px solid var(--negro);padding-top:1rem;}
+  .rejilla article.alerta{border-top-color:var(--rojo);}
+  .rejilla .cifra{font-size:1.9rem;font-weight:800;line-height:1;color:var(--rojo);font-variant-numeric:tabular-nums;display:block;margin-bottom:.6rem;}
+  .rejilla h3{font-size:1rem;font-weight:700;margin-bottom:.5rem;letter-spacing:0;}
+  .rejilla p{color:var(--gris-1);font-size:.95rem;}
+  .rejilla p+p{margin-top:.5rem;}
+  .mapa{display:flex;flex-direction:column;gap:.45rem;}
+  .mapa .fila{display:flex;align-items:center;gap:1.2rem;padding:.6rem .9rem;border:1px solid var(--gris-3);}
+  .mapa .fila .fn{color:var(--rojo);font-weight:800;min-width:1.6em;font-variant-numeric:tabular-nums;}
+  .mapa .fila .ft{font-weight:700;flex:1;}
+  .mapa .fila .fg{font-size:.7rem;font-weight:800;letter-spacing:.08em;background:var(--negro);color:var(--blanco);padding:.25rem .6rem;white-space:nowrap;}
+  .tablewrap{overflow-x:auto;border:1px solid var(--gris-3);}
+  table{border-collapse:collapse;width:100%;min-width:62rem;}
+  th,td{text-align:left;padding:.75rem .9rem;border-bottom:1px solid var(--gris-3);vertical-align:top;font-size:.9rem;}
+  thead th{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gris-2);font-weight:700;background:var(--gris-4);border-bottom:1px solid var(--gris-2);}
+  tbody tr:last-child td{border-bottom:none;}
+  td.num{font-family:"Courier New",monospace;font-variant-numeric:tabular-nums;font-weight:700;}
+  td.idx{font-family:"Courier New",monospace;color:var(--gris-2);width:1%;}
+  td.que{font-weight:700;min-width:11rem;}
+  tr.valida{background:var(--gris-4);}
+  a.inline{color:var(--negro);text-decoration:none;border-bottom:2px solid var(--rojo);}
+  a.inline:hover{background:var(--rojo);color:var(--blanco);}
+  .dato{font-family:"Courier New",monospace;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--gris-2);display:block;margin-top:.25rem;font-weight:400;}
+  .tag{display:inline-block;font-size:.66rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;padding:.28rem .55rem;white-space:nowrap;}
+  .tag-ok{background:var(--negro);color:var(--blanco);}
+  .tag-medio{border:1px solid var(--gris-2);color:var(--gris-1);}
+  .tag-no{border:1px solid var(--rojo);color:var(--rojo);}
+  .ficha{border:1px solid var(--gris-3);margin-top:1.6rem;}
+  .ficha.top{border:1px solid var(--negro);}
+  .ficha-head{display:flex;gap:1.4rem;align-items:flex-start;padding:1.6rem 1.8rem 1.3rem;border-bottom:1px solid var(--gris-3);flex-wrap:wrap;}
+  .puesto{font-size:2.6rem;font-weight:800;line-height:.85;color:var(--gris-3);font-variant-numeric:tabular-nums;}
+  .ficha.top .puesto{color:var(--rojo);}
+  .ficha-titulo{flex:1;min-width:15rem;}
+  .ficha-titulo h3{margin-bottom:.4rem;}
+  .ficha-titulo .meta{font-family:"Courier New",monospace;font-size:.8rem;color:var(--gris-2);font-variant-numeric:tabular-nums;}
+  .ficha-cuerpo{padding:1.6rem 1.8rem 1.8rem;}
+  .ficha-cuerpo p{margin-bottom:.9rem;max-width:64ch;}
+  .ficha-cuerpo p:last-child{margin-bottom:0;}
+  .ficha-cuerpo .caja p{margin-bottom:.6rem;}
+  .serie{font-family:"Courier New",monospace;font-size:.82rem;font-weight:700;background:var(--negro);color:var(--blanco);padding:.8rem 1.1rem;margin:0 0 1.2rem;overflow-x:auto;white-space:nowrap;}
+  .serie .r{color:#ff6b6b;}
+  footer{margin-top:6rem;padding-top:1.4rem;border-top:1px solid var(--gris-3);display:flex;flex-wrap:wrap;gap:.5rem 2rem;font-size:.75rem;letter-spacing:.06em;color:var(--gris-2);}
+  @media (max-width:820px){.hoja{padding:5vh 6vw 8vh;}.ficha-head,.ficha-cuerpo{padding-left:1.2rem;padding-right:1.2rem;}.puesto{font-size:2rem;}}
+  @media print{body{font-size:11pt;}.hoja{max-width:none;padding:0;}section{page-break-inside:avoid;}}
+</style>
+</head>
+<body>
+<div class="hoja">
+
+  <header class="masthead">
+    <div class="kicker">Auditoría de shortlist · 2.ª tanda · <span class="num">2026-12-25</span> · Meta Ads Library</div>
+    <h1>Seis cazados, <em>tres pasan</em>:<br>el primero ya vende en tienda propia</h1>
+    <p class="sub">La hoja de numerología de Hong Kong lleva <span class="b">84 de 107 anuncios</span> con 8 días o más, una sola oferta y checkout directo. Detrás vienen un pack de arte-terapia en hebreo y un kit contable de Guatemala. Los otros tres caen por estructura o por no llegar a 15.</p>
+    <div class="tablero">
+      <div><span class="n">06</span><span class="k">Filas recibidas</span></div>
+      <div><span class="n">06</span><span class="k">Anunciantes reales</span></div>
+      <div><span class="n">03</span><span class="k">Fuera</span></div>
+      <div><span class="n ok">03</span><span class="k">Validados</span></div>
+    </div>
+  </header>
+
+  <div class="aviso">
+    <span class="pt"></span>
+    <div>
+      <span class="etq">Cómo abrir este informe</span>
+      <p><b>Abrilo en Google Chrome</b> — doble clic sobre el archivo, o arrastralo a una pestaña del navegador. Así funcionan todos los botones.</p>
+      <p>Si lo mirás dentro de un <b>visor de vista previa</b> —el de Claude, el del gestor de archivos, el de un cliente de correo— <b>los botones de Ads Library no van a funcionar</b>: esos visores abren el enlace sin la parte que va después del signo de pregunta, y ahí es justamente donde viaja el anunciante, así que la biblioteca muestra su pantalla de inicio. Los botones de landing sí funcionan.</p>
+      <p>Y si aun así un botón no abre lo que dice: <b>la dirección está escrita debajo de cada botón</b> y al final, en <b>Direcciones completas</b>. Se copia y se pega en el navegador.</p>
+    </div>
+  </div>
+
+  <div class="caja negra" style="margin-top:2.6rem">
+    <span class="etq">El hallazgo que ordena la lista</span>
+    <p><span class="b">Las cifras de la bandeja estaban subestimadas.</span> La tarjeta de numerología decía «≥ 32 de 50 visibles» (un piso): medido con el filtro de fechas, son <span class="b">84 de 107</span>, con 19 anuncios de más de 25 días. La fila 2 del ranking (arte-terapia) y la 3 (kit contable) también aguantan el umbral, pero con menos margen.</p>
+    <p>Del otro lado, <span class="b">tres de seis se caen por lo que la nube no ve</span>: el embudo. Una página corre <span class="b">tres tiendas distintas</span> (Dragon Fire), otra vende por <span class="b">WhatsApp</span> (Academia Contable) y la tercera <span class="b">apagó el producto de la tarjeta</span> (Edukla: 0 anuncios de auriculoterapia hoy).</p>
+  </div>
+
+  <section>
+    <div class="sec-head"><span class="kicker">Criterio</span><h2>El umbral que se <em>aplicó</em></h2></div>
+    <div class="mapa">
+      <div class="fila"><span class="fn">15</span><span class="ft">anuncios activos</span><span class="fg">ARSENAL</span></div>
+      <div class="fila"><span class="fn">8</span><span class="ft">días o más corriendo (creados antes del 2026-12-17)</span><span class="fg">PERMANENCIA</span></div>
+      <div class="fila"><span class="fn">1</span><span class="ft">sola oferta, verificada en el embudo</span><span class="fg">LA QUE NADIE MIRA</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="kicker">Diagnóstico</span><h2>Cómo se <em>armó la lista</em></h2></div>
+    <p class="lede">Misma caja automática que la vez anterior: mide con la API y no entra al embudo. <span class="b">Esto conviene corregir</span> antes de la próxima ronda.</p>
+    <div class="rejilla" style="margin-top:2rem">
+      <article class="alerta">
+        <span class="cifra">1 de 6</span>
+        <h3>El producto de la tarjeta ya no corre</h3>
+        <p>Edukla: la tarjeta decía «10 anuncios de auriculoterapia de 7,2 a 7,7 días». Hoy hay <span class="mono">0</span>. Apagó ese producto antes de cruzar los 8 días; lo que sigue activo es música, teología y guitarra (nichos excluidos).</p>
+      </article>
+      <article class="alerta">
+        <span class="cifra">1 de 6</span>
+        <h3>Una página, tres ofertas</h3>
+        <p>Dragon Fire Method corre tres tiendas distintas (<span class="mono">financemanagement.app</span>, <span class="mono">projectmgt.app</span>, <span class="mono">technologymanagement.app</span>). La tarjeta sumaba 11 anuncios como si fueran uno; por oferta el máximo es 5.</p>
+      </article>
+      <article class="alerta">
+        <span class="cifra">2 de 6</span>
+        <h3>Pisos que eran mucho más</h3>
+        <p>Numerología: «≥ 32 / 50» → real 84 / 107. Arte-terapia: «25 / 49» → real 25 / 53. Ambas con el conteo exacto de la biblioteca web o de la consulta completa.</p>
+      </article>
+      <article class="alerta">
+        <span class="cifra">1</span>
+        <h3>Vara de la caza vs vara de la auditoría</h3>
+        <p>La caza acepta WhatsApp y pide 10 anuncios con 7+ días; esta auditoría descarta el embudo por DM y pide 15 con 8+. Academia Contable (Derecho Administrativo) cae por eso: 13 de 17 con 8+ y salida a <span class="mono">api.whatsapp.com</span>.</p>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="kicker">Todas, medidas</span><h2>Cohorte 8+ / <em>activos</em></h2></div>
+    <p class="lede">Van <span class="b">todas</span> las filas, incluidas las descartadas. El nombre de cada anunciante abre su biblioteca, con el mismo país con que se contó.</p>
+    <div class="tablewrap" style="margin-top:1.6rem">
+      <table>
+        <thead><tr><th>#</th><th>Producto</th><th>Cohorte 8+ / activos</th><th>Antigüedad</th><th>Oferta verificada</th><th>Motivo</th><th>Veredicto</th></tr></thead>
+        <tbody>
+          <tr class="valida">
+            <td class="idx">01</td>
+            <td class="que"><a class="inline" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=HK&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=1335881066285380">靈數師的工作箱</a><span class="dato">hoja Excel + informe PDF numerología · chino · HK</span></td>
+            <td class="num">84 / 107<span class="dato">exacta · filtro de fechas</span></td>
+            <td class="num">≥ 25 d<span class="dato">19 anuncios con 25+ d · exacta</span></td>
+            <td>Una: <span class="mono">lingshu-toolbox.impultienda.ar</span></td>
+            <td>Checkout directo, US$ 21 (tachado US$ 64), bump de cristales. Marca de empresa, sin cara. Tandas a 3, 6, 9, 12, 16, 17 d y más.</td>
+            <td><span class="tag tag-ok">Validado</span></td>
+          </tr>
+          <tr class="valida">
+            <td class="idx">02</td>
+            <td class="que"><a class="inline" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=GT&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=530640753468877">Ebookify</a><span class="dato">Kit Contable Práctico Guatemala · español · GT</span></td>
+            <td class="num">23 / 30<span class="dato">exacta · API completa</span></td>
+            <td class="num">≈ 43 d<span class="dato">exacta</span></td>
+            <td>Una: <span class="mono">ebokify.store</span></td>
+            <td>Página de producto: 6 cuadernillos + 70 ejercicios + 5 bonos, Q85 (tachado Q540), sube de precio el 1/1. 5 tandas: 43, 39, 29, 24, 11 d. Anuncios «por transferencia»: falta ver el checkout.</td>
+            <td><span class="tag tag-ok">Validado</span></td>
+          </tr>
+          <tr class="valida">
+            <td class="idx">03</td>
+            <td class="que"><a class="inline" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=IL&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=871403989384528">Alma Ferrer</a><span class="dato">pack 120 actividades arte-terapia · hebreo · IL</span></td>
+            <td class="num">25 / 53<span class="dato">exacta · 50 vistos + 3 más viejos</span></td>
+            <td class="num">≈ 25 d<span class="dato">piso (3 sin ver)</span></td>
+            <td>Una: <span class="mono">arttherapymaterials.com/l2</span> (2 de 2 anuncios abiertos)</td>
+            <td>PDF en hebreo, US$ 27 (tachado US$ 82), 4 bonos, garantía 7 días. Marca «Studio Alma». Los 28 anuncios de esta semana no cuentan.</td>
+            <td><span class="tag tag-ok">Validado</span><span class="dato">con margen chico</span></td>
+          </tr>
+          <tr>
+            <td class="idx">04</td>
+            <td class="que"><a class="inline" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=ES&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=163589696835008">Dragon Fire Method</a><span class="dato">300 plantillas Word/Excel · inglés · HK + ES/IT/FR/RO</span></td>
+            <td class="num">11 / 19 (HK)<span class="dato">exacta</span>16 / 28 (todos)<span class="dato">exacta</span>máx. 5 por oferta<span class="dato">exacta</span></td>
+            <td class="num">≈ 17 d<span class="dato">exacta</span></td>
+            <td><span class="b">3 tiendas</span>: finanzas 5, proyectos 3, TI 3</td>
+            <td>Cada área tiene su propio dominio y sus propios anuncios. Además 8 anuncios de otro creativo («The future depends…») sin oferta verificada.</td>
+            <td><span class="tag tag-medio">No validado</span></td>
+          </tr>
+          <tr>
+            <td class="idx">05</td>
+            <td class="que"><a class="inline" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=CO&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=1118542624667712">Academia Contable</a><span class="dato">esquemas Derecho Administrativo · español · CO</span></td>
+            <td class="num">13 / 17<span class="dato">exacta · API completa</span></td>
+            <td class="num">≈ 8,4 d<span class="dato">exacta</span></td>
+            <td>Una (CPACA); el botón va a <span class="mono">api.whatsapp.com</span></td>
+            <td>«Toca Más información y recibe la guía por WhatsApp. Primero la recibes y después haces tu aporte.» Embudo por DM. Además el contenido es ley colombiana (CPACA).</td>
+            <td><span class="tag tag-no">Descartado</span></td>
+          </tr>
+          <tr>
+            <td class="idx">06</td>
+            <td class="que"><a class="inline" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=CO&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=105761638107328">Edukla</a><span class="dato">atlas de auriculoterapia · español · CO</span></td>
+            <td class="num">0 / 0 (auriculoterapia)<span class="dato">exacta · consulta por palabra clave</span>≥ 50 / 76 (página)<span class="dato">piso · 50 vistos, todos con 8+ d</span></td>
+            <td class="num">—</td>
+            <td>No hay anuncios del producto</td>
+            <td>El SKU de la tarjeta ya no corre. Lo que queda activo es partituras de piano, teología avanzada y guitarra: nichos excluidos (música, religión).</td>
+            <td><span class="tag tag-no">Descartado</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="kicker">Ordenados por evidencia y puntaje</span><h2>Los que <em>pasan</em></h2></div>
+
+    <article class="ficha top">
+      <div class="ficha-head">
+        <div class="puesto">1</div>
+        <div class="ficha-titulo">
+          <h3>靈數師的工作箱 — Hoja Excel + informe PDF para numerólogos</h3>
+          <p class="meta">Numerología (cuadrícula de 9 casillas) · chino tradicional · US$ 21 · cohorte 84 / 107 · ≥ 25 días · puntaje 8/9</p>
+          <div class="chips">
+            <a class="chip" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=HK&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=1335881066285380"><span class="dot"></span>Ads Library</a>
+            <a class="chip" target="_blank" rel="noopener" href="https://lingshu-toolbox.impultienda.ar/"><span class="dot"></span>Landing</a>
+            <a class="chip" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?id=1726582959064147"><span class="dot"></span>Creativo de 9 días</a>
+            <a class="chip" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?id=1185852524024556"><span class="dot"></span>Creativo de 17 días</a>
+          </div>
+          <div class="urls">
+            <span class="u">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=HK&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=1335881066285380</span>
+            <span class="u">https://lingshu-toolbox.impultienda.ar/</span>
+            <span class="u">https://www.facebook.com/ads/library/?id=1726582959064147</span>
+            <span class="u">https://www.facebook.com/ads/library/?id=1185852524024556</span>
+          </div>
+        </div>
+      </div>
+      <div class="ficha-cuerpo">
+        <p><span class="b">El hallazgo medido.</span> 107 anuncios activos en Hong Kong; <span class="b">84 empezaron a correr antes del 17/12</span> (exacto, filtro de fechas) y <span class="b">19 antes del 30/11</span>. Es una campaña apilada tanda a tanda: la consulta completa muestra lotes de creación a 3, 6, 9, 12, 16 y 17 días, y los 57 anuncios que la consulta no alcanza a ver son todavía más viejos.</p>
+        <div class="serie">cohortes: 3 · 6 · <span class="r">9</span> · 12 · 16 · 17 d &nbsp;·&nbsp; 19 anuncios con 25+ d</div>
+        <p class="cita">«主命數、天賦數、加總過程、星座、流年數：輸入客人的西元生日，靈數盤分頁一次列好。»</p>
+        <p class="cita">«靈數師的工作箱 | 深夜，還在手算 | 客人的報告呢？ | 早就存成 PDF | 妳怎麼做到的？» — una de las series de títulos, en cartel de varias escenas.</p>
+        <p><span class="b">Embudo verificado.</span> El anuncio abre <span class="mono">lingshu-toolbox.impultienda.ar</span>: una sola página larga, 3 pasos, galería de las 7 pestañas del Excel y de las 10 páginas del informe, comparativa contra «hacerlo a mano» y contra webs de cálculo, lista de apilado de valor (NT$ 1.990 de «valor de referencia») y <span class="b">US$ 21 hoy (tachado US$ 64)</span>, pago único, 14 días de reembolso, entrega por email. Cuenta regresiva a un «precio de lanzamiento» que termina el 28/12 («después sube 30 %»). En el checkout hay un bump de combinación de cristales. Firma una empresa (<span class="mono">KALBERMATTER DIGITAL LLC</span>, Delaware), sin cara de persona.</p>
+        <div class="caja roja">
+          <span class="etq">Lo que hay que mirar</span>
+          <p><span class="b">1 · Es una herramienta, no un texto.</span> El valor está en un Excel con fórmulas y un informe auto-armado: se modela, pero hay que construirlo y probarlo.</p>
+          <p><span class="b">2 · El método es local.</span> La cuadrícula de 9 casillas (3-6-9 / 2-5-8 / 1-4-7), «líneas» y «números faltantes» es la numerología de Taiwán/HK. En Europa lo equivalente es la numerología pitagórica: no se traduce, se rehace.</p>
+          <p><span class="b">3 · Nicho esotérico en el borde.</span> No es «religión» ni «relaciones» de la lista de exclusiones, pero roza el territorio: lo decide el dueño.</p>
+          <p><span class="b">4 · Solo se abrió 1 anuncio.</span> Los 84 apuntan, por título y producto, a la misma oferta; falta confirmar el destino de las tandas más viejas una por una.</p>
+        </div>
+        <div class="caja negra">
+          <span class="etq">Por qué se modela</span>
+          <p>Es el único de la tanda con cohorte de 50+ y con anuncios de más de 25 días apilados. Un producto, un avatar (el consultor que entrega informes a clientes), un precio de US$ 21 con checkout directo y bump, y una promesa que se repite en decenas de ángulos. Es además la oferta con mejor ventaja de arbitraje sobre Europa, por no existir (no medido) en versión pitagórica con informe de marca blanca.</p>
+        </div>
+        <p style="margin-top:1.2rem"><span class="b">Puntaje (0-3):</span> Evidencia <span class="r">3</span> (84 de cohorte, anuncios de 25+ d apilados) · Modelabilidad <span class="r">2</span> (herramienta con fórmulas + método local) · Economía <span class="r">3</span> (US$ 21, checkout directo, bump).</p>
+      </div>
+    </article>
+
+    <article class="ficha">
+      <div class="ficha-head">
+        <div class="puesto">2</div>
+        <div class="ficha-titulo">
+          <h3>Kit Contable Práctico Guatemala — Ebookify</h3>
+          <p class="meta">Contabilidad por país · español · Q85 (≈ US$ 11) · cohorte 23 / 30 · ≈ 43 días · puntaje 6/9</p>
+          <div class="chips">
+            <a class="chip" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=GT&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=530640753468877"><span class="dot"></span>Ads Library</a>
+            <a class="chip" target="_blank" rel="noopener" href="https://www.ebokify.store/"><span class="dot"></span>Landing</a>
+            <a class="chip" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?id=1626136358995086"><span class="dot"></span>Creativo de 43 días</a>
+            <a class="chip" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?id=1520553780045453"><span class="dot"></span>Creativo de 5 días</a>
+          </div>
+          <div class="urls">
+            <span class="u">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=GT&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=530640753468877</span>
+            <span class="u">https://www.ebokify.store/</span>
+            <span class="u">https://www.facebook.com/ads/library/?id=1626136358995086</span>
+            <span class="u">https://www.facebook.com/ads/library/?id=1520553780045453</span>
+          </div>
+        </div>
+      </div>
+      <div class="ficha-cuerpo">
+        <p><span class="b">El número.</span> 30 anuncios activos en GT, todos visibles (exacto): <span class="b">23 con 8+ días</span>, 7 de esta semana. Cinco tandas apiladas a 43, 39, 29, 24 y 11 días, y los 29 enlaces de destino que ve la biblioteca son la misma dirección.</p>
+        <p class="cita">«¿Llevas las cuentas de tu negocio o estudias contaduría y todavía te enredas con el IVA, el ISR o la planilla?»</p>
+        <p class="cita">«Calcula el aguinaldo exacto» · «Deja de buscar en Google» · «70 casos de contabilidad de Guatemala, en PDF + Excel»</p>
+        <p><span class="b">Embudo verificado.</span> <span class="mono">ebokify.store</span> es una página de un solo producto (no un catálogo): 6 cuadernillos de +90 páginas, 70 ejercicios resueltos, 1 cuadernillo y 5 bonos de regalo, <b>Q85 tachado de Q540</b>, «sube de precio el 1 de enero», garantía 7 días. Entrega en PDF y Excel.</p>
+        <div class="caja roja">
+          <span class="etq">Lo que hay que mirar</span>
+          <p><span class="b">1 · Ley local.</span> IVA 12 %, ISR, Declaraguate, aguinaldo: todo el contenido es guatemalteco. Para España (IVA 21 %, autónomos, pagas extra) se reescribe entero, no se traduce.</p>
+          <p><span class="b">2 · Checkout sin abrir.</span> Dos anuncios de esta semana dicen «paga por transferencia»: falta ver si el botón lleva a un checkout o a un contacto manual. Si es manual, cambia el puntaje de Economía.</p>
+          <p><span class="b">3 · Precio bajo.</span> Q85 son unos US$ 11: es ticket de entrada, la economía depende del volumen.</p>
+        </div>
+        <p><span class="b">Puntaje (0-3):</span> Evidencia <span class="r">2</span> (antigüedad de 43 d, cohorte de 23) · Modelabilidad <span class="r">2</span> (PDF + Excel por país: hay que reescribirlo para la ley de cada mercado) · Economía <span class="r">2</span> (precio bajo, página de producto, bonos; checkout sin confirmar).</p>
+      </div>
+    </article>
+
+    <article class="ficha">
+      <div class="ficha-head">
+        <div class="puesto">3</div>
+        <div class="ficha-titulo">
+          <h3>120 actividades de arte-terapia — Alma Ferrer / Studio Alma</h3>
+          <p class="meta">Arte-terapia en PDF · hebreo · US$ 27 · cohorte 25 / 53 · ≈ 25 días · puntaje 6/9</p>
+          <div class="chips">
+            <a class="chip" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=IL&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=871403989384528"><span class="dot"></span>Ads Library</a>
+            <a class="chip" target="_blank" rel="noopener" href="https://www.arttherapymaterials.com/l2"><span class="dot"></span>Landing</a>
+            <a class="chip" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?id=2419991845470590"><span class="dot"></span>Creativo de 25 días</a>
+            <a class="chip" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?id=1166560119492127"><span class="dot"></span>Creativo de 12 días</a>
+          </div>
+          <div class="urls">
+            <span class="u">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=IL&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=871403989384528</span>
+            <span class="u">https://www.arttherapymaterials.com/l2</span>
+            <span class="u">https://www.facebook.com/ads/library/?id=2419991845470590</span>
+            <span class="u">https://www.facebook.com/ads/library/?id=1166560119492127</span>
+          </div>
+        </div>
+      </div>
+      <div class="ficha-cuerpo">
+        <p><span class="b">El número.</span> 53 activos en IL. De los 50 visibles, 22 llevan 8+ días y 28 son de esta semana; los 3 sin ver son más viejos, así que la cohorte es <span class="b">25 de 53</span>. Tandas a 25, 12 y 9 días. Es el número con menos margen de los tres: si se apagan 11 anuncios, cae del umbral.</p>
+        <p class="cita">«למטפלים, ליועצים ולאנשי חינוך: 120 פעילויות של טיפול באמנות, מוכנות להדפסה, למטופלים שקשה להם להיפתח.»</p>
+        <p class="cita">«כשהראש מלא, הדף עוזר» · «יום כבד? יש תרגיל לזה» · «לא צריך לדעת לצייר»</p>
+        <p><span class="b">Embudo verificado en 2 anuncios (de 2 abiertos).</span> Ambos van a <span class="mono">arttherapymaterials.com/l2</span>: «Studio Alma — libro digital de arte-terapia», 120 actividades + 4 bonos (48 tarjetas de emociones, mapa de emociones, 12 recorridos, diario de 21 días), PDF en hebreo, <b>US$ 27 tachado de US$ 82</b>, checkout propio en <span class="mono">/checkout</span>, garantía 7 días. Marca de estudio, sin cara de persona.</p>
+        <div class="caja roja">
+          <span class="etq">Lo que hay que mirar</span>
+          <p><span class="b">1 · Margen estrecho:</span> 25 contra un umbral de 15 y antigüedad de 25 días; es el más reciente del podio.</p>
+          <p><span class="b">2 · Solo 2 anuncios abiertos.</span> Hay 25 en la cohorte con títulos muy distintos entre sí; falta abrirlos uno por uno para confirmar que ninguno va a otra landing.</p>
+          <p><span class="b">3 · Cuidado con la promesa clínica.</span> Habla a terapeutas, orientadores y docentes; las preguntas frecuentes dicen que ayuda con ansiedad y estrés. En Europa conviene cuidar el texto.</p>
+          <p><span class="b">4 · Hay un hermano:</span> «Escuela Saludable» corre el mismo molde (74 anuncios, ≤ 6 d) según la bandeja: sin medir aquí.</p>
+        </div>
+        <p><span class="b">Puntaje (0-3):</span> Evidencia <span class="r">1</span> (cumple y poco más) · Modelabilidad <span class="r">3</span> (PDF imprimible, un avatar, nada que construir) · Economía <span class="r">2</span> (US$ 27, checkout propio, bonos; sin bump visto).</p>
+      </div>
+    </article>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="kicker">Cierre</span><h2>Lo que queda <em>fuera</em></h2></div>
+    <div class="rejilla">
+      <article class="alerta">
+        <h3>Descartados por estructura</h3>
+        <p><span class="b">Academia Contable · Derecho Administrativo</span> — embudo por WhatsApp («recibe la guía por WhatsApp… primero la recibes y después haces tu aporte»). Con 13 de 17 con 8+ días, sería el que más cerca queda; en 1-2 días tendría 17.</p>
+        <p><span class="b">Edukla · auriculoterapia</span> — el producto de la tarjeta dejó de anunciarse (0 anuncios hoy). Lo que sigue corriendo (partituras, teología, guitarra) son nichos excluidos.</p>
+      </article>
+      <article class="alerta">
+        <h3>No validado, con su número</h3>
+        <p><span class="b">Dragon Fire Method</span> — 11 / 19 en HK y 16 / 28 sumando ES/IT/FR/RO, pero repartidos en tres tiendas: finanzas 5, proyectos 3, TI 3 (más 5 anuncios de otro creativo sin oferta verificada). Ninguna oferta llega a 15. Hoy no es modelable como pack único.</p>
+      </article>
+      <article class="alerta">
+        <h3>Sin verificar y qué falta</h3>
+        <p>Numerología: abrir las tandas de 25+ d una por una para confirmar la misma landing.</p>
+        <p>Arte-terapia: abrir el resto de la cohorte (25) y confirmar que ninguno va a otra página.</p>
+        <p>Kit contable: ver el botón del checkout y si «por transferencia» lleva a un contacto manual.</p>
+        <p>Dragon Fire: abrir los 5 anuncios «The future depends on what we do in the present.»</p>
+      </article>
+    </div>
+    <div class="caja" style="margin-top:2.2rem">
+      <span class="etq">Veredicto de competencia (parcial)</span>
+      <p>Para los tres validados, según la bandeja de la caza, existen operadores hermanos (Escuela Saludable en arte-terapia; la fábrica «kit contable por país» de Obrakit y Kit Contable México). <span class="b">No se midieron aquí</span>, así que no se afirma saturación. Sí se midió que la hoja de numerología es producto de una sola tienda con una sola oferta.</p>
+    </div>
+  </section>
+
+  <section class="dirs">
+    <div class="sec-head"><span class="kicker">Para copiar y pegar</span><h2>Direcciones <em>completas</em></h2></div>
+    <p class="lede">Cada acceso del informe, escrito. <span class="b">Si el botón no funciona, esto siempre funciona.</span></p>
+    <div style="margin-top:1.6rem">
+      <div class="fila-dir"><span class="nom">靈數師的工作箱 — Ads Library (HK) y landing</span>
+        <span class="u">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=HK&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=1335881066285380</span>
+        <span class="u">https://lingshu-toolbox.impultienda.ar/</span>
+        <span class="u">https://www.facebook.com/ads/library/?id=1726582959064147</span>
+        <span class="u">https://www.facebook.com/ads/library/?id=1185852524024556</span></div>
+      <div class="fila-dir"><span class="nom">Ebookify — Ads Library (GT) y landing</span>
+        <span class="u">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=GT&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=530640753468877</span>
+        <span class="u">https://www.ebokify.store/</span>
+        <span class="u">https://www.facebook.com/ads/library/?id=1626136358995086</span>
+        <span class="u">https://www.facebook.com/ads/library/?id=1520553780045453</span></div>
+      <div class="fila-dir"><span class="nom">Alma Ferrer — Ads Library (IL) y landing</span>
+        <span class="u">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=IL&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=871403989384528</span>
+        <span class="u">https://www.arttherapymaterials.com/l2</span>
+        <span class="u">https://www.facebook.com/ads/library/?id=2419991845470590</span>
+        <span class="u">https://www.facebook.com/ads/library/?id=1166560119492127</span></div>
+      <div class="fila-dir"><span class="nom">Dragon Fire Method — Ads Library (HK y ES)</span>
+        <span class="u">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=HK&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=163589696835008</span>
+        <span class="u">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=ES&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=163589696835008</span>
+        <span class="u">https://www.facebook.com/ads/library/?id=1644262150164358</span></div>
+      <div class="fila-dir"><span class="nom">Academia Contable — Ads Library (CO)</span>
+        <span class="u">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=CO&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=1118542624667712</span>
+        <span class="u">https://www.facebook.com/ads/library/?id=1406782452529050</span></div>
+      <div class="fila-dir"><span class="nom">Edukla — Ads Library (CO)</span>
+        <span class="u">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=CO&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=105761638107328</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Auditoría de shortlist · 2.ª tanda</span>
+    <span>Fuente: Meta Ads Library, 2026-12-25</span>
+    <span>Umbral: 15 anuncios · 8+ días · misma oferta</span>
+  </footer>
+</div>
+</body>
+</html>

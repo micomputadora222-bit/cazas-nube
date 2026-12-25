@@ -251,6 +251,8 @@ ES 2026-12-22: nada que pase la vara; se barrió acceso inmediato PDF, guía PDF
 
 > Tasa = `Idea` / revisadas. Por debajo de 20 % se sube la vara; por encima de 70 % se baja.
 
+> **Auditadas el 2026-12-23 y 2026-12-25 (auditor supremo)** — detalle en [[cazas]] §Auditorías e informes en `RAW/auditorias/`. Pasan: 靈數師 (1º), Larissa M HOF, Ebookify, Alma Ferrer. No pasan: Dragon Fire, MZ, Coordenação Pronta (no validados); Academia Contable ×2 y Edukla (descartados). Pendiente la decisión del dueño en cada tarjeta.
+
 ## Histórico (decididas)
 
 | Fecha | Sesión | Producto | Decisión | A dónde fue |
