@@ -66,6 +66,9 @@ los nichos que emergen.
 | docs-juridico-previsional-br | docs-gestao-escolar (mismo molde) | BR | virgen | 2026-12-24: Dr Ricardo 11 activos ≤ 2,3 d (36 requerimentos INSS Word) | re-medir 2026-12-29; perforar `requerimento INSS`, `modelos petição` |
 | planner-2027-br-multi | — | BR | superficial | 2026-12-25: `planner 2027` 1 keyword + 10 page_ids; Mundo Saudável 7/10 (R$ 37, promo vencida), Educa Sempre BR (WA) planner 3/10, Maria Silva 1/12, resto ≤ 3 ads nuevos. 2026-12-24: Info Produtos 13 ≤ 4 d; Escola da Caligrafia 10 ≤ 3,7 d | re-medir Mundo Saudável 2026-12-28 (page_id 1547426271779871); perforar `agenda 2027 pdf`, `planner professora 2027`, `planejamento anual 2027` |
 | actividades-arteterapia-regulacion-emocional | — | EU | superficial | 2026-12-24 (IL): Alma Ferrer 25/49 → tarjeta; Escuela Saludable 0/50 visibles (74 est.; 8 ads cruzan 7 d el 12-25, un ad ≈ 15 d); apareció por huella `מדריך PDF` | re-medir Escuela Saludable 2026-12-26 (page_id 100723261734448, `search_terms` «פעילות 55»); perforar por país: `actividades arteterapia`, `regolazione emotiva schede`, `fiches régulation émotions`, `activități art-terapie` |
+| numerologia-xlsx-profesionales | — | EU | superficial | 2026-12-25 (HK): 靈數師的工作箱 ≥ 32/50 (107 est.) → tarjeta; nicho esotérico borde | re-medir 2026-12-30 (page_id 1335881066285380, ya cohorte); perforar `numerología plantilla`, `numerologia pitagorica excel`, `numérologie modèle`, `numerologie șablon` en IT/FR/ES/RO |
+| plantillas-word-excel-300-multitema | — | EU | superficial | 2026-12-25 (HK): Dragon Fire Method 11/19 HK → tarjeta; también 28 activos en IT/FR/ES/RO (15 ≥ 7 d); Clear Steps Co. 1/3 (contabilidad HK 2027) | perforar por país: `modello excel`, `modèle excel`, `șabloane excel`; re-medir Dragon Fire 2026-12-30 (page_id 163589696835008) |
+| infografias-una-idea-una-imagen-hk | — | EU | virgen | 2026-12-25 (HK): The Monday Folder 14/14 un solo lote (page_id 1400584493141587); Studio Facile multi-SKU «圖解» (1514140218449201) ≤ 3,7 d; Digital ebook worldwide (1472875739241754) ≤ 5,3 d | re-medir los tres 2026-12-29 |
 | mapas-matematica-gramatica-IL | — | EU | virgen | 2026-12-24 (IL): Maestrías Digitales 7/13 («toda la gramática en 55 mapas», «toda la matemática en 120 mapas») | re-medir 2026-12-29 (page_id 1242730725591726) |
 | protocolos-atlas-multiidioma-bookbay | — | EU | virgen | 2026-12-24 (IL): Bookbay Digital 106 est., multi-idioma (HU/UA/RU/RO/TR/HE/FR/PL), todo ≤ 3 d en IL; 3 ads ≈ 20 d | re-medir 2026-12-29 (page_id 1339613552570777) |
 
@@ -107,6 +110,9 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | `mapas mentais concursos` en 🇧🇷 | dominado por Decorando a Lei Seca (cursos/suscripción) y 1.363 resultados de hoy | `mapas mentais OAB`, `mapas mentais INSS` + page_ids |
 | `planner 2027` (BR) | 2.867 resultados; los 50 son de ≤ 2 d (planners de profesora, finanzas, devocionales) | solo para leer nombres de página; contar con `page_ids` + `countries` |
 | `planillas Excel` (ES) | 1.129 resultados, los 50 son de ≤ 3 d (kits profesionales) | solo para leer nombres de página; contar con page_ids |
+| `電子書` (HK) | 1.335 resultados: novelas y short-dramas | solo para leer nombres de página; contar con page_ids + `countries` |
+| `工作紙` (HK) | 501 resultados de short-dramas/ruido | `範本 excel`, `學習筆記 圖解` + page_ids |
+| `printable planner` / `pdf guide` (HK) | traen ads en inglés de otros países (BR, EU, AU) con el filtro HK | usar los términos chinos o page_ids con `countries: ["HK"]` |
 
 ## Operadores a seguir (modo C)
 
@@ -142,7 +148,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-25 | EU | A huella (Vie = Hong Kong) | — | en curso | — | — |
+| 2026-12-25 | EU | A huella (Vie = Hong Kong) | — | `範本 excel` (+ALL), `pdf 教學`, `電子書`, `printable planner`, `pdf guide`, `工作紙`, `懶人包 下載`, `excel template`, `學習筆記 圖解` + page_ids 靈數師, Dragon Fire, The Monday Folder, Studio Facile, Digital ebook worldwide, Clear Steps | 2 tarjetas (靈數師 ≥ 32/50 numerología xlsx; Dragon Fire Method 11/19 «300 plantillas», ya opera en Europa); The Monday Folder 14/14 pero un solo lote → señal | nodos nuevos abajo |
 | 2026-12-25 | BR | B perforar (Vie) | planner-2027-br-multi (+ re-medir Ana Luíza Medeiros) | `planner 2027` + page_ids Maria Silva, Mundo Saudável, Educa Sempre BR, Papelaria Pronta/EducaVende, Postar Pra Vender, Ana Luíza Medeiros, Ano em Dia 2027, Alê Soares, dabiaachadinhos, Luiza M. | 0 tarjetas; Mundo Saudável 7/10, Ana Luíza 7/11, Educa Sempre planner 3/10 | planner-2027-br-multi: superficial |
 | 2026-12-25 | ES | C operadores (Vie) | re-medición Obrakit, Ruta Clara, Kit Contable MX, Academia Contable, Pequeños Genios | page_ids + `Derecho Administrativo`, `Derecho Penal`, `Estatuto Tributario`, `Revisoría Fiscal` | 1 tarjeta (Academia Contable Derecho Administrativo 17/17 CO); Ruta Clara 10/16 pero «cupos» → no; Kit Contable MX 0/15; Obrakit 3/5 | academia-contable-mapas-legales: superficial (re-medir 2026-12-29) |
 | 2026-12-24 (tarde) | ES | B perforar | contabilidad-kits-excel-por-pais | `plantillas RRHH`, `planilla finanzas`, `kit contable` + 11 page_ids | 1 tarjeta (Ebookify GT 23/30, kit contable práctico); Ruta Clara 9/16 (cupos), Kit Contable MX 0/15 | contabilidad-kits-excel-por-pais: superficial |

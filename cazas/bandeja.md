@@ -200,6 +200,30 @@ ES 2026-12-22: nada que pase la vara; se barrió acceso inmediato PDF, guía PDF
 
 <!-- TARJETAS-EU: la sesión EU (Italia · Francia · Rumania · Israel · Hong Kong) inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Hoja Excel + informe PDF para numerólogos («Workbox del numerólogo», cuadrícula de fecha de nacimiento) — 靈數師的工作箱 🇭🇰 · `numerologia-xlsx-profesionales` · 2026-12-25 · sesión EU
+- **Qué es:** plantilla Excel (xlsx) + informe PDF de ~10 páginas para numerólogos y lectores de tarot: se carga la fecha de nacimiento del cliente y la hoja arma sola la cuadrícula 九宮格, números faltantes, líneas de conexión y año en curso; la portada lleva la marca del profesional, el texto es editable e incluye 8 plantillas de mensaje LINE/IG. Precio no verificado.
+- **Por qué es ganador:** cohorte **≥ 32 / 50 visibles** (piso; 107 est.) de un solo page_id · lotes de creación de ≈ 9, 12, 16–17 y 25 d (≥ 5 fechas) y 20 ads de los últimos 7 d (operador vivo) · mismo mensaje en decenas de ángulos («el cálculo a mano» → «una hoja que lo hace»).
+- **Qué hacer:** modelar tal cual (herramienta Excel + informe PDF con marca blanca) para numerología pitagórica y astrología básica · destino sugerido: España, Italia, Francia, Rumania · ángulo: «entregá el informe del cliente en 10 minutos, con tu marca en la portada». Ojo: nicho esotérico (no es «religión», pero es borde): decide el dueño.
+- **Ads Library:** [靈數師的工作箱 (HK)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=HK&view_all_page_id=1335881066285380)
+- **Landing:** no verificada desde la nube (la API no trae URL ni copy): verificar en la PC embudo, precio, formato real (xlsx/PDF) y que no haya cara de persona (el nombre de página es el producto).
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-25-eu-huella-hongkong.md`.
+
+### 🎯 Pack «300 plantillas Word y Excel» (finanzas, proyectos, gestión IT) — Dragon Fire Method 🇭🇰 · `plantillas-word-excel-300-multitema` · 2026-12-25 · sesión EU
+- **Qué es:** paquete digital de 300 plantillas en Word y Excel por área (finanzas/contabilidad, gestión de proyectos, gestión IT), con ganchos de «recién heredé el equipo/proyecto sin manual». Precio no verificado.
+- **Por qué es ganador:** cohorte **11 / 19 activos en HK** de un solo page_id (conteo completo, < 50) · lotes de creación de ≈ 17, 16, 15, 12 y 10 d y ads de los últimos 7 d (≥ 5 fechas, operador vivo) · versiones también en ES y FR; ya corre en IT/FR/ES/RO (28 activos, 15 con ≥ 7 d, conteo combinado) → **no es hueco de arbitraje, valida el molde en Europa**.
+- **Qué hacer:** modelar el pack «300 plantillas» por área, con los ganchos «heredé el equipo/proyecto» · destino sugerido: España, Italia, Francia, Rumania (hay competidor activo en el destino: diferenciar por país/idioma o por área, p. ej. RR.HH.) · ángulo: «no empieces de cero: 300 plantillas listas para tu puesto».
+- **Ads Library:** [Dragon Fire Method (HK)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=HK&view_all_page_id=163589696835008) · [Dragon Fire Method (IT/FR/ES/RO)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&view_all_page_id=163589696835008)
+- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC embudo, precio, que sea descarga y no marca personal («Dragon Fire Method» suena a método; los títulos venden el producto).
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-25-eu-huella-hongkong.md`.
+
+**Señales del día EU (2026-12-25, Hong Kong)**
+- The Monday Folder (1400584493141587): 14/14 activos ≥ 7 d (≈ 18,7 d), infografías «una idea, una imagen» de informática/redes («310 imágenes», «Algoritmos 45 + código»), pero **un solo lote de creación** (2,5 min) → falla el filtro de ≥ 3 fechas → re-medir 2026-12-29 (si suma ads de otras fechas, pasa).
+- Studio Facile (1514140218449201): fábrica multi-SKU de PDF «圖解» (futuros 63 p., ECG, drones 46 p., refrigeración 53 p., inmobiliario), todo ≤ 3,7 d, cohorte 0 → re-medir 2026-12-29.
+- Digital ebook worldwide (1472875739241754): 22 activos, el más viejo ≈ 5,3 d; láminas «una idea una página» (medicina china 100–240, yoga anatomía 120, tarjetas de cámara 200) → cohorte 0, re-medir 2026-12-29.
+- Clear Steps Co. (1414845661717710): «Contabilidad práctica HK 2027, 7 cuadernos + 8 regalos», 1/3 con ≥ 7 d → re-medir 2026-12-30.
+
 ### 🎯 Pack de actividades de arte-terapia y regulación emocional («120 actividades listas para la sesión») — Alma Ferrer 🇮🇱 · `actividades-arteterapia-regulacion-emocional` · 2026-12-24 · sesión EU
 - **Qué es:** pack digital (PDF/fichas) de 120 actividades de arte-terapia y regulación emocional listas para usar, para terapeutas, orientadores y docentes («no hace falta saber dibujar»); hay variantes por segmento (adolescentes, clase). Precio no verificado; el operador hermano Escuela Saludable lo anuncia a 52 ₪ (≈ € 13) «PDF directo al mail».
 - **Por qué es ganador:** cohorte **25 / 49 activos en IL** de un solo page_id (conteo completo, < 50) · lotes de creación del 12-01 (≈ 23 d), 12-13 y 12-16 y 24 ads de los últimos 7 d (≥ 3 fechas, operador vivo) · el mismo molde lo corre Escuela Saludable (74 ads, más viejo visible ≈ 6,2 d; 8 ads cruzan 7 d mañana).
