@@ -142,6 +142,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | EU | A huella (Vie = Hong Kong) | — | en curso | — | — |
 | 2026-12-25 | BR | B perforar (Vie) | planner-2027-br-multi (+ re-medir Ana Luíza Medeiros) | `planner 2027` + page_ids Maria Silva, Mundo Saudável, Educa Sempre BR, Papelaria Pronta/EducaVende, Postar Pra Vender, Ana Luíza Medeiros, Ano em Dia 2027, Alê Soares, dabiaachadinhos, Luiza M. | 0 tarjetas; Mundo Saudável 7/10, Ana Luíza 7/11, Educa Sempre planner 3/10 | planner-2027-br-multi: superficial |
 | 2026-12-25 | ES | C operadores (Vie) | re-medición Obrakit, Ruta Clara, Kit Contable MX, Academia Contable, Pequeños Genios | page_ids + `Derecho Administrativo`, `Derecho Penal`, `Estatuto Tributario`, `Revisoría Fiscal` | 1 tarjeta (Academia Contable Derecho Administrativo 17/17 CO); Ruta Clara 10/16 pero «cupos» → no; Kit Contable MX 0/15; Obrakit 3/5 | academia-contable-mapas-legales: superficial (re-medir 2026-12-29) |
 | 2026-12-24 (tarde) | ES | B perforar | contabilidad-kits-excel-por-pais | `plantillas RRHH`, `planilla finanzas`, `kit contable` + 11 page_ids | 1 tarjeta (Ebookify GT 23/30, kit contable práctico); Ruta Clara 9/16 (cupos), Kit Contable MX 0/15 | contabilidad-kits-excel-por-pais: superficial |
