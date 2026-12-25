@@ -104,6 +104,21 @@ BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concurso
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Kit contable práctico Guatemala (70 casos PDF + Excel) — Ebookify 🇬🇹 · `contabilidad-kits-excel-por-pais` · 2026-12-24 (tarde) · sesión ES
+- **Qué es:** «Kit Contable Práctico Guatemala»: 70 casos de contabilidad guatemalteca en PDF + Excel (IVA 12 %, Declaraguate, aguinaldo, ganancia real), kit para pequeños negocios y auxiliares contables. Se paga «por transferencia» (ads «Paga por transferencia»). Precio no verificado.
+- **Por qué es ganador:** cohorte **23 / 30 activos en GT** de un solo page_id (los 30 son visibles en la API, no truncado) · ads de 7,5 a ≈ 42 días, con ≥ 6 fechas de creación distintas y ads nuevos de las últimas 72 h (operador vivo, no zombi) · página de marca, sin cara de persona · fábrica multi-SKU (otros kits en otros rubros: electrónica/osciloscopio, fuera de este foco) con el molde «kit por país».
+- **Qué hacer:** modelar «kit contable práctico por país» como PDF + plantillas de ticket bajo · destino sugerido: España (IVA 21 %, autónomos, pagas extra en lugar de aguinaldo); el hispano LatAm no se propone mientras siga en pausa · ángulo: «contabilidad sin enredos con casos resueltos de aquí».
+- **Ads Library:** [Ebookify (GT)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GT&view_all_page_id=530640753468877)
+- **Landing:** no verificada desde la nube (la API no trae URL ni copy): verificar en la PC el embudo (checkout vs WhatsApp/transferencia), precio real y que sea PDF/Excel y no curso en vivo.
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (ad más viejo ≈ 42 d). Informe: `RAW/cazas-auto/2026-12-24-es-perforar-contabilidad-kits-excel-por-pais-tarde.md`.
+
+**Señales del día ES (2026-12-24, tarde)**
+- Ruta Clara - Finanzas (1383886991470967): 9 de cohorte / 16 activos (más joven de la cohorte cruza 7 d esta noche → 10) pero el copy es «Últimos cupos 50 % off» → huele a curso/mentoría con cupos; verificar en la PC antes de considerarla → re-medir 2026-12-26.
+- Escuela del Oficio (1199353899937042): 0 / 50 visibles (59 est.; más viejo ≈ 6,4 d); mezcla «83 herramientas» y «Del plano a la función / Todo a mano» (oficios/obra: nicho excluido) → se ignora la parte excluida.
+- Kit Contable México (1433393123200580): 0 / 15 (más viejo ≈ 5,9 d, 5 ads cruzan 7 d mañana) → re-medir 2026-12-26; Kit RR.HH. Chile y Mind Digital Studio RRHH siguen ≤ 3 d.
+- Bibliotecadegestion (1307491202444261, parciales/apuntes de gestión): 2 / 14; Estudio Ordenado (planilla para estudios contables) 0 / 10 (≤ 3,9 d); Formación Práctica (7 cuadernillos de impuestos 2027) 0 / 9 (≤ 2,6 d); Vuner 0 / 4; Nora's Pantry, Biblioteca digital (ARS 9.990, deudas) ≤ 5 d → ninguno llega a 10.
+
 ES 2026-12-24: nada que pase la vara; se barrió Academia Contable (0/50), `mapas derecho`, `esquemas jurídicos`, `NIIF resumen`, `kit contable`, `planillas Excel` + Obrakit (3/16) y Pequeños Genios (1/16).
 
 **Señales del día ES (2026-12-24)**
