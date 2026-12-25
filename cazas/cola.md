@@ -141,6 +141,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | BR | B perforar (Vie) | planner-2027-br-multi (+ re-medir Ana Luíza Medeiros) | en curso | en curso | en curso |
 | 2026-12-24 (tarde) | ES | B perforar | contabilidad-kits-excel-por-pais | `plantillas RRHH`, `planilla finanzas`, `kit contable` + 11 page_ids | 1 tarjeta (Ebookify GT 23/30, kit contable práctico); Ruta Clara 9/16 (cupos), Kit Contable MX 0/15 | contabilidad-kits-excel-por-pais: superficial |
 | 2026-12-24 (tarde) | BR | B perforar | docs-juridico-previsional-br | `requerimento INSS`, `modelos petição`, `petições prontas editáveis` + page_ids Editora Axios, Drive do advogado, Samantha Takahashi, Coletânea Jurídica, Dicas Jurídicas, Direito de Família, Rosa Mendes | 0 tarjetas; Editora Axios 7/14, Drive do advogado 5/9, Dicas Jurídicas 6/6 | superficial |
 | 2026-12-24 | EU | A huella (Jue = Israel) | — | `תבנית אקסל`, `מדריך PDF`, `קובץ להדפסה`, `קורס דיגיטלי`, `מחברת עבודה PDF` + page_ids Alma Ferrer, Escuela Saludable, Noa Levi, Maestrías Digitales, Bookbay Digital | 1 tarjeta (Alma Ferrer 25/49 IL, arte-terapia/regulación emocional); Escuela Saludable 0/50 vis. (cruza 7 d mañana) | nodos nuevos abajo |
