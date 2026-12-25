@@ -12,3 +12,4 @@
 ## [2026-12-24] caza-auto | ES B perforar academia-contable-mapas-legales → 0 candidatos a bandeja
 
 ## [2026-12-24] caza-auto | EU A huella Israel → 1 candidato a bandeja
+## [2026-12-24] caza-auto | BR B-perforar docs-juridico-previsional-br (tarde) → 0 candidatos a bandeja

@@ -26,6 +26,15 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-24 (tarde): nada que pase la vara; se barrió `requerimento INSS`, `modelos petição`, `petições prontas editáveis` + 7 page_ids (mejor cohorte: Editora Axios 7/14).
+
+**Señales del día BR (2026-12-24 tarde)**
+- Editora Axios (1438974419298538, +60 modelos de petição previdenciária / +80 ejercicios tartamudez infantil, multi-SKU): 7/14, más viejo ≈ 21 d → re-medir 2026-12-29 (si suma 3 ads cruza 10).
+- Drive do advogado (1123610434174661): 5/9, ≈ 25 d, copy genérico, oferta no verificada.
+- Dicas Jurídicas (1189093504280768, pay.cakto): 6/6 de ≈ 5 meses, cohorte < 10.
+- Samantha Takahashi (423697198042350): 146+ activos, ≤ 3 d visibles, persona/abogada, oferta no verificable → no tarjeta.
+- Coletânea Jurídica (1521716271021962, «70.000 petições editáveis»): 0/3.
+
 BR 2026-12-24: nada que pase la vara; se barrió `checklist pronto pdf`, `modelos editáveis`, `planner digital` + 6 page_ids (todo ≤ 4 días, cohorte 7+ = 0).
 
 **Señales del día BR (2026-12-24)**
