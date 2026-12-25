@@ -114,6 +114,21 @@ BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concurso
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Guía visual / esquemas de Derecho Administrativo — Academia Contable 🇨🇴 · `academia-contable-mapas-legales` · 2026-12-25 · sesión ES
+- **Qué es:** «Guía visual de Derecho Administrativo» / «Esquema del Derecho Administrativo»: mapas y esquemas ilustrados de un tema por página para estudiar derecho (formato digital; PDF vs curso y precio no verificados). Misma fábrica multi-SKU de «mapas» legales/contables (Estatuto Tributario, Penal, Revisoría Fiscal).
+- **Por qué es ganador:** cohorte **17 / 17 activos en CO** de un solo page_id, de un solo SKU (los 17 pasan los 7 días; el más viejo ≈ 8,4 d, dos lotes de creación) · la página tiene 204 ads (est.) con ≥ 3 fechas de creación y ads de las últimas 24 h (operador vivo, no zombi) · página de marca, sin cara de persona · el mismo molde ya corre en otros SKU de la fábrica.
+- **Qué hacer:** modelar «esquemas visuales de Derecho Administrativo» como PDF de ticket bajo, adaptado a la normativa española (oposiciones a auxiliar/administrativo, LPAC/LRJSP) · destino sugerido: España (hay competencia de oposiciones visuales: Opoélite, personas con «mapas» de temas, pero poca en `Derecho Administrativo esquemas`: 4 ads activos); el hispano LatAm no se propone mientras siga en pausa · ángulo: «el temario de administrativo en una página por tema».
+- **Ads Library:** [Academia Contable (CO)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=1118542624667712)
+- **Landing:** no verificada desde la nube (la API no trae URL ni copy): verificar en la PC embudo (checkout vs WhatsApp), precio real y que sea PDF y no curso en vivo/preparación con sede.
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (ad más viejo ≈ 8,4 d: la cohorte recién cruzó los 7 días). Informe: `RAW/cazas-auto/2026-12-25-es-operadores-C.md`.
+
+**Señales del día ES (2026-12-25)**
+- Academia Contable, otros SKU (misma página): Derecho Penal 7/7 (7,8 d, un solo lote), Estatuto Tributario 4/15 (7,7 d, ≥ 3 lotes), «Más de 15 leyes… un mapa por tema» 4/4 (13 d), Revisoría Fiscal 5/9 (16,7 d); SKU nuevos de hoy «Propiedad Horizontal», «renta 2027 en mapas» → re-medir 2026-12-29 (Penal y Estatuto pueden cruzar 10).
+- Ruta Clara - Finanzas (1383886991470967): 10 / 16 en cohorte, más viejo ≈ 74 d, pero todos los ads dicen «Últimos cupos 50 % off» → test del copy cae (cupos, probable curso/mentoría); no tarjeta; verificar en la PC si es infoproducto.
+- Kit Contable México (1433393123200580): 0 / 15, más viejo 6,4 d (6 ads cruzan 7 d mañana) → re-medir 2026-12-27.
+- Obrakit (755738174283765): 3 / 5 (bajó de 15 a 5 activos: apagó ads); Pequeños Genios (1496184110235066): 1 / 17, SKU nuevo «Carpeta de USAER 2027» → re-medir 2026-12-27.
+
 ### 🎯 Kit contable práctico Guatemala (70 casos PDF + Excel) — Ebookify 🇬🇹 · `contabilidad-kits-excel-por-pais` · 2026-12-24 (tarde) · sesión ES
 - **Qué es:** «Kit Contable Práctico Guatemala»: 70 casos de contabilidad guatemalteca en PDF + Excel (IVA 12 %, Declaraguate, aguinaldo, ganancia real), kit para pequeños negocios y auxiliares contables. Se paga «por transferencia» (ads «Paga por transferencia»). Precio no verificado.
 - **Por qué es ganador:** cohorte **23 / 30 activos en GT** de un solo page_id (los 30 son visibles en la API, no truncado) · ads de 7,5 a ≈ 42 días, con ≥ 6 fechas de creación distintas y ads nuevos de las últimas 72 h (operador vivo, no zombi) · página de marca, sin cara de persona · fábrica multi-SKU (otros kits en otros rubros: electrónica/osciloscopio, fuera de este foco) con el molde «kit por país».

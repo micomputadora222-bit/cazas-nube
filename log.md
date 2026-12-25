@@ -16,3 +16,5 @@
 
 ## [2026-12-24] caza-auto | ES B perforar contabilidad-kits-excel-por-pais (tarde) → 1 candidato a bandeja
 ## [2026-12-25] caza-auto | BR B-perforar planner-2027-br-multi → 0 candidatos a bandeja
+
+## [2026-12-25] caza-auto | ES C operadores academia-contable-mapas-legales → 1 candidato a bandeja
