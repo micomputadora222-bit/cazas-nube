@@ -152,7 +152,6 @@ la completa al terminar.
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
 | 2026-12-26 | ES | A huella (Sáb) | — | `acceso inmediato pdf`, `guía paso a paso descarga`, `plantillas editables`, `te lo envío WhatsApp pdf` + page_ids Alud Digital, Lucía Moreno, Salud Didáctica | 0 tarjetas; las huellas solo traen ads ≤ 3 d; Lucía Moreno 0/4 (6,3 d), Salud Didáctica 0/50 (≤ 1,2 d) | re-medir 2026-12-30 |
-| 2026-12-26 | BR | C operadores (Sáb) | Mapas Visuais, Larissa M, Rafa Souza, MZ Materiais (+ Resumoverso) | en curso | en curso | — |
 | 2026-12-26 | ES | A huella (Sáb) | — | en curso | en curso | — |
 | 2026-12-26 | BR | C operadores (Sáb) | Mapas Visuais, Larissa M, Rafa Souza, MZ Materiais, Resumoverso | page_ids ×5 + `planilha pronta` (solo nombres) | 0 tarjetas; Mapas Visuais 37/50, Larissa M 32/50, MZ 12/39, Rafa Souza 1/15, Resumoverso 2/18 (re-medir 2026-12-28) | operadores sin cambio; docs-gestao-escolar: superficial |
 | 2026-12-25 (tarde) | ES | B perforar | mapas-mentales-multitema-ES | `mapas mentales descarga`, `mapas conceptuales pack`, `resúmenes mapas mentales` + 16 page_ids | 1 tarjeta (To Be Simple 20/50 inglés A1–C2); Maestrías Digitales 10/37, Biblioteca Digital 9/22 (señales) | mapas-mentales-multitema-ES: superficial |
