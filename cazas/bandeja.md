@@ -130,6 +130,20 @@ BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concurso
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 600 mapas mentales de inglés (A1–C2) — To Be Simple · `mapas-mentales-multitema-ES` · 2026-12-25 (tarde) · sesión ES
+- **Qué es:** «600 mapas · A1–C2 · Garantía 7 días» y «600 mapas + 5 bonos · Acceso Inmediato»: pack digital de mapas mentales para aprender inglés, todos los niveles (formato PDF/imágenes no verificado; precio no verificado, «acceso inmediato» + garantía en el copy).
+- **Por qué es ganador:** cohorte **20 / 50 activos** (piso: 75 est.) de un solo page_id en el bloque hispano · ads de 0,6 a 20,6 d con 6 fechas de creación distintas y lote nuevo de hace ≈ 1,3 d (operador vivo, no zombi) · página de marca, sin cara de persona · mismo molde multi-SKU del nicho (NovaDigitals «500 mapas», Aula Digital Pro «+300», Idea Hub «300 mapas de alemán»).
+- **Qué hacer:** modelar «mapas mentales de inglés por nivel» como PDF de ticket bajo · destino sugerido: España (hispanohablantes aprendiendo inglés; competencia española directa no medida) · ángulo: gramática y vocabulario en un mapa por tema, A1–C2, acceso inmediato + garantía.
+- **Ads Library:** [To Be Simple](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1430852573443272) (país de entrega no devuelto por la API; filtrar por país en la PC)
+- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC embudo (checkout vs WhatsApp), precio real y que sea PDF y no suscripción/curso.
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (ad más viejo ≈ 20,6 d). Informe: `RAW/cazas-auto/2026-12-25-es-perforar-mapas-mentales-multitema-ES-tarde.md`.
+
+**Señales del día ES (2026-12-25, tarde)**
+- Maestrías Digitales (1242730725591726): 10 / 37 en cohorte (más viejo ≈ 21,9 d, 11 fechas), «Toda la Historia argentina en 120 mapas» ×14 y «Lengua que tus alumnos arman» ×8; en el límite y SKUs mezclados, no tarjeta; ya estaba en IL (7/13) → re-medir 2026-12-29 por SKU.
+- Biblioteca Digital (1287506841120412): 9 / 22 (más viejo ≈ 54,8 d, 9 fechas, copy «+3455 personas han accedido» + «Chatea con nosotros»): a 1 ad de la vara → re-medir 2026-12-27.
+- Aula Digital (1313353265205129): 6 / 50 (piso; 81 est.), mezcla mapas de lengua con reparar ventiladores (obra/taller excluido); Mente Creativa, Aprendo Facil, Mente Académica (200 mapas neuropsicología, BRL) 0 / 50, todo ≤ 4,5 d; Aula Digital Pro 0/5, NovaDigitals 2/6, Psicología Esquematizada 0/7, Mentemapa2 4/5, Idea Hub 4/4 → ninguno llega a 10.
+
 ### 🎯 Guía visual / esquemas de Derecho Administrativo — Academia Contable 🇨🇴 · `academia-contable-mapas-legales` · 2026-12-25 · sesión ES
 - **Qué es:** «Guía visual de Derecho Administrativo» / «Esquema del Derecho Administrativo»: mapas y esquemas ilustrados de un tema por página para estudiar derecho (formato digital; PDF vs curso y precio no verificados). Misma fábrica multi-SKU de «mapas» legales/contables (Estatuto Tributario, Penal, Revisoría Fiscal).
 - **Por qué es ganador:** cohorte **17 / 17 activos en CO** de un solo page_id, de un solo SKU (los 17 pasan los 7 días; el más viejo ≈ 8,4 d, dos lotes de creación) · la página tiene 204 ads (est.) con ≥ 3 fechas de creación y ads de las últimas 24 h (operador vivo, no zombi) · página de marca, sin cara de persona · el mismo molde ya corre en otros SKU de la fábrica.
