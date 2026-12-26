@@ -246,6 +246,19 @@ ES 2026-12-22: nada que pase la vara; se barrió acceso inmediato PDF, guía PDF
 
 <!-- TARJETAS-EU: la sesión EU (Italia · Francia · Rumania · Israel · Hong Kong) inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Pack PDF de 100 actividades de arte-terapia («100 פעילויות + 5 מתנות», regulación emocional) — Escuela Saludable 🇮🇱 · `actividades-arteterapia-regulacion-emocional` · 2026-12-26 · sesión EU
+- **Qué es:** pack PDF de 100 actividades de arte-terapia (+5 bonos) para soltar tensión y regular emociones, con variantes («6 actividades para liberar estrés», «actividad 55: escribir, romper, reconstruir»), entrega «PDF directo al mail»; ≈ 52 ₪ (≈ € 13) por un título de ad, no verificado.
+- **Por qué es ganador:** cohorte **13 / 50 visibles** (piso; 74 est.) de un solo page_id · lotes de creación desde 12-18 (≈ 11 d) y ≥ 6 fechas distintas, último lote hace ≈ 2 d (operador vivo) · re-medición de la señal del 12-24 (0 → 13 al cruzar los 7 d); mismo molde que Alma Ferrer (tarjeta del 12-24), dos operadores independientes validan el producto.
+- **Qué hacer:** modelar pack de actividades de arte-terapia en PDF (terapeutas, orientadores, docentes) · destino sugerido: España, Italia, Francia (Rumania cuarta) · ángulo: «una actividad lista por sesión, sin saber dibujar» / «escribir, romper, reconstruir».
+- **Ads Library:** [Escuela Saludable (IL)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IL&view_all_page_id=100723261734448)
+- **Landing:** no verificada desde la nube (la API no trae URL ni copy): verificar en la PC embudo, precio y formato real.
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-26-eu-remedicion-arteterapia-escuela-saludable.md`.
+
+**Señales del día EU (2026-12-26, Sáb re-medición)**
+- Alma Ferrer y Escuela Saludable comparten molde: considerar ambas como una sola decisión del dueño (mismo producto, dos operadores).
+- Resto de re-mediciones EU (Dragon Fire, 靈數師, The Monday Folder, Maestrías Digitales IL, Bookbay) vencen 12-29/30; no se midieron hoy.
+
 ### 🎯 Hoja Excel + informe PDF para numerólogos («Workbox del numerólogo», cuadrícula de fecha de nacimiento) — 靈數師的工作箱 🇭🇰 · `numerologia-xlsx-profesionales` · 2026-12-25 · sesión EU
 - **Qué es:** plantilla Excel (xlsx) + informe PDF de ~10 páginas para numerólogos y lectores de tarot: se carga la fecha de nacimiento del cliente y la hoja arma sola la cuadrícula 九宮格, números faltantes, líneas de conexión y año en curso; la portada lleva la marca del profesional, el texto es editable e incluye 8 plantillas de mensaje LINE/IG. Precio no verificado.
 - **Por qué es ganador:** cohorte **≥ 32 / 50 visibles** (piso; 107 est.) de un solo page_id · lotes de creación de ≈ 9, 12, 16–17 y 25 d (≥ 5 fechas) y 20 ads de los últimos 7 d (operador vivo) · mismo mensaje en decenas de ángulos («el cálculo a mano» → «una hoja que lo hace»).

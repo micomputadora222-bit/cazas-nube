@@ -30,3 +30,4 @@
 
 ## [2026-12-26] caza-auto | ES A-huella → 0 candidatos a bandeja
 ## [2026-12-26] caza-auto | BR C-operadores (Mapas Visuais, Larissa M, Rafa Souza, MZ, Resumoverso) → 0 candidatos a bandeja
+## [2026-12-26] caza-auto | EU re-medición (Sáb) actividades-arteterapia (Escuela Saludable IL) → 1 candidato a bandeja
