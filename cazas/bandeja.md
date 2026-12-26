@@ -26,6 +26,22 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Guía visual del PDDE (rendición de cuentas de fondos escolares) — Augusto Santos 🇧🇷 · `docs-gestao-escolar` · 2026-12-25 (tarde) · sesión BR
+- **Qué es:** guía visual / «pasta» del PDDE (programa federal de fondos para escuelas): qué entra en la carpeta, quién firma, custeio vs capital, rendición de cuentas, mapa de diciembre. Formato PDF/guía visual para directores y secretarios; precio no verificado.
+- **Por qué es ganador:** cohorte 32 / 32 activos (todos 7+ d, estimado de la API = 32, no es piso) de un solo page_id · el más viejo ≈ 22 d, ≥ 5 fechas de creación, último lote hace ≈ 7 d · mismo nicho que Coordenação Pronta / Resumoverso (ya vigilados en gestão escolar), pero este va por «guía visual de una sola obligación», ticket más bajo y más angosto.
+- **Qué hacer:** modelar «guía visual de justificación de subvenciones/fondos para dirección de centros» · destino sugerido: España, luego Italia (dirigente scolastico) · ojo: el PDDE es brasileño, se traslada el molde (rendición de fondos públicos del centro), no la oferta · ángulo: «el dinero ya llegó; que no te rechacen la rendición de cuentas».
+- **Ads Library:** [Augusto Santos](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1227305180455420)
+- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC embudo, precio y que el nombre de página (persona) no venda con cara.
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-25-br-perforar-docs-gestao-escolar-tarde.md`.
+
+**Señales del día BR (2026-12-25 tarde)**
+- Coordenação Pronta (1367251416473570): ≈ 40/46 con 7+ d (antes 11+/73); sigue vigente su tarjeta del 12-22, copy «107 documentos por R$ 37» (≈ 14 d) y «a partir de R$ 19,90».
+- Resumoverso (1368569266330877, «+220 Documentos Prontos para a Direção 2027»): cohorte 2, resto ≤ 6 d → re-medir 2026-12-29.
+- Inclusão na Prática (792636403923204, PDDE custeio/capital, BRL): 10+ ads ≤ 4 d, cohorte 0 → re-medir 2026-12-29. Portal da prof («Pasta do PDDE 2027: 110 Modelos Prontos») 3 ads ≤ 3 d; Rota da aprovação («Guia de Despesas do PDDE 2027 + 6 Bônus») 2 ads ≈ 5 d.
+- Trampa: `conselho de classe` en BR devuelve 5.362 resultados de short-dramas y spam «⭐ 4.9/5.0».
+
+
 BR 2026-12-25: nada que pase la vara; se barrió `planner 2027` (ACTIVE, 2.867 est.) + 10 page_ids (mejor cohorte: Mundo Saudável 7/10).
 
 **Señales del día BR (2026-12-25)**

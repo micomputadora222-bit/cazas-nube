@@ -23,3 +23,5 @@
 
 
 ## [2026-12-25] auditoría local | 12 tarjetas pasadas por auditor-supremo → 4 validadas (靈數師 1º, Larissa M HOF, Ebookify, Alma Ferrer); informes en RAW/auditorias/
+
+## [2026-12-25] caza-auto | BR B-perforar docs-gestao-escolar (tarde) → 1 candidato a bandeja
