@@ -130,6 +130,13 @@ BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concurso
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-12-26: nada que pase la vara; se barrió `acceso inmediato pdf`, `guía paso a paso descarga`, `plantillas editables`, `te lo envío WhatsApp pdf` + page_ids Alud Digital, Lucía Moreno, Salud Didáctica.
+
+**Señales del día ES (2026-12-26)**
+- Lucía Moreno (1448089858388341, ES): «210 mapas del temario del SAS» + OPE TCAE; 4 activos, el más viejo ≈ 6,3 d → re-medir 2026-12-30.
+- Salud Didáctica (1060368773817749): manual médico por especialidad (ecocardiografía en 7 tomos, radiofrecuencia, epidurales), ≥ 50 ads, todos ≤ 1,2 d, cohorte 0 → re-medir 2026-12-30.
+- Alud Digital (102814214449898, AR): «1.000 plantillas por $22.799», 8 ads ≤ 1,5 d → cohorte 0.
+
 ### 🎯 600 mapas mentales de inglés (A1–C2) — To Be Simple · `mapas-mentales-multitema-ES` · 2026-12-25 (tarde) · sesión ES
 - **Qué es:** «600 mapas · A1–C2 · Garantía 7 días» y «600 mapas + 5 bonos · Acceso Inmediato»: pack digital de mapas mentales para aprender inglés, todos los niveles (formato PDF/imágenes no verificado; precio no verificado, «acceso inmediato» + garantía en el copy).
 - **Por qué es ganador:** cohorte **20 / 50 activos** (piso: 75 est.) de un solo page_id en el bloque hispano · ads de 0,6 a 20,6 d con 6 fechas de creación distintas y lote nuevo de hace ≈ 1,3 d (operador vivo, no zombi) · página de marca, sin cara de persona · mismo molde multi-SKU del nicho (NovaDigitals «500 mapas», Aula Digital Pro «+300», Idea Hub «300 mapas de alemán»).

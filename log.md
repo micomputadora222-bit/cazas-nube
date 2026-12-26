@@ -27,3 +27,5 @@
 ## [2026-12-25] caza-auto | BR B-perforar docs-gestao-escolar (tarde) → 1 candidato a bandeja
 
 ## [2026-12-25] caza-auto | ES B-perforar mapas-mentales-multitema-ES (tarde) → 1 candidato a bandeja
+
+## [2026-12-26] caza-auto | ES A-huella → 0 candidatos a bandeja
