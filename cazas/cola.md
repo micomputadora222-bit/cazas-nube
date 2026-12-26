@@ -149,6 +149,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | ES | A huella (Sáb) | — | en curso | en curso | — |
 | 2026-12-26 | BR | C operadores (Sáb) | Mapas Visuais, Larissa M, Rafa Souza, MZ Materiais (+ Resumoverso) | en curso | en curso | — |
 | 2026-12-25 (tarde) | ES | B perforar | mapas-mentales-multitema-ES | `mapas mentales descarga`, `mapas conceptuales pack`, `resúmenes mapas mentales` + 16 page_ids | 1 tarjeta (To Be Simple 20/50 inglés A1–C2); Maestrías Digitales 10/37, Biblioteca Digital 9/22 (señales) | mapas-mentales-multitema-ES: superficial |
 | 2026-12-25 (tarde) | BR | B perforar | docs-gestao-escolar | `PDDE`, `Guia Visual PDDE`, `conselho de classe` (ruido) + page_ids Augusto Santos, Coordenação Pronta | 1 tarjeta (Augusto Santos PDDE 32/32); Coordenação Pronta ≈ 40/46 (señal), Resumoverso 2, Inclusão na Prática 0 | docs-gestao-escolar: superficial |
