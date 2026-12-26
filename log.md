@@ -29,3 +29,4 @@
 ## [2026-12-25] caza-auto | ES B-perforar mapas-mentales-multitema-ES (tarde) → 1 candidato a bandeja
 
 ## [2026-12-26] caza-auto | ES A-huella → 0 candidatos a bandeja
+## [2026-12-26] caza-auto | BR C-operadores (Mapas Visuais, Larissa M, Rafa Souza, MZ, Resumoverso) → 0 candidatos a bandeja

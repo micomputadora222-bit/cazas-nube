@@ -110,6 +110,7 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | `mapas mentais concursos` en 🇧🇷 | dominado por Decorando a Lei Seca (cursos/suscripción) y 1.363 resultados de hoy | `mapas mentais OAB`, `mapas mentais INSS` + page_ids |
 | `conselho de classe` (BR) | 5.362 resultados: short-dramas y spam «⭐ 4.9/5.0» | `PDDE`, `Guia Visual PDDE` + page_ids |
 | `acceso inmediato pdf` / `plantillas editables` / `te lo envío WhatsApp pdf` (ES) | 1.000-5.000 resultados, los 50 son de ≤ 3 d; ruido de short-dramas y religión | solo para leer nombres de página; contar con page_ids |
+| `planilha pronta` (BR) | 1.486 resultados; ~60 % short-drama «[Dublado]…» (Caminhos Cruzados / Eco do Passado) y ads de ≤ 1 d | solo para leer nombres de página; contar con page_ids |
 | `planner 2027` (BR) | 2.867 resultados; los 50 son de ≤ 2 d (planners de profesora, finanzas, devocionales) | solo para leer nombres de página; contar con `page_ids` + `countries` |
 | `planillas Excel` (ES) | 1.129 resultados, los 50 son de ≤ 3 d (kits profesionales) | solo para leer nombres de página; contar con page_ids |
 | `電子書` (HK) | 1.335 resultados: novelas y short-dramas | solo para leer nombres de página; contar con page_ids + `countries` |
@@ -152,6 +153,8 @@ la completa al terminar.
 |---|---|---|---|---|---|---|
 | 2026-12-26 | ES | A huella (Sáb) | — | `acceso inmediato pdf`, `guía paso a paso descarga`, `plantillas editables`, `te lo envío WhatsApp pdf` + page_ids Alud Digital, Lucía Moreno, Salud Didáctica | 0 tarjetas; las huellas solo traen ads ≤ 3 d; Lucía Moreno 0/4 (6,3 d), Salud Didáctica 0/50 (≤ 1,2 d) | re-medir 2026-12-30 |
 | 2026-12-26 | BR | C operadores (Sáb) | Mapas Visuais, Larissa M, Rafa Souza, MZ Materiais (+ Resumoverso) | en curso | en curso | — |
+| 2026-12-26 | ES | A huella (Sáb) | — | en curso | en curso | — |
+| 2026-12-26 | BR | C operadores (Sáb) | Mapas Visuais, Larissa M, Rafa Souza, MZ Materiais, Resumoverso | page_ids ×5 + `planilha pronta` (solo nombres) | 0 tarjetas; Mapas Visuais 37/50, Larissa M 32/50, MZ 12/39, Rafa Souza 1/15, Resumoverso 2/18 (re-medir 2026-12-28) | operadores sin cambio; docs-gestao-escolar: superficial |
 | 2026-12-25 (tarde) | ES | B perforar | mapas-mentales-multitema-ES | `mapas mentales descarga`, `mapas conceptuales pack`, `resúmenes mapas mentales` + 16 page_ids | 1 tarjeta (To Be Simple 20/50 inglés A1–C2); Maestrías Digitales 10/37, Biblioteca Digital 9/22 (señales) | mapas-mentales-multitema-ES: superficial |
 | 2026-12-25 (tarde) | BR | B perforar | docs-gestao-escolar | `PDDE`, `Guia Visual PDDE`, `conselho de classe` (ruido) + page_ids Augusto Santos, Coordenação Pronta | 1 tarjeta (Augusto Santos PDDE 32/32); Coordenação Pronta ≈ 40/46 (señal), Resumoverso 2, Inclusão na Prática 0 | docs-gestao-escolar: superficial |
 | 2026-12-25 | EU | A huella (Vie = Hong Kong) | — | `範本 excel` (+ALL), `pdf 教學`, `電子書`, `printable planner`, `pdf guide`, `工作紙`, `懶人包 下載`, `excel template`, `學習筆記 圖解` + page_ids 靈數師, Dragon Fire, The Monday Folder, Studio Facile, Digital ebook worldwide, Clear Steps | 2 tarjetas (靈數師 ≥ 32/50 numerología xlsx; Dragon Fire Method 11/19 «300 plantillas», ya opera en Europa); The Monday Folder 14/14 pero un solo lote → señal | nodos nuevos abajo |

@@ -26,6 +26,15 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-26: nada que pase la vara; se midieron los operadores (Mapas Visuais, Larissa M, Rafa Souza, MZ Materiais, Resumoverso) y la huella `planilla pronta`/`planilha pronta`.
+
+**Señales del día BR (2026-12-26)**
+- Resumoverso (1368569266330877, «+220 Documentos Prontos para a Direção 2027»): cohorte 2 / 18; 7 ads cruzan 7 d el 12-27 y 5 más el 12-28 → re-medir 2026-12-28 (puede llegar a ≈ 14).
+- Larissa M (100994798301898): 32 / 50 (est. 51) en el lote odonto; 6 ads nuevos del Kit HOF (+120 materiales) de ≤ 1,9 d; el producto validado el 12-23 sigue corriendo.
+- Mapas Visuais (1316538911539485): 37 / 50 visibles (est. 76), catálogo multi-SKU sin cambio de molde (nuevos: Aves, Análises Clínicas, Etiqueta Feminina, Fisioterapia, Refrigeração, Instrumentação Industrial).
+- Rafa Souza (754051071116622): 1 / 15, solo 3 SKU (Kit Margem Pública 2027, 30 pedidos de reequilíbrio, 24 laudos) todos ≤ 4 d.
+- MZ Materiais / Fernanda Ribeiro (844848748719291): 12 / 39 en dos ofertas (Prescrição de Dieta 7, 38 NRs 5), sin llegar a 10 por oferta; lote nuevo de 24 SKU a R$ 3,90 todo ≤ 6 d.
+
 ### 🎯 Guía visual del PDDE (rendición de cuentas de fondos escolares) — Augusto Santos 🇧🇷 · `docs-gestao-escolar` · 2026-12-25 (tarde) · sesión BR
 - **Qué es:** guía visual / «pasta» del PDDE (programa federal de fondos para escuelas): qué entra en la carpeta, quién firma, custeio vs capital, rendición de cuentas, mapa de diciembre. Formato PDF/guía visual para directores y secretarios; precio no verificado.
 - **Por qué es ganador:** cohorte 32 / 32 activos (todos 7+ d, estimado de la API = 32, no es piso) de un solo page_id · el más viejo ≈ 22 d, ≥ 5 fechas de creación, último lote hace ≈ 7 d · mismo nicho que Coordenação Pronta / Resumoverso (ya vigilados en gestão escolar), pero este va por «guía visual de una sola obligación», ticket más bajo y más angosto.
