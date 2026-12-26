@@ -149,6 +149,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | BR | C operadores (Sáb) | Mapas Visuais, Larissa M, Rafa Souza, MZ Materiais (+ Resumoverso) | en curso | en curso | — |
 | 2026-12-25 (tarde) | ES | B perforar | mapas-mentales-multitema-ES | `mapas mentales descarga`, `mapas conceptuales pack`, `resúmenes mapas mentales` + 16 page_ids | 1 tarjeta (To Be Simple 20/50 inglés A1–C2); Maestrías Digitales 10/37, Biblioteca Digital 9/22 (señales) | mapas-mentales-multitema-ES: superficial |
 | 2026-12-25 (tarde) | BR | B perforar | docs-gestao-escolar | `PDDE`, `Guia Visual PDDE`, `conselho de classe` (ruido) + page_ids Augusto Santos, Coordenação Pronta | 1 tarjeta (Augusto Santos PDDE 32/32); Coordenação Pronta ≈ 40/46 (señal), Resumoverso 2, Inclusão na Prática 0 | docs-gestao-escolar: superficial |
 | 2026-12-25 | EU | A huella (Vie = Hong Kong) | — | `範本 excel` (+ALL), `pdf 教學`, `電子書`, `printable planner`, `pdf guide`, `工作紙`, `懶人包 下載`, `excel template`, `學習筆記 圖解` + page_ids 靈數師, Dragon Fire, The Monday Folder, Studio Facile, Digital ebook worldwide, Clear Steps | 2 tarjetas (靈數師 ≥ 32/50 numerología xlsx; Dragon Fire Method 11/19 «300 plantillas», ya opera en Europa); The Monday Folder 14/14 pero un solo lote → señal | nodos nuevos abajo |
