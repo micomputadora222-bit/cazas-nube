@@ -148,6 +148,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-25 (tarde) | ES | B perforar | mapas-mentales-multitema-ES | en curso | en curso | — |
 | 2026-12-25 (tarde) | BR | B perforar | docs-gestao-escolar | en curso | en curso | — |
 | 2026-12-25 | EU | A huella (Vie = Hong Kong) | — | `範本 excel` (+ALL), `pdf 教學`, `電子書`, `printable planner`, `pdf guide`, `工作紙`, `懶人包 下載`, `excel template`, `學習筆記 圖解` + page_ids 靈數師, Dragon Fire, The Monday Folder, Studio Facile, Digital ebook worldwide, Clear Steps | 2 tarjetas (靈數師 ≥ 32/50 numerología xlsx; Dragon Fire Method 11/19 «300 plantillas», ya opera en Europa); The Monday Folder 14/14 pero un solo lote → señal | nodos nuevos abajo |
 | 2026-12-25 | BR | B perforar (Vie) | planner-2027-br-multi (+ re-medir Ana Luíza Medeiros) | `planner 2027` + page_ids Maria Silva, Mundo Saudável, Educa Sempre BR, Papelaria Pronta/EducaVende, Postar Pra Vender, Ana Luíza Medeiros, Ano em Dia 2027, Alê Soares, dabiaachadinhos, Luiza M. | 0 tarjetas; Mundo Saudável 7/10, Ana Luíza 7/11, Educa Sempre planner 3/10 | planner-2027-br-multi: superficial |
