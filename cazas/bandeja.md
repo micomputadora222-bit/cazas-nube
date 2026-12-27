@@ -26,6 +26,22 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «7 volúmenes editables» de modelos jurídicos, R$ 47 acceso vitalicio — Luiz Guedes 🇧🇷 · `docs-juridico-previsional-br` · 2026-12-26 (tarde) · sesión BR
+- **Qué es:** pack de 7 volúmenes editables (tema jurídico: apareció por `kit petições`; el título del ad no dice más) a R$ 47 con acceso vitalicio; formato y público exactos no verificados (probable modelos para abogados). Precio por título del ad, no verificado en checkout.
+- **Por qué es ganador:** cohorte 32 / 32 activos (estimado API = 32, no es piso) de un solo page_id, todos 7+ d · el más viejo ≈ 20 d, 4 fechas de creación distintas (≈ 20 d, ≈ 18 d, ≈ 10 d, y un ad suelto ≈ 59 d), un solo creativo repetido · sin ads de hoy: lote más nuevo hace ≈ 10 d, o sea sostenido sin refresco.
+- **Qué hacer:** modelar «pack de modelos editables para profesionales del derecho» · destino sugerido: España, luego Italia (avvocati) · se traslada el molde (volúmenes por área + acceso de por vida a precio piso), no el contenido brasileño · ángulo: «deja de redactar desde cero».
+- **Ads Library:** [Luiz Guedes](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=171636530162948)
+- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC embudo, precio, de qué trata cada volumen y que el nombre de página (persona) no venda con cara.
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-26-br-perforar-docs-juridico-previsional-br-tarde.md`.
+
+**Señales del día BR (2026-12-26 tarde)**
+- Domitila Machado (191143954673990, «PPP · Pack de Petições Previdenciárias»): 12 / 12 con 7+ d (≈ 15,6 d) pero los 12 se crearon en un solo minuto → un solo lote, no pasa el filtro de zombis (≥ 3 fechas); además página de abogada (persona). Re-medir 2026-12-29.
+- Laís Oliveira (700415799813765, «152 documentos prontos para o seu consultório»): 12 ads, todos ≤ 1 d, cohorte 0, moneda USD → re-medir 2026-12-29/30 (vertical consultorio/salud, mismo molde de documentos prontos).
+- Previdenciarista.com (451506161547138): 50 visibles (est. 223), pero es software de cálculo por suscripción («30 dias grátis»), no infoproducto → fuera.
+- Coletânea Jurídica (1521716271021962, «70.000 Petições…»): 3 ads ≤ 4,6 d, cohorte 0. Duarte & Costa («Kit de Petições do Bancário» R$ 97, +50 peças Word): 2 ads ≈ 14 d, resto servicios → sin vara.
+- Trampa: `requerimento INSS` en BR devuelve 951 resultados de despachos de abogados (servicio); `kit petições` y `modelos petição` rinden más.
+
 BR 2026-12-26: nada que pase la vara; se midieron los operadores (Mapas Visuais, Larissa M, Rafa Souza, MZ Materiais, Resumoverso) y la huella `planilla pronta`/`planilha pronta`.
 
 **Señales del día BR (2026-12-26)**
