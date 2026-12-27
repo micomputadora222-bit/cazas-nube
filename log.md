@@ -35,3 +35,5 @@
 ## [2026-12-27] caza-auto | ES Dom lint de la cola → 0 candidatos a bandeja
 
 ## [2026-12-26] caza-auto | BR B-perforar docs-juridico-previsional-br (tarde) → 1 candidato a bandeja
+
+## [2026-12-27] caza-auto | BR Dom lint de la cola → 0 candidatos a bandeja
