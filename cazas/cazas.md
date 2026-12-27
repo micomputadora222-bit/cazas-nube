@@ -39,6 +39,9 @@ Informes completos (abrir en Chrome): `RAW/auditorias/`. **No es decisión del d
 | Auditoría | Producto | Anunciante | Veredicto | Número (cohorte 8+ / activos) |
 |---|---|---|---|---|
 | 2026-12-23 | Kit de Documentos para HOF (R$147) | Larissa M 🇧🇷 | ✅ VALIDADO (el kit odonto de la tarjeta: 0/11, el producto real es el de HOF) | ≥22 / 29, más viejo 115 d, checkout Hotmart |
+| 2026-12-28 | Kit documentos dirección escolar | Coordenação Pronta 🇧🇷 | ⚠️ no validado: 43 / 50 con 8+ d pero repartidos en 4 landings (direção, coordenadora, PDDE, orientadora); máx por oferta ≈ 8 el 12-23. Re-medir 2026-12-30 | 43 / 50 (sumado) |
+| 2026-12-28 | PDF visual R$ 3,90 (MTC, nutrición, NRs, botánica, repostería…) | MZ Materiais 🇧🇷 | ❌ no validado: 41 activos en ≥ 8 temas distintos, ninguno cerca de 15 | — |
+| 2026-12-28 | 300 plantillas Word/Excel | Dragon Fire Method 🇭🇰 | ⚠️ no validado para modelar: 15 / 48 con 8+ d en la variante finanzas (EN/FR/ES, justo en el umbral), pero es una biblioteca con login y membresía de US$ 249 (`templates.financemanagement.app`), ya corre en ES/FR/IT/RO | 15 / 48 |
 | 2026-12-27 | 600 mapas mentales de inglés | To Be Simple 🇨🇴 | ⚠️ no validado: 22 activos, 0 con 8+ d (el más viejo 6 d). Re-medir 2026-12-30 | 0 / 22 |
 | 2026-12-27 | «7 volúmenes editables» (abogado bancario) | Luiz Guedes 🇧🇷 | ❌ descartado: marca personal con cara («Dr. Luiz Guedes», +1.700 alumnos) y nicho jurídico-servicio | 32 / 32 |
 | 2026-12-27 | Guía Visual PDDE (82 mapas), R$ 47 | Augusto Santos 🇧🇷 | ✅ VALIDADO: 29 / 29 exacta, 1 oferta (6 de 6 anuncios abiertos → pdde.rotinaclara.site), checkout directo Celetus, 6 tandas hasta 27 d | 29 / 29 |
