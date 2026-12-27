@@ -51,14 +51,6 @@ BR 2026-12-26: nada que pase la vara; se midieron los operadores (Mapas Visuais,
 - Rafa Souza (754051071116622): 1 / 15, solo 3 SKU (Kit Margem Pública 2027, 30 pedidos de reequilíbrio, 24 laudos) todos ≤ 4 d.
 - MZ Materiais / Fernanda Ribeiro (844848748719291): 12 / 39 en dos ofertas (Prescrição de Dieta 7, 38 NRs 5), sin llegar a 10 por oferta; lote nuevo de 24 SKU a R$ 3,90 todo ≤ 6 d.
 
-### 🎯 Guía visual del PDDE (rendición de cuentas de fondos escolares) — Augusto Santos 🇧🇷 · `docs-gestao-escolar` · 2026-12-25 (tarde) · sesión BR
-- **Qué es:** guía visual / «pasta» del PDDE (programa federal de fondos para escuelas): qué entra en la carpeta, quién firma, custeio vs capital, rendición de cuentas, mapa de diciembre. Formato PDF/guía visual para directores y secretarios; precio no verificado.
-- **Por qué es ganador:** cohorte 32 / 32 activos (todos 7+ d, estimado de la API = 32, no es piso) de un solo page_id · el más viejo ≈ 22 d, ≥ 5 fechas de creación, último lote hace ≈ 7 d · mismo nicho que Coordenação Pronta / Resumoverso (ya vigilados en gestão escolar), pero este va por «guía visual de una sola obligación», ticket más bajo y más angosto.
-- **Qué hacer:** modelar «guía visual de justificación de subvenciones/fondos para dirección de centros» · destino sugerido: España, luego Italia (dirigente scolastico) · ojo: el PDDE es brasileño, se traslada el molde (rendición de fondos públicos del centro), no la oferta · ángulo: «el dinero ya llegó; que no te rechacen la rendición de cuentas».
-- **Ads Library:** [Augusto Santos](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1227305180455420)
-- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC embudo, precio y que el nombre de página (persona) no venda con cara.
-- Score 2/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-25-br-perforar-docs-gestao-escolar-tarde.md`.
 
 **Señales del día BR (2026-12-25 tarde)**
 - Coordenação Pronta (1367251416473570): ≈ 40/46 con 7+ d (antes 11+/73); sigue vigente su tarjeta del 12-22, copy «107 documentos por R$ 37» (≈ 14 d) y «a partir de R$ 19,90».
@@ -103,14 +95,6 @@ BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concurso
 - Vinicius Mota de Jesus (236412786969475, «240 Mapas Mentais para a OAB» + «1.500 Questões INSS»): 14 activos, el más viejo 5,3 d; nombre de persona.
 - Nuevos operadores de mapas mentais ≤ 1 d: Inglês em Mapas Mentais (1668541126337586, R$ 19,90–49,90), Mapas de Yoga (1642605532260307, «300 mapas»), Direito Desenhado (6 ads, OAB).
 
-### 🎯 Kit de 76 documentos odontológicos prontos — Larissa M 🇧🇷 · `docs-profesionales-salud-br` · 2026-12-23 · sesión BR
-- **Qué es:** kit digital editable de ~76 documentos para consultorios odontológicos (consentimientos, presupuestos, indicaciones pós-procedimiento, fichas), «menos de R$ 1,28 cada» ≈ R$ 97 en total (precio derivado del copy, no verificado).
-- **Por qué es ganador:** cohorte ≥ 32 / 63 activos (piso, 50 visibles) de un solo page_id · ad más viejo ~62 días, ≥ 11 fechas de creación y 14 ads nuevos en 48 h (operador vivo) · mismo molde «documentos prontos» que ya valida gestión escolar (otro vertical, mismo formato).
-- **Qué hacer:** modelar «kit de documentos de consultorio» a ticket bajo para profesionales de salud independientes · destino sugerido: México (odontólogos y clínicas) y Argentina; España tercera · ángulo: «no esperes la inspección para tener tus documentos en orden».
-- **Ads Library:** [Larissa M](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=100994798301898)
-- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC embudo, precio real y si hay cara de persona (el nombre de página es de persona; los títulos son de producto).
-- Score 2/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-23-br-operadores-mapas-mz.md`.
 
 **Señales del día BR (2026-12-23)**
 - Mapas Visuais & ilustrados: sin cambios (≥ 54/95, ~54 d, ads nacidos hoy) → la tarjeta de ayer sigue vigente. MZ Materiais: cohorte 12/38; pivotó a R$ 3,99 multi-nicho (ortografía, quadros 3D, etc.; la mayoría cae en excluidos).
@@ -221,14 +205,6 @@ ES 2026-12-22: nada que pase la vara; se barrió acceso inmediato PDF, guía PDF
 - Alma Ferrer y Escuela Saludable comparten molde: considerar ambas como una sola decisión del dueño (mismo producto, dos operadores).
 - Resto de re-mediciones EU (Dragon Fire, 靈數師, The Monday Folder, Maestrías Digitales IL, Bookbay) vencen 12-29/30; no se midieron hoy.
 
-### 🎯 Hoja Excel + informe PDF para numerólogos («Workbox del numerólogo», cuadrícula de fecha de nacimiento) — 靈數師的工作箱 🇭🇰 · `numerologia-xlsx-profesionales` · 2026-12-25 · sesión EU
-- **Qué es:** plantilla Excel (xlsx) + informe PDF de ~10 páginas para numerólogos y lectores de tarot: se carga la fecha de nacimiento del cliente y la hoja arma sola la cuadrícula 九宮格, números faltantes, líneas de conexión y año en curso; la portada lleva la marca del profesional, el texto es editable e incluye 8 plantillas de mensaje LINE/IG. Precio no verificado.
-- **Por qué es ganador:** cohorte **≥ 32 / 50 visibles** (piso; 107 est.) de un solo page_id · lotes de creación de ≈ 9, 12, 16–17 y 25 d (≥ 5 fechas) y 20 ads de los últimos 7 d (operador vivo) · mismo mensaje en decenas de ángulos («el cálculo a mano» → «una hoja que lo hace»).
-- **Qué hacer:** modelar tal cual (herramienta Excel + informe PDF con marca blanca) para numerología pitagórica y astrología básica · destino sugerido: España, Italia, Francia, Rumania · ángulo: «entregá el informe del cliente en 10 minutos, con tu marca en la portada». Ojo: nicho esotérico (no es «religión», pero es borde): decide el dueño.
-- **Ads Library:** [靈數師的工作箱 (HK)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=HK&view_all_page_id=1335881066285380)
-- **Landing:** no verificada desde la nube (la API no trae URL ni copy): verificar en la PC embudo, precio, formato real (xlsx/PDF) y que no haya cara de persona (el nombre de página es el producto).
-- Score 2/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-25-eu-huella-hongkong.md`.
 
 ### 🎯 Pack «300 plantillas Word y Excel» (finanzas, proyectos, gestión IT) — Dragon Fire Method 🇭🇰 · `plantillas-word-excel-300-multitema` · 2026-12-25 · sesión EU
 - **Qué es:** paquete digital de 300 plantillas en Word y Excel por área (finanzas/contabilidad, gestión de proyectos, gestión IT), con ganchos de «recién heredé el equipo/proyecto sin manual». Precio no verificado.
@@ -260,6 +236,7 @@ ES 2026-12-22: nada que pase la vara; se barrió acceso inmediato PDF, guía PDF
 | Fecha | Tarjetas revisadas | `Idea` | `tirar` | `re-cazar` | `profundizar` | Tasa |
 |---|---|---|---|---|---|---|
 | 2026-12-27 | 7 | 7 | 0 | 0 | 0 | 100 % sobre las decididas (8 siguen pendientes) |
+| 2026-12-28 | 3 | 3 | 0 | 0 | 0 | 100 % (las 3 ya validadas por el auditor) |
 
 > Tasa = `Idea` / revisadas. Por debajo de 20 % se sube la vara; por encima de 70 % se baja.
 
@@ -269,6 +246,9 @@ ES 2026-12-22: nada que pase la vara; se barrió acceso inmediato PDF, guía PDF
 
 | Fecha | Sesión | Producto | Decisión | A dónde fue |
 |---|---|---|---|---|
+| 2026-12-28 | — | Guía Visual PDDE (Augusto Santos 🇧🇷) | `Idea` | `wiki/productos/guia-visual-pdde/guia-visual-pdde.md` |
+| 2026-12-28 | — | Kit de documentos HOF/estética (Larissa M 🇧🇷) | `Idea` | `wiki/productos/kit-documentos-hof-estetica/kit-documentos-hof-estetica.md` |
+| 2026-12-28 | — | Excel + informe numerología (靈數師 🇭🇰) | `Idea` | `wiki/productos/numerologia-xlsx-informe/numerologia-xlsx-informe.md` |
 | 2026-12-27 | — | Plantilla «Mis Finanzas en Orden 2027» (Academia Contable 🇨🇴) | `tirar` (retirada de Idea: auditor descartó, embudo por WhatsApp) | `cazas/descartados.md` |
 | 2026-12-27 | — | Biblioteca «100 mapas visuales» (Mapas Visuais 🇧🇷) | `tirar` (retirada de Idea: auditor descartó, catálogo de ~10 ofertas) | `cazas/descartados.md` |
 | 2026-12-27 | — | 600 mapas mentales de inglés (To Be Simple) | `tirar` (retirada de Idea: auditor 2026-12-27, 0/22 con 8+ d; re-medir 2026-12-30) | agenda del hub |

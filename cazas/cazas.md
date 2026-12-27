@@ -9,6 +9,9 @@ Los que el dueño aprobó como `Idea` en una revisión de la bandeja.
 
 | Fecha | Producto | Anunciante | Mercado fuente → destino | Ficha |
 |---|---|---|---|---|
+| 2026-12-28 | Excel + informe numerología ✅ validado 1º | 靈數師的工作箱 🇭🇰 | HK → ES, IT, FR, RO | [[numerologia-xlsx-informe]] |
+| 2026-12-28 | Kit de documentos HOF/estética ✅ validado | Larissa M 🇧🇷 | BR → España | [[kit-documentos-hof-estetica]] |
+| 2026-12-28 | Guía Visual PDDE (82 mapas) ✅ validado | Augusto Santos 🇧🇷 | BR → ES, IT | [[guia-visual-pdde]] |
 | 2026-12-27 | Pack arte-terapia 100-120 actividades ✅ validado | Escuela Saludable + Alma Ferrer 🇮🇱 | IL → ES, IT, FR | [[arte-terapia-100-actividades]] |
 | 2026-12-27 | Kit contable práctico por país ✅ validado | Ebookify 🇬🇹 | GT → España | [[kit-contable-por-pais]] |
 
