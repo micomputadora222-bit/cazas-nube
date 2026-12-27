@@ -1,6 +1,6 @@
 # Hoja Excel + informe PDF para numerólogos («Workbox del numerólogo»)
 
-**Estado:** Idea · aprobada por el dueño el 2026-12-28 · **Par:** Hong Kong (fuente) → España, Italia, Francia, Rumania
+**Estado:** Idea · YA EN PRODUCCIÓN por el dueño (aviso 2026-12-28: «ya lo estamos haciendo, esa ya no») · aprobada el 2026-12-28 · **Par:** Hong Kong (fuente) → España, Italia, Francia, Rumania
 
 > ✅ **Auditor supremo (2026-12-25): VALIDADO · 1º**, puntaje 8/9.
 > ⚠️ Nicho esotérico en el borde (no es «religión», pero roza): el dueño lo aprobó igual.
