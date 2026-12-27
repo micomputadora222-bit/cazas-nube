@@ -9,7 +9,6 @@ Los que el dueño aprobó como `Idea` en una revisión de la bandeja.
 
 | Fecha | Producto | Anunciante | Mercado fuente → destino | Ficha |
 |---|---|---|---|---|
-| 2026-12-27 | 600 mapas mentales de inglés | To Be Simple | ES → España | [[mapas-mentales-ingles-600]] |
 | 2026-12-27 | Pack arte-terapia 100-120 actividades ✅ validado | Escuela Saludable + Alma Ferrer 🇮🇱 | IL → ES, IT, FR | [[arte-terapia-100-actividades]] |
 | 2026-12-27 | Kit contable práctico por país ✅ validado | Ebookify 🇬🇹 | GT → España | [[kit-contable-por-pais]] |
 
@@ -37,6 +36,9 @@ Informes completos (abrir en Chrome): `RAW/auditorias/`. **No es decisión del d
 | Auditoría | Producto | Anunciante | Veredicto | Número (cohorte 8+ / activos) |
 |---|---|---|---|---|
 | 2026-12-23 | Kit de Documentos para HOF (R$147) | Larissa M 🇧🇷 | ✅ VALIDADO (el kit odonto de la tarjeta: 0/11, el producto real es el de HOF) | ≥22 / 29, más viejo 115 d, checkout Hotmart |
+| 2026-12-27 | 600 mapas mentales de inglés | To Be Simple 🇨🇴 | ⚠️ no validado: 22 activos, 0 con 8+ d (el más viejo 6 d). Re-medir 2026-12-30 | 0 / 22 |
+| 2026-12-27 | «7 volúmenes editables» (abogado bancario) | Luiz Guedes 🇧🇷 | ❌ descartado: marca personal con cara («Dr. Luiz Guedes», +1.700 alumnos) y nicho jurídico-servicio | 32 / 32 |
+| 2026-12-27 | Guía Visual PDDE (82 mapas), R$ 47 | Augusto Santos 🇧🇷 | ✅ VALIDADO: 29 / 29 exacta, 1 oferta (6 de 6 anuncios abiertos → pdde.rotinaclara.site), checkout directo Celetus, 6 tandas hasta 27 d | 29 / 29 |
 | 2026-12-23 | Plantilla Finanzas 2027 | Academia Contable 🇨🇴 | ❌ descartado: embudo WhatsApp | — |
 | 2026-12-23 | Mapas Visuais | Mapas Visuais 🇧🇷 | ❌ descartado: catálogo | — |
 | 2026-12-23 | PDF visual R$3,90 | MZ Materiais 🇧🇷 | ⚠️ no validado | 12 / 40 |
