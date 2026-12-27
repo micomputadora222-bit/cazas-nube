@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auditoría — Escuela Saludable (arte-terapia, IL) — 2026-12-26</title>
+<style>
+  :root{--negro:#111111;--gris-1:#555555;--gris-2:#999999;--gris-3:#e8e8e8;--gris-4:#f6f6f6;--blanco:#ffffff;--rojo:#d92323;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;background:var(--blanco);color:var(--negro);-webkit-font-smoothing:antialiased;line-height:1.55;}
+  .hoja{max-width:60rem;margin:0 auto;padding:7vh 6vw 12vh;}
+  .kicker{font-size:.8rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gris-2);font-weight:600;}
+  .kicker .num{color:var(--rojo);}
+  h1{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:800;line-height:1.03;letter-spacing:-.02em;margin:1.6rem 0 0;text-wrap:balance;}
+  h2{font-size:clamp(1.7rem,3.8vw,2.6rem);font-weight:800;line-height:1.1;letter-spacing:-.02em;}
+  h3{font-size:clamp(1.15rem,2vw,1.5rem);font-weight:800;line-height:1.2;letter-spacing:-.01em;}
+  h1 em,h2 em,h3 em{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:500;color:var(--rojo);letter-spacing:0;}
+  .sub{font-size:clamp(1.05rem,1.7vw,1.3rem);color:var(--gris-1);margin-top:1.4rem;max-width:46ch;line-height:1.5;}
+  p,li{font-size:1.02rem;line-height:1.6;}
+  .b{font-weight:700;} .r{color:var(--rojo);font-weight:700;} .mute{color:var(--gris-1);}
+  .mono{font-family:"Courier New",monospace;font-variant-numeric:tabular-nums;}
+  header.masthead{border-bottom:3px solid var(--negro);padding-bottom:2.4rem;}
+  .tablero{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1px;background:var(--gris-3);border:1px solid var(--gris-3);margin-top:2.6rem;}
+  .tablero div{background:var(--blanco);padding:1.1rem 1.2rem;}
+  .tablero .n{font-size:2.2rem;font-weight:800;line-height:1;display:block;font-variant-numeric:tabular-nums;letter-spacing:-.03em;}
+  .tablero .n.ok{color:var(--rojo);}
+  .tablero .k{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gris-2);font-weight:600;margin-top:.7rem;display:block;}
+  section{margin-top:5.5rem;}
+  .sec-head{border-bottom:1px solid var(--gris-3);padding-bottom:.9rem;margin-bottom:2rem;}
+  .sec-head .kicker{display:block;margin-bottom:.7rem;}
+  .lede{color:var(--gris-1);max-width:62ch;margin-top:1.2rem;} .lede .b{color:var(--negro);}
+  .caja{border:1px solid var(--gris-3);padding:1.4rem 1.6rem;margin-top:1.4rem;}
+  .caja.negra{background:var(--negro);color:var(--blanco);border:none;}
+  .caja.negra p,.caja.negra li,.caja.negra .b{color:var(--blanco);}
+  .caja.roja{border-left:3px solid var(--rojo);}
+  .caja .etq{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--rojo);display:block;margin-bottom:.7rem;}
+  .caja.negra .etq{color:var(--blanco);opacity:.6;}
+  .cita{border-left:3px solid var(--rojo);padding:.4rem 0 .4rem 1.4rem;font-size:clamp(1.05rem,1.7vw,1.3rem);color:var(--gris-1);margin:1.4rem 0;line-height:1.5;font-family:Georgia,"Times New Roman",serif;font-style:italic;max-width:56ch;}
+  .cita .es{display:block;font-size:.85rem;font-style:normal;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--gris-2);margin-top:.3rem;}
+  .chip{display:inline-flex;align-items:center;gap:.6rem;padding:.5rem 1rem;border:1.5px solid var(--negro);font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;color:var(--negro);background:var(--blanco);}
+  .chip .dot{width:.55em;height:.55em;background:var(--rojo);border-radius:50%;flex:none;}
+  a.chip:hover{background:var(--negro);color:var(--blanco);}
+  .chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem;}
+  .urls{margin-top:1rem;padding-top:.8rem;border-top:1px dashed var(--gris-3);}
+  .urls .u{font-family:"Courier New",monospace;font-size:.72rem;color:var(--gris-1);word-break:break-all;display:block;margin-bottom:.45rem;line-height:1.5;}
+  .aviso{border:1px solid var(--negro);padding:1rem 1.2rem;margin-top:1.6rem;display:flex;gap:.9rem;align-items:flex-start;}
+  .aviso .pt{width:.6em;height:.6em;background:var(--rojo);border-radius:50%;flex:none;margin-top:.55em;}
+  .aviso p{font-size:.95rem;margin:0;}
+  .aviso .etq{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--rojo);display:block;margin-bottom:.6rem;}
+  .aviso p+p{margin-top:.7rem;}
+  .dirs .fila-dir{padding:.7rem 0;border-bottom:1px solid var(--gris-3);}
+  .dirs .fila-dir:last-child{border-bottom:none;}
+  .dirs .nom{font-weight:700;font-size:.95rem;}
+  .dirs .u{font-family:"Courier New",monospace;font-size:.72rem;color:var(--gris-1);word-break:break-all;display:block;margin-top:.2rem;line-height:1.5;}
+  .rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:2.2rem;}
+  .rejilla article{border-top:2px solid var(--negro);padding-top:1rem;}
+  .rejilla article.alerta{border-top-color:var(--rojo);}
+  .rejilla .cifra{font-size:1.9rem;font-weight:800;line-height:1;color:var(--rojo);font-variant-numeric:tabular-nums;display:block;margin-bottom:.6rem;}
+  .rejilla h3{font-size:1rem;font-weight:700;margin-bottom:.5rem;letter-spacing:0;}
+  .rejilla p{color:var(--gris-1);font-size:.95rem;}
+  .mapa{display:flex;flex-direction:column;gap:.45rem;}
+  .mapa .fila{display:flex;align-items:center;gap:1.2rem;padding:.6rem .9rem;border:1px solid var(--gris-3);}
+  .mapa .fila .fn{color:var(--rojo);font-weight:800;min-width:1.6em;font-variant-numeric:tabular-nums;}
+  .mapa .fila .ft{font-weight:700;flex:1;}
+  .mapa .fila .fg{font-size:.7rem;font-weight:800;letter-spacing:.08em;background:var(--negro);color:var(--blanco);padding:.25rem .6rem;white-space:nowrap;}
+  .mapa .fila.destacada{border-color:var(--negro);}
+  .tablewrap{overflow-x:auto;border:1px solid var(--gris-3);}
+  table{border-collapse:collapse;width:100%;min-width:54rem;}
+  th,td{text-align:left;padding:.75rem .9rem;border-bottom:1px solid var(--gris-3);vertical-align:top;font-size:.9rem;}
+  thead th{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gris-2);font-weight:700;background:var(--gris-4);border-bottom:1px solid var(--gris-2);}
+  tbody tr:last-child td{border-bottom:none;}
+  td.num{font-family:"Courier New",monospace;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700;}
+  td.idx{font-family:"Courier New",monospace;color:var(--gris-2);width:1%;}
+  td.que{font-weight:700;min-width:11rem;}
+  tr.valida{background:var(--gris-4);}
+  a.inline{color:var(--negro);text-decoration:none;border-bottom:2px solid var(--rojo);}
+  a.inline:hover{background:var(--rojo);color:var(--blanco);}
+  .dato{font-family:"Courier New",monospace;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--gris-2);display:block;margin-top:.25rem;font-weight:400;}
+  .tag{display:inline-block;font-size:.66rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;padding:.28rem .55rem;white-space:nowrap;}
+  .tag-ok{background:var(--negro);color:var(--blanco);}
+  .tag-medio{border:1px solid var(--gris-2);color:var(--gris-1);}
+  .tag-no{border:1px solid var(--rojo);color:var(--rojo);}
+  .ficha{border:1px solid var(--gris-3);margin-top:1.6rem;} .ficha.top{border:1px solid var(--negro);}
+  .ficha-head{display:flex;gap:1.4rem;align-items:flex-start;padding:1.6rem 1.8rem 1.3rem;border-bottom:1px solid var(--gris-3);flex-wrap:wrap;}
+  .puesto{font-size:2.6rem;font-weight:800;line-height:.85;color:var(--gris-3);font-variant-numeric:tabular-nums;}
+  .ficha.top .puesto{color:var(--rojo);}
+  .ficha-titulo{flex:1;min-width:15rem;} .ficha-titulo h3{margin-bottom:.4rem;}
+  .ficha-titulo .meta{font-family:"Courier New",monospace;font-size:.8rem;color:var(--gris-2);font-variant-numeric:tabular-nums;}
+  .ficha-cuerpo{padding:1.6rem 1.8rem 1.8rem;} .ficha-cuerpo p{margin-bottom:.9rem;max-width:64ch;} .ficha-cuerpo p:last-child{margin-bottom:0;}
+  .serie{font-family:"Courier New",monospace;font-size:.82rem;font-weight:700;background:var(--negro);color:var(--blanco);padding:.8rem 1.1rem;margin:0 0 1.2rem;overflow-x:auto;white-space:nowrap;}
+  footer{margin-top:6rem;padding-top:1.4rem;border-top:1px solid var(--gris-3);display:flex;flex-wrap:wrap;gap:.5rem 2rem;font-size:.75rem;letter-spacing:.06em;color:var(--gris-2);}
+  [dir=rtl]{unicode-bidi:plaintext;}
+  @media (max-width:820px){.hoja{padding:5vh 6vw 8vh;}.ficha-head,.ficha-cuerpo{padding-left:1.2rem;padding-right:1.2rem;}.puesto{font-size:2rem;}}
+  @media print{body{font-size:11pt;}.hoja{max-width:none;padding:0;}section{page-break-inside:avoid;}}
+</style>
+</head>
+<body>
+<div class="hoja">
+
+  <header class="masthead">
+    <div class="kicker">Auditoría de shortlist · <span class="num">2026-12-26</span> · Meta Ads Library</div>
+    <h1>Escuela Saludable:<br>el pack de <em>arte-terapia</em> pasa</h1>
+    <p class="sub">La cohorte real es <span class="b">34 anuncios de la misma oferta con 8+ días</span>, no los 13 que marcaba la caza: aquel número era un piso por el tope de 50 de la consulta. <span class="b">Validado</span>, con una advertencia sobre cómo se apilan esos 34.</p>
+    <div class="tablero">
+      <div><span class="n">1</span><span class="k">Filas recibidas</span></div>
+      <div><span class="n">1</span><span class="k">Anunciantes reales</span></div>
+      <div><span class="n">0</span><span class="k">Fuera</span></div>
+      <div><span class="n ok">1</span><span class="k">Validados</span></div>
+    </div>
+  </header>
+
+  <div class="aviso">
+    <span class="pt"></span>
+    <div>
+      <span class="etq">Cómo abrir este informe</span>
+      <p><b>Abrilo en Google Chrome</b> — doble clic sobre el archivo, o arrastralo a una pestaña del navegador. Así funcionan todos los botones.</p>
+      <p>Si lo mirás dentro de un <b>visor de vista previa</b> —el de Claude, el del gestor de archivos, el de un cliente de correo— <b>los botones de Ads Library no van a funcionar</b>: esos visores abren el enlace sin la parte que va después del signo de pregunta, y ahí es justamente donde viaja el anunciante, así que la biblioteca muestra su pantalla de inicio en vez de la página que buscabas. Los botones de landing sí funcionan, porque esas direcciones no tienen esa parte.</p>
+      <p>Y si aun así un botón no abre lo que dice: <b>la dirección está escrita debajo de cada botón</b> y al final, en <b>Direcciones completas</b>. Se copia y se pega en el navegador.</p>
+    </div>
+  </div>
+
+  <div class="caja negra" style="margin-top:2.6rem">
+    <span class="etq">El hallazgo que ordena la auditoría</span>
+    <p>De los <span class="b">72 anuncios activos</span> de la página en Israel, <span class="b">36 tienen 8+ días</span> y <span class="b">34 de esos 36 llevan a la misma landing</span> (<span class="mono">arte.ismycheckout.com/p/omanut</span>, el pack de 100 actividades). Pasa el umbral con más del doble de margen. Pero <span class="b">31 de los 34 son copias del mismo creativo, subidas el mismo día</span>: lo que se probó es un creativo y un día de lanzamiento, no una campaña apilada mes a mes. Solo 3 anuncios de la oferta tienen entre 18 y 29 días.</p>
+  </div>
+
+  <section>
+    <div class="sec-head"><span class="kicker">Criterio</span><h2>El umbral que se <em>aplicó</em></h2></div>
+    <div class="mapa">
+      <div class="fila"><span class="fn">15</span><span class="ft">anuncios activos</span><span class="fg">ARSENAL</span></div>
+      <div class="fila"><span class="fn">8</span><span class="ft">días o más corriendo</span><span class="fg">PERMANENCIA</span></div>
+      <div class="fila destacada"><span class="fn">1</span><span class="ft">sola oferta, verificada en el embudo</span><span class="fg">LA QUE NADIE MIRA</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="kicker">Diagnóstico</span><h2>Qué <em>corregir</em> en la medición</h2></div>
+    <p class="lede">La tarjeta de la caza decía <span class="b">13 / 50</span>. Estas son las cuatro razones por las que ese número no era el que decide.</p>
+    <div class="rejilla" style="margin-top:2rem">
+      <article class="alerta">
+        <span class="cifra">13 → 34</span>
+        <h3>Un piso, no la cohorte</h3>
+        <p>La consulta devolvió 50 de 72 anuncios, del más nuevo al más viejo. Los 22 que no se vieron son los más viejos, así que todos tienen 8+ días. El filtro de fechas de la biblioteca web lo confirmó: 36 con 8+ días, 34 de la oferta del pack.</p>
+      </article>
+      <article class="alerta">
+        <span class="cifra">4</span>
+        <h3>Ofertas en una sola página</h3>
+        <p>Además del pack de arte-terapia, la página corre otras tres landings propias con el mismo molde: <span class="mono">nervo</span> (meditación y respiración), <span class="mono">manos</span> (70 masajes ilustrados contra el dolor) y <span class="mono">colores/dikur</span> (puntos de la oreja). Cada una compite sola contra los 15; solo el pack llega.</p>
+      </article>
+      <article class="alerta">
+        <span class="cifra">31</span>
+        <h3>Copias de un mismo creativo</h3>
+        <p>Los 31 anuncios del 17 dic son el mismo texto («actividad 55») duplicado. Es la señal de que el anunciante lo escaló, pero no suma 31 pruebas independientes.</p>
+      </article>
+      <article class="alerta">
+        <span class="cifra">1 d</span>
+        <h3>Fechas web ≠ fechas API</h3>
+        <p>La API da la creación el 18 dic; la web muestra el inicio de entrega el «17 dic» (huso horario). No se mezclan fuentes dentro de una misma fila.</p>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="kicker">Todas, medidas</span><h2>Cohorte 8+ / <em>activos</em></h2></div>
+    <p class="lede">Una sola fila, medida con país <span class="b">IL</span>, que es el mismo país del link de biblioteca.</p>
+    <div class="tablewrap" style="margin-top:1.6rem">
+      <table>
+        <thead><tr><th>#</th><th>Producto</th><th>Cohorte 8+ / activos</th><th>Antigüedad</th><th>Oferta</th><th>Motivo</th><th>Veredicto</th></tr></thead>
+        <tbody>
+          <tr class="valida">
+            <td class="idx">01</td>
+            <td class="que"><a class="inline" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=IL&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=100723261734448">Escuela Saludable</a><span class="dato">arte-terapia · hebreo · IL</span></td>
+            <td class="num">34 / 72<span class="dato">exacta (web) · oferta pack · 36 en total</span></td>
+            <td class="num">29 d<span class="dato">31 de 34 con ≈ 8 d</span></td>
+            <td>Una (pack 100 actividades); la página corre 4 ofertas</td>
+            <td>34 de 36 anuncios con 8+ días llevan a <span class="mono">/p/omanut</span>; página fantasma; checkout directo.</td>
+            <td><span class="tag tag-ok">Validado</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="kicker">Ordenado por evidencia</span><h2>El que <em>pasa</em></h2></div>
+
+    <article class="ficha top">
+      <div class="ficha-head">
+        <div class="puesto">1</div>
+        <div class="ficha-titulo">
+          <h3>Pack PDF «La guía completa de arte-terapia · 100 actividades»</h3>
+          <p class="meta">Arte-terapia · hebreo · 49,90 ₪ · cohorte 34 / 72 · hasta 29 días</p>
+          <div class="chips">
+            <a class="chip" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=IL&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=100723261734448"><span class="dot"></span>Ads Library</a>
+            <a class="chip" target="_blank" rel="noopener" href="https://arte.ismycheckout.com/p/omanut"><span class="dot"></span>Landing</a>
+            <a class="chip" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?id=1162440983203377"><span class="dot"></span>Creativo más duplicado</a>
+            <a class="chip" target="_blank" rel="noopener" href="https://www.facebook.com/ads/library/?id=1847571389699651"><span class="dot"></span>Anuncio más viejo (27 nov)</a>
+          </div>
+          <div class="urls">
+            <span class="u">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=IL&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=100723261734448</span>
+            <span class="u">https://arte.ismycheckout.com/p/omanut</span>
+            <span class="u">https://www.facebook.com/ads/library/?id=1162440983203377</span>
+            <span class="u">https://www.facebook.com/ads/library/?id=1847571389699651</span>
+          </div>
+        </div>
+      </div>
+      <div class="ficha-cuerpo">
+        <p><span class="b">Lo medido.</span> Cohorte 8+ de la página: <span class="b">36 anuncios</span> (filtro web <span class="mono">start_date[max]</span> = 2026-12-18, país IL, conteo exacto). De esos, <span class="b">34 van a la landing del pack</span>, 1 a <span class="mono">nervo.ismycheckout.com</span> y 1 a <span class="mono">manos.ismycheckout.com</span>. Un anuncio más, de 7 días, va a <span class="mono">colores.ismycheckout.com/p/dikur</span> y no cuenta.</p>
+        <div class="serie">34 anuncios de la oferta por inicio: 29 d (×1) · 18 d (×2) · 9 d (×31)</div>
+        <p>Escalonamiento flojo: un solo lote grande de 31 copias, y detrás apenas tres anuncios más viejos. Los 24 anuncios nuevos de «6 פעילויות לשחרור מתח» (menos de 8 días) son el lote siguiente y aún no prueban nada.</p>
+
+        <p class="cita" dir="rtl">✂️ כותבים, קורעים, בונים מחדש: פעילות 55 מתוך המדריך המלא לאמנות טיפולית.<span class="es">«Escribir, romper, reconstruir: actividad 55 de la guía completa de arte-terapia.» (31 copias)</span></p>
+        <p class="cita" dir="rtl">✋ פעילויות שנגמרות אחרי 5 דקות? זה קורה כשיש רק ציור.<span class="es">«¿Actividades que se acaban en 5 minutos? Pasa cuando solo hay dibujo.» (8 dic)</span></p>
+        <p class="cita" dir="rtl">▶️ צפי איך מעבירים את ״הענן שמכביד עליי״ מהפרק רוגע וחרדה:<span class="es">«Mirá cómo se conduce “La nube que me pesa”, del capítulo Calma y ansiedad.» (27 nov, el más viejo)</span></p>
+
+        <p><span class="b">Embudo verificado.</span> Anuncio → landing de venta directa (<span class="mono">/p/omanut</span>) → checkout (<span class="mono">/p/tashlum</span>) con solo nombre y correo, pago con tarjeta, Google Pay o Apple Pay, cobrado en dólares. No se compró nada: el recorrido llegó hasta el formulario.</p>
+        <p><span class="b">Qué vende:</span> PDF imprimible con 100 actividades de arte-terapia en 10 capítulos por objetivo emocional (identificar emociones, calma y ansiedad, autoestima, vínculos, enojo, duelo, cuerpo, grupo, cierres). Cada actividad trae objetivo, a quién sirve, duración, materiales, guion para leer en voz alta, pasos, preguntas de cierre, adaptaciones y señales de alerta. Más 20 actividades para sesiones por videollamada.</p>
+        <p><span class="b">A quién:</span> docentes, psicólogas, orientadoras, terapeutas y facilitadoras de talleres (la landing les habla en femenino). <span class="b">Precio:</span> 49,90 ₪ de lanzamiento, tachado 85 ₪, con 5 bonos que suman 265 ₪ y un valor total declarado de 414 ₪. Hay un contador de 24 horas que al cargar la página marca siempre 23:59, así que es un temporizador permanente.</p>
+        <p><span class="b">Tipo de página:</span> fantasma. Marca genérica en español para un público en hebreo, sin cara ni nombre de persona, contacto <span class="mono">hola@escuelasaludable.online</span>. Es un operador con varias landings con el mismo molde en subdominios de <span class="mono">ismycheckout.com</span>.</p>
+
+        <div class="caja roja">
+          <span class="etq">Lo que hay que mirar</span>
+          <p>(1) <b>Un solo lote.</b> 31 de los 34 son copias del mismo creativo lanzado el mismo día: sobrevivieron 8 días, que es lo mínimo. Los tres anuncios de 18 y 29 días son la prueba más sólida de que vende.<br>
+          (2) <b>Sin upsell visible.</b> El checkout no muestra order bump y no se recorrió el post-pago.<br>
+          (3) <b>Prueba social poco fiable.</b> Los testimonios y el aviso «Noa compró hace 4 min» pueden ser plantilla y no se tomaron como evidencia de ventas.<br>
+          (4) <b>Salud mental.</b> La guía incluye aviso de que no reemplaza tratamiento y pide derivar ante ideas de autolesión. Hay que mantener ese texto y cuidar los reclamos en los anuncios.<br>
+          (5) <b>Mercado no medido.</b> No se midió si esta oferta ya corre en España, Italia o Francia, así que no hay veredicto de hueco de arbitraje.</p>
+        </div>
+        <div class="caja negra">
+          <span class="etq">Por qué se modela</span>
+          <p>34 anuncios de una sola oferta superan el umbral por más del doble, en una página fantasma con checkout directo y un entregable fácil de reproducir: PDF de actividades para un público profesional con un dolor claro («improviso cada sesión»). Puntaje <span class="b">7/9</span>: evidencia 2, modelabilidad 3, economía 2.</p>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="kicker">Cierre</span><h2>Lo que queda <em>fuera</em> y lo que falta</h2></div>
+    <div class="rejilla">
+      <article class="alerta">
+        <h3>Otras ofertas de la misma página (no validadas)</h3>
+        <p><b>nervo</b> (1 anuncio con 8+ días), <b>manos</b> (1) y <b>colores/dikur</b> (1 de 7 días): ninguna se acerca a 15. No se modelan.</p>
+      </article>
+      <article class="alerta">
+        <h3>Nicho: ENTRAR (provisional)</h3>
+        <p>Hay al menos dos operadores del mismo molde (esta página y Alma Ferrer, de la tarjeta del 24-12) y ninguno domina. Con dos jugadores conocidos no hay saturación; no se midió el resto del nicho.</p>
+      </article>
+      <article class="alerta">
+        <h3>Sin verificar</h3>
+        <p>Qué hay después del pago (upsell, entrega, bonos), cuántas ventas hay en realidad y si el pack existe ya en mercados europeos. Para cerrarlo hace falta recorrer el post-pago con una compra de prueba y medir la oferta en ES, IT y FR.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="dirs">
+    <div class="sec-head"><span class="kicker">Para copiar y pegar</span><h2>Direcciones <em>completas</em></h2></div>
+    <p class="lede">Cada acceso del informe, escrito. <span class="b">Si el botón no funciona, esto siempre funciona.</span></p>
+    <div style="margin-top:1.6rem">
+      <div class="fila-dir">
+        <span class="nom">Escuela Saludable — biblioteca (IL, todos los activos)</span>
+        <span class="u">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=IL&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;sort_data[direction]=desc&amp;sort_data[mode]=total_impressions&amp;view_all_page_id=100723261734448</span>
+      </div>
+      <div class="fila-dir">
+        <span class="nom">Escuela Saludable — cohorte 8+ (36 anuncios, filtro de fecha ≤ 2026-12-18)</span>
+        <span class="u">https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=IL&amp;is_targeted_country=false&amp;media_type=all&amp;search_type=page&amp;view_all_page_id=100723261734448&amp;start_date[max]=2026-12-18</span>
+      </div>
+      <div class="fila-dir">
+        <span class="nom">Landing y checkout del pack</span>
+        <span class="u">https://arte.ismycheckout.com/p/omanut</span>
+        <span class="u">https://arte.ismycheckout.com/p/tashlum</span>
+      </div>
+      <div class="fila-dir">
+        <span class="nom">Creativos citados</span>
+        <span class="u">https://www.facebook.com/ads/library/?id=1162440983203377</span>
+        <span class="u">https://www.facebook.com/ads/library/?id=2906676319719460</span>
+        <span class="u">https://www.facebook.com/ads/library/?id=1847571389699651</span>
+      </div>
+      <div class="fila-dir">
+        <span class="nom">Otras ofertas de la misma página</span>
+        <span class="u">https://colores.ismycheckout.com/p/dikur</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Auditoría de shortlist</span>
+    <span>Fuente: Meta Ads Library, 2026-12-26</span>
+    <span>Umbral: 15 anuncios · 8+ días · misma oferta</span>
+  </footer>
+
+</div>
+</body>
+</html>

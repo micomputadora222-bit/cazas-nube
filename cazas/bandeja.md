@@ -117,15 +117,6 @@ BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concurso
 - Rafa Souza (754051071116622): kits de documentos para contadores/ingenieros («laudos prontos», «dossiês de IR R$ 10», «Pasta CAC»), 50+ ads pero todos ≤ 5 días, nombre de persona → re-medir 2026-12-29.
 - Rota da Coordenação (1604315689428346): sexto operador de gestión escolar, 9 ads ≤ 3 días, cohorte 0.
 
-### 🎯 Biblioteca de «100 mapas/guías visuales» en PDF multi-tema — Mapas Visuais & ilustrados 🇧🇷 · `pdf-visual-R$3,90-multisku` · 2026-12-22 (tarde) · sesión BR
-- **Qué es:** fábrica de PDFs ilustrados «+100 mapas/guías» a ticket bajo en muchos temas profesionales y de estudio (concursos, fisioterapia, análisis clínicos, instrumentación, refrigeración, etiqueta). Precio no verificado (referencia de la vertical: R$ 19,90 por 36 mapas).
-- **Por qué es ganador:** cohorte ≥ 9 verificada en los 50 ads visibles y la API oculta 45 más viejos → piso inferido ~54 / 95 activos · ad más viejo ~54 días · ads nacidos en las últimas 24 h (operador vivo, ≥ 8 fechas de creación) · marca de producto, sin cara.
-- **Qué hacer:** modelar el formato «biblioteca visual de 100 mapas por tema» en nichos profesionales no excluidos · destino sugerido: México (estudiantes de salud, concursos) y España (oposiciones); Argentina tercera · ángulo: «todo el temario en mapas, en el celular».
-- **Ads Library:** [Mapas Visuais & ilustrados](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1316538911539485)
-- **Landing:** no verificada desde la nube: verificar en la PC antes de decidir (qué SKU empuja los ads «⭐ 4.8/5» no se ve por API). Parte de los SKU (runas/bruxas) cae en nichos excluidos: ignorarlos.
-- Score 3/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-22-br-perforar-pdf-visual-multisku-tarde.md`.
-
 ### 🎯 PDF visual a R$ 3,90 (MTC, nutrición, NRs) — MZ Materiais 🇧🇷 · `pdf-visual-R$3,90-multisku` · 2026-12-22 (tarde) · sesión BR
 - **Qué es:** PDFs ilustrados de 40-70 páginas a R$ 3,90 (11,99 el pack de 38 NRs): mapas de MTC, prescripción de dietas, micronutrientes, botánica.
 - **Por qué es ganador:** cohorte 12 / 24 a nivel de página (repartida en 2 SKU: dieta ≥ 7, NRs ≥ 5; ayer 14 / 20: baja) · NRs ~25 días y dieta ~9 días · 12 ads nuevos en 48 h (operador vivo). Justo sobre la vara.
@@ -162,43 +153,16 @@ ES 2026-12-26: nada que pase la vara; se barrió `acceso inmediato pdf`, `guía 
 - Salud Didáctica (1060368773817749): manual médico por especialidad (ecocardiografía en 7 tomos, radiofrecuencia, epidurales), ≥ 50 ads, todos ≤ 1,2 d, cohorte 0 → re-medir 2026-12-30.
 - Alud Digital (102814214449898, AR): «1.000 plantillas por $22.799», 8 ads ≤ 1,5 d → cohorte 0.
 
-### 🎯 600 mapas mentales de inglés (A1–C2) — To Be Simple · `mapas-mentales-multitema-ES` · 2026-12-25 (tarde) · sesión ES
-- **Qué es:** «600 mapas · A1–C2 · Garantía 7 días» y «600 mapas + 5 bonos · Acceso Inmediato»: pack digital de mapas mentales para aprender inglés, todos los niveles (formato PDF/imágenes no verificado; precio no verificado, «acceso inmediato» + garantía en el copy).
-- **Por qué es ganador:** cohorte **20 / 50 activos** (piso: 75 est.) de un solo page_id en el bloque hispano · ads de 0,6 a 20,6 d con 6 fechas de creación distintas y lote nuevo de hace ≈ 1,3 d (operador vivo, no zombi) · página de marca, sin cara de persona · mismo molde multi-SKU del nicho (NovaDigitals «500 mapas», Aula Digital Pro «+300», Idea Hub «300 mapas de alemán»).
-- **Qué hacer:** modelar «mapas mentales de inglés por nivel» como PDF de ticket bajo · destino sugerido: España (hispanohablantes aprendiendo inglés; competencia española directa no medida) · ángulo: gramática y vocabulario en un mapa por tema, A1–C2, acceso inmediato + garantía.
-- **Ads Library:** [To Be Simple](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1430852573443272) (país de entrega no devuelto por la API; filtrar por país en la PC)
-- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC embudo (checkout vs WhatsApp), precio real y que sea PDF y no suscripción/curso.
-- Score 3/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (ad más viejo ≈ 20,6 d). Informe: `RAW/cazas-auto/2026-12-25-es-perforar-mapas-mentales-multitema-ES-tarde.md`.
-
 **Señales del día ES (2026-12-25, tarde)**
 - Maestrías Digitales (1242730725591726): 10 / 37 en cohorte (más viejo ≈ 21,9 d, 11 fechas), «Toda la Historia argentina en 120 mapas» ×14 y «Lengua que tus alumnos arman» ×8; en el límite y SKUs mezclados, no tarjeta; ya estaba en IL (7/13) → re-medir 2026-12-29 por SKU.
 - Biblioteca Digital (1287506841120412): 9 / 22 (más viejo ≈ 54,8 d, 9 fechas, copy «+3455 personas han accedido» + «Chatea con nosotros»): a 1 ad de la vara → re-medir 2026-12-27.
 - Aula Digital (1313353265205129): 6 / 50 (piso; 81 est.), mezcla mapas de lengua con reparar ventiladores (obra/taller excluido); Mente Creativa, Aprendo Facil, Mente Académica (200 mapas neuropsicología, BRL) 0 / 50, todo ≤ 4,5 d; Aula Digital Pro 0/5, NovaDigitals 2/6, Psicología Esquematizada 0/7, Mentemapa2 4/5, Idea Hub 4/4 → ninguno llega a 10.
-
-### 🎯 Guía visual / esquemas de Derecho Administrativo — Academia Contable 🇨🇴 · `academia-contable-mapas-legales` · 2026-12-25 · sesión ES
-- **Qué es:** «Guía visual de Derecho Administrativo» / «Esquema del Derecho Administrativo»: mapas y esquemas ilustrados de un tema por página para estudiar derecho (formato digital; PDF vs curso y precio no verificados). Misma fábrica multi-SKU de «mapas» legales/contables (Estatuto Tributario, Penal, Revisoría Fiscal).
-- **Por qué es ganador:** cohorte **17 / 17 activos en CO** de un solo page_id, de un solo SKU (los 17 pasan los 7 días; el más viejo ≈ 8,4 d, dos lotes de creación) · la página tiene 204 ads (est.) con ≥ 3 fechas de creación y ads de las últimas 24 h (operador vivo, no zombi) · página de marca, sin cara de persona · el mismo molde ya corre en otros SKU de la fábrica.
-- **Qué hacer:** modelar «esquemas visuales de Derecho Administrativo» como PDF de ticket bajo, adaptado a la normativa española (oposiciones a auxiliar/administrativo, LPAC/LRJSP) · destino sugerido: España (hay competencia de oposiciones visuales: Opoélite, personas con «mapas» de temas, pero poca en `Derecho Administrativo esquemas`: 4 ads activos); el hispano LatAm no se propone mientras siga en pausa · ángulo: «el temario de administrativo en una página por tema».
-- **Ads Library:** [Academia Contable (CO)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=1118542624667712)
-- **Landing:** no verificada desde la nube (la API no trae URL ni copy): verificar en la PC embudo (checkout vs WhatsApp), precio real y que sea PDF y no curso en vivo/preparación con sede.
-- Score 3/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (ad más viejo ≈ 8,4 d: la cohorte recién cruzó los 7 días). Informe: `RAW/cazas-auto/2026-12-25-es-operadores-C.md`.
 
 **Señales del día ES (2026-12-25)**
 - Academia Contable, otros SKU (misma página): Derecho Penal 7/7 (7,8 d, un solo lote), Estatuto Tributario 4/15 (7,7 d, ≥ 3 lotes), «Más de 15 leyes… un mapa por tema» 4/4 (13 d), Revisoría Fiscal 5/9 (16,7 d); SKU nuevos de hoy «Propiedad Horizontal», «renta 2027 en mapas» → re-medir 2026-12-29 (Penal y Estatuto pueden cruzar 10).
 - Ruta Clara - Finanzas (1383886991470967): 10 / 16 en cohorte, más viejo ≈ 74 d, pero todos los ads dicen «Últimos cupos 50 % off» → test del copy cae (cupos, probable curso/mentoría); no tarjeta; verificar en la PC si es infoproducto.
 - Kit Contable México (1433393123200580): 0 / 15, más viejo 6,4 d (6 ads cruzan 7 d mañana) → re-medir 2026-12-27.
 - Obrakit (755738174283765): 3 / 5 (bajó de 15 a 5 activos: apagó ads); Pequeños Genios (1496184110235066): 1 / 17, SKU nuevo «Carpeta de USAER 2027» → re-medir 2026-12-27.
-
-### 🎯 Kit contable práctico Guatemala (70 casos PDF + Excel) — Ebookify 🇬🇹 · `contabilidad-kits-excel-por-pais` · 2026-12-24 (tarde) · sesión ES
-- **Qué es:** «Kit Contable Práctico Guatemala»: 70 casos de contabilidad guatemalteca en PDF + Excel (IVA 12 %, Declaraguate, aguinaldo, ganancia real), kit para pequeños negocios y auxiliares contables. Se paga «por transferencia» (ads «Paga por transferencia»). Precio no verificado.
-- **Por qué es ganador:** cohorte **23 / 30 activos en GT** de un solo page_id (los 30 son visibles en la API, no truncado) · ads de 7,5 a ≈ 42 días, con ≥ 6 fechas de creación distintas y ads nuevos de las últimas 72 h (operador vivo, no zombi) · página de marca, sin cara de persona · fábrica multi-SKU (otros kits en otros rubros: electrónica/osciloscopio, fuera de este foco) con el molde «kit por país».
-- **Qué hacer:** modelar «kit contable práctico por país» como PDF + plantillas de ticket bajo · destino sugerido: España (IVA 21 %, autónomos, pagas extra en lugar de aguinaldo); el hispano LatAm no se propone mientras siga en pausa · ángulo: «contabilidad sin enredos con casos resueltos de aquí».
-- **Ads Library:** [Ebookify (GT)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GT&view_all_page_id=530640753468877)
-- **Landing:** no verificada desde la nube (la API no trae URL ni copy): verificar en la PC el embudo (checkout vs WhatsApp/transferencia), precio real y que sea PDF/Excel y no curso en vivo.
-- Score 3/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (ad más viejo ≈ 42 d). Informe: `RAW/cazas-auto/2026-12-24-es-perforar-contabilidad-kits-excel-por-pais-tarde.md`.
 
 **Señales del día ES (2026-12-24, tarde)**
 - Ruta Clara - Finanzas (1383886991470967): 9 de cohorte / 16 activos (más joven de la cohorte cruza 7 d esta noche → 10) pero el copy es «Últimos cupos 50 % off» → huele a curso/mentoría con cupos; verificar en la PC antes de considerarla → re-medir 2026-12-26.
@@ -232,15 +196,6 @@ ES 2026-12-23: nada que pase la vara; se barrió agenda 2027, planner 2027, pack
 - Momentos Mágicos (PEN, 50+ ads «OFERTA + BONOS») y Conocimiento para todos (COP): ≤ 2 días, producto no visible por API → re-medir.
 - Mapas mentales ES (NovaDigitals «500 mapas», Aula Digital Pro «+300», Mapasmentales MX «303 de inglés»): ≤ 3,4 d, cohorte 0.
 
-### 🎯 Plantilla «Mis Finanzas en Orden 2027» — Academia Contable 🇨🇴 · `finanzas-deudas-plantillas-wa` · 2026-12-22 (tarde) · sesión ES
-- **Qué es:** plantilla digital de finanzas personales para 2027 (presupuesto, gastos, ahorro; formato exacto no verificado, probable hoja de cálculo). Precio no verificado; referencia de la vertical en CO: «pago único $35.000 COP» (≈ USD 9, La Plantilleria).
-- **Por qué es ganador:** cohorte **37 / 47 activos en CO** (piso, límite 50) de un solo page_id · el ad más viejo lleva ~21 días y hay oleadas de lanzamiento de 3, 7, 14 y 21 días atrás más ads de las últimas 72 h (operador vivo, ≥ 3 fechas distintas) · página de marca, sin cara de persona · pico de demanda: arranque de 2027.
-- **Qué hacer:** modelar tal cual: plantilla de «orden financiero 2027» a ticket bajo · destino sugerido: México (aguinaldo, deudas, quincenas) y España; Argentina como tercera opción (ajustar a inflación/dólar) · ángulo: «empezá 2027 con tu plata en orden».
-- **Ads Library:** [Academia Contable (CO)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=1118542624667712) · también corre en MX (7 ads).
-- **Landing:** no verificada desde la nube (la API no trae URL ni copy): verificar en la PC embudo y precio antes de decidir. La misma página vende «mapas» de derecho/tributario (otro SKU, ver señales).
-- Score 3/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-22-es-B-finanzas-deudas-plantillas-wa-tarde.md`.
-
 **Señales del día ES (2026-12-23, tarde)**
 - Red «consulta visual» (Aprende con Guias Profesionales 1380966491766673: 836 ads est.; Guías Paso a Paso Aprendia 1381808071689792: 275 est.; + 4 páginas hermanas Aprendia): todo nacido en ≤ 1,7 d, cohorte 0 → rotación de creativos, no se puede medir; re-medir 2026-12-30.
 - Fenix Library (1455853117614278, ES: guías visuales de oposiciones/contratos/IEE-ITE en 58 págs, USD): 2.893 ads est., 50 visibles todos ≤ 1,3 d, cohorte 0 → re-medir 2026-12-30.
@@ -261,15 +216,6 @@ ES 2026-12-22: nada que pase la vara; se barrió acceso inmediato PDF, guía PDF
 - Finanzas Claras (BO, pack de plantillas por WhatsApp): 20 ads de ≤1 día, nombre de persona → marca personal probable, no pasa el gate.
 
 <!-- TARJETAS-EU: la sesión EU (Italia · Francia · Rumania · Israel · Hong Kong) inserta sus tarjetas del día justo debajo de esta línea -->
-
-### 🎯 Pack PDF de 100 actividades de arte-terapia («100 פעילויות + 5 מתנות», regulación emocional) — Escuela Saludable 🇮🇱 · `actividades-arteterapia-regulacion-emocional` · 2026-12-26 · sesión EU
-- **Qué es:** pack PDF de 100 actividades de arte-terapia (+5 bonos) para soltar tensión y regular emociones, con variantes («6 actividades para liberar estrés», «actividad 55: escribir, romper, reconstruir»), entrega «PDF directo al mail»; ≈ 52 ₪ (≈ € 13) por un título de ad, no verificado.
-- **Por qué es ganador:** cohorte **13 / 50 visibles** (piso; 74 est.) de un solo page_id · lotes de creación desde 12-18 (≈ 11 d) y ≥ 6 fechas distintas, último lote hace ≈ 2 d (operador vivo) · re-medición de la señal del 12-24 (0 → 13 al cruzar los 7 d); mismo molde que Alma Ferrer (tarjeta del 12-24), dos operadores independientes validan el producto.
-- **Qué hacer:** modelar pack de actividades de arte-terapia en PDF (terapeutas, orientadores, docentes) · destino sugerido: España, Italia, Francia (Rumania cuarta) · ángulo: «una actividad lista por sesión, sin saber dibujar» / «escribir, romper, reconstruir».
-- **Ads Library:** [Escuela Saludable (IL)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IL&view_all_page_id=100723261734448)
-- **Landing:** no verificada desde la nube (la API no trae URL ni copy): verificar en la PC embudo, precio y formato real.
-- Score 2/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-26-eu-remedicion-arteterapia-escuela-saludable.md`.
 
 **Señales del día EU (2026-12-26, Sáb re-medición)**
 - Alma Ferrer y Escuela Saludable comparten molde: considerar ambas como una sola decisión del dueño (mismo producto, dos operadores).
@@ -299,15 +245,6 @@ ES 2026-12-22: nada que pase la vara; se barrió acceso inmediato PDF, guía PDF
 - Digital ebook worldwide (1472875739241754): 22 activos, el más viejo ≈ 5,3 d; láminas «una idea una página» (medicina china 100–240, yoga anatomía 120, tarjetas de cámara 200) → cohorte 0, re-medir 2026-12-29.
 - Clear Steps Co. (1414845661717710): «Contabilidad práctica HK 2027, 7 cuadernos + 8 regalos», 1/3 con ≥ 7 d → re-medir 2026-12-30.
 
-### 🎯 Pack de actividades de arte-terapia y regulación emocional («120 actividades listas para la sesión») — Alma Ferrer 🇮🇱 · `actividades-arteterapia-regulacion-emocional` · 2026-12-24 · sesión EU
-- **Qué es:** pack digital (PDF/fichas) de 120 actividades de arte-terapia y regulación emocional listas para usar, para terapeutas, orientadores y docentes («no hace falta saber dibujar»); hay variantes por segmento (adolescentes, clase). Precio no verificado; el operador hermano Escuela Saludable lo anuncia a 52 ₪ (≈ € 13) «PDF directo al mail».
-- **Por qué es ganador:** cohorte **25 / 49 activos en IL** de un solo page_id (conteo completo, < 50) · lotes de creación del 12-01 (≈ 23 d), 12-13 y 12-16 y 24 ads de los últimos 7 d (≥ 3 fechas, operador vivo) · el mismo molde lo corre Escuela Saludable (74 ads, más viejo visible ≈ 6,2 d; 8 ads cruzan 7 d mañana).
-- **Qué hacer:** modelar tal cual (pack de actividades en PDF de ticket bajo) · destino sugerido: España, Italia, Francia (terapeutas, psicólogos, docentes; Rumania como cuarta) · ángulo: «una actividad lista por sesión, sin saber dibujar».
-- **Ads Library:** [Alma Ferrer (IL)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IL&view_all_page_id=871403989384528) · [Escuela Saludable (IL)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IL&view_all_page_id=100723261734448)
-- **Landing:** no verificada desde la nube (la API no trae URL ni copy): verificar en la PC el embudo, el precio real, si es PDF y que no sea marca personal («Alma Ferrer» suena a persona; los títulos venden el producto).
-- Score 2/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-24-eu-huella-israel.md`.
-
 **Señales del día EU (2026-12-24, Israel)**
 - Escuela Saludable (100723261734448): 74 ads, 0/50 visibles pero 8 ads «פעילות 55» (2026-12-18) cruzan 7 d entre hoy y mañana y 1 ad de ≈ 15 d → re-medir 2026-12-26 con `search_terms` + page_id.
 - Maestrías Digitales (1242730725591726): mapas «toda la gramática en 55 mapas / toda la matemática en 120 mapas», 7/13 en IL → re-medir 2026-12-29.
@@ -322,7 +259,7 @@ ES 2026-12-22: nada que pase la vara; se barrió acceso inmediato PDF, guía PDF
 
 | Fecha | Tarjetas revisadas | `Idea` | `tirar` | `re-cazar` | `profundizar` | Tasa |
 |---|---|---|---|---|---|---|
-| | | | | | | |
+| 2026-12-27 | 7 | 7 | 0 | 0 | 0 | 100 % sobre las decididas (8 siguen pendientes) |
 
 > Tasa = `Idea` / revisadas. Por debajo de 20 % se sube la vara; por encima de 70 % se baja.
 
@@ -332,4 +269,10 @@ ES 2026-12-22: nada que pase la vara; se barrió acceso inmediato PDF, guía PDF
 
 | Fecha | Sesión | Producto | Decisión | A dónde fue |
 |---|---|---|---|---|
-| | | | | |
+| 2026-12-27 | — | Plantilla «Mis Finanzas en Orden 2027» (Academia Contable 🇨🇴) | `Idea` | `wiki/productos/finanzas-2027-plantilla/finanzas-2027-plantilla.md` |
+| 2026-12-27 | — | Biblioteca «100 mapas visuales» (Mapas Visuais 🇧🇷) | `Idea` | `wiki/productos/mapas-visuales-100-pdf/mapas-visuales-100-pdf.md` |
+| 2026-12-27 | — | 600 mapas mentales de inglés (To Be Simple) | `Idea` | `wiki/productos/mapas-mentales-ingles-600/mapas-mentales-ingles-600.md` |
+| 2026-12-27 | — | Esquemas de Derecho Administrativo (Academia Contable 🇨🇴) | `Idea` | `wiki/productos/esquemas-derecho-administrativo/esquemas-derecho-administrativo.md` |
+| 2026-12-27 | — | Arte-terapia 100 actividades (Escuela Saludable 🇮🇱) | `Idea` | `wiki/productos/arte-terapia-100-actividades/arte-terapia-100-actividades.md` |
+| 2026-12-27 | — | Arte-terapia 120 actividades (Alma Ferrer 🇮🇱) | `Idea` | `wiki/productos/arte-terapia-100-actividades/arte-terapia-100-actividades.md` |
+| 2026-12-27 | — | Kit contable Guatemala (Ebookify 🇬🇹) | `Idea` | `wiki/productos/kit-contable-por-pais/kit-contable-por-pais.md` |
