@@ -152,6 +152,7 @@ la completa al terminar.
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
 | 2026-12-27 | ES | Dom lint de la cola | todos los nodos ES | — (sin búsquedas) | 0 tarjetas; ningún nodo > 30 d sin tocar, 0 🟡; re-medición vencida hoy: Maestrías Digitales 10/37 y Biblioteca Digital 9/22 (mapas-mentales-multitema-ES); mañana 12-29 Mis Finanzas Pro, 12-30 Atlas/Fenix/Aprendia | sin cambio de estado |
+| 2026-12-26 (tarde) | BR | B perforar | docs-juridico-previsional-br | en curso | en curso | — |
 | 2026-12-26 | ES | A huella (Sáb) | — | `acceso inmediato pdf`, `guía paso a paso descarga`, `plantillas editables`, `te lo envío WhatsApp pdf` + page_ids Alud Digital, Lucía Moreno, Salud Didáctica | 0 tarjetas; las huellas solo traen ads ≤ 3 d; Lucía Moreno 0/4 (6,3 d), Salud Didáctica 0/50 (≤ 1,2 d) | re-medir 2026-12-30 |
 | 2026-12-26 | EU | Sáb re-medición | actividades-arteterapia-regulacion-emocional (Escuela Saludable IL) | page_id 100723261734448 + countries IL (ACTIVE) | 1 tarjeta: Escuela Saludable 13/50 (piso; 74 est.) | superficial; perforar por país |
 | 2026-12-26 | BR | C operadores (Sáb) | Mapas Visuais, Larissa M, Rafa Souza, MZ Materiais, Resumoverso | page_ids ×5 + `planilha pronta` (solo nombres) | 0 tarjetas; Mapas Visuais 37/50, Larissa M 32/50, MZ 12/39, Rafa Souza 1/15, Resumoverso 2/18 (re-medir 2026-12-28) | operadores sin cambio; docs-gestao-escolar: superficial |
