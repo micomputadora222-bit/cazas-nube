@@ -9,10 +9,7 @@ Los que el dueño aprobó como `Idea` en una revisión de la bandeja.
 
 | Fecha | Producto | Anunciante | Mercado fuente → destino | Ficha |
 |---|---|---|---|---|
-| 2026-12-27 | Plantilla «Mis Finanzas en Orden 2027» ⚠️ auditor: WhatsApp | Academia Contable 🇨🇴 | CO → España | [[finanzas-2027-plantilla]] |
-| 2026-12-27 | Biblioteca «100 mapas visuales» ⚠️ auditor: catálogo | Mapas Visuais 🇧🇷 | BR → España | [[mapas-visuales-100-pdf]] |
 | 2026-12-27 | 600 mapas mentales de inglés | To Be Simple | ES → España | [[mapas-mentales-ingles-600]] |
-| 2026-12-27 | Esquemas de Derecho Administrativo ⚠️ auditor: WhatsApp | Academia Contable 🇨🇴 | CO → España | [[esquemas-derecho-administrativo]] |
 | 2026-12-27 | Pack arte-terapia 100-120 actividades ✅ validado | Escuela Saludable + Alma Ferrer 🇮🇱 | IL → ES, IT, FR | [[arte-terapia-100-actividades]] |
 | 2026-12-27 | Kit contable práctico por país ✅ validado | Ebookify 🇬🇹 | GT → España | [[kit-contable-por-pais]] |
 

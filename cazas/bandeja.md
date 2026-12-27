@@ -269,10 +269,10 @@ ES 2026-12-22: nada que pase la vara; se barrió acceso inmediato PDF, guía PDF
 
 | Fecha | Sesión | Producto | Decisión | A dónde fue |
 |---|---|---|---|---|
-| 2026-12-27 | — | Plantilla «Mis Finanzas en Orden 2027» (Academia Contable 🇨🇴) | `Idea` | `wiki/productos/finanzas-2027-plantilla/finanzas-2027-plantilla.md` |
-| 2026-12-27 | — | Biblioteca «100 mapas visuales» (Mapas Visuais 🇧🇷) | `Idea` | `wiki/productos/mapas-visuales-100-pdf/mapas-visuales-100-pdf.md` |
+| 2026-12-27 | — | Plantilla «Mis Finanzas en Orden 2027» (Academia Contable 🇨🇴) | `tirar` (retirada de Idea: auditor descartó, embudo por WhatsApp) | `cazas/descartados.md` |
+| 2026-12-27 | — | Biblioteca «100 mapas visuales» (Mapas Visuais 🇧🇷) | `tirar` (retirada de Idea: auditor descartó, catálogo de ~10 ofertas) | `cazas/descartados.md` |
 | 2026-12-27 | — | 600 mapas mentales de inglés (To Be Simple) | `Idea` | `wiki/productos/mapas-mentales-ingles-600/mapas-mentales-ingles-600.md` |
-| 2026-12-27 | — | Esquemas de Derecho Administrativo (Academia Contable 🇨🇴) | `Idea` | `wiki/productos/esquemas-derecho-administrativo/esquemas-derecho-administrativo.md` |
+| 2026-12-27 | — | Esquemas de Derecho Administrativo (Academia Contable 🇨🇴) | `tirar` (retirada de Idea: auditor descartó, embudo por WhatsApp + ley colombiana) | `cazas/descartados.md` |
 | 2026-12-27 | — | Arte-terapia 100 actividades (Escuela Saludable 🇮🇱) | `Idea` | `wiki/productos/arte-terapia-100-actividades/arte-terapia-100-actividades.md` |
 | 2026-12-27 | — | Arte-terapia 120 actividades (Alma Ferrer 🇮🇱) | `Idea` | `wiki/productos/arte-terapia-100-actividades/arte-terapia-100-actividades.md` |
 | 2026-12-27 | — | Kit contable Guatemala (Ebookify 🇬🇹) | `Idea` | `wiki/productos/kit-contable-por-pais/kit-contable-por-pais.md` |
