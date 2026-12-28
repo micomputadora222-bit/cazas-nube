@@ -152,6 +152,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-28 | BR | A huella (Lun) | — | en curso | en curso | — |
 | 2026-12-27 | BR | Dom lint de la cola | todos los nodos BR | — (sin búsquedas) | 0 tarjetas; ningún nodo BR > 30 d sin tocar (el más viejo 2026-12-22), 0 🟡, 0 re-mediciones vencidas hoy; próximas: Mundo Saudável y Resumoverso 12-28, Domitila / Laís Oliveira / Rafa Souza 12-29 | sin cambio de estado |
 | 2026-12-27 | EU | Dom lint de la cola | todos los nodos EU | — (sin búsquedas) | 0 tarjetas; ningún nodo EU > 30 d sin tocar, 0 🟡, 0 re-mediciones vencidas hoy; próximas 12-29 (Monday Folder/Studio Facile/Digital ebook, Maestrías IL, Bookbay) y 12-30 (靈數師, Dragon Fire) | sin cambios |
 | 2026-12-27 | ES | Dom lint de la cola | todos los nodos ES | — (sin búsquedas) | 0 tarjetas; ningún nodo > 30 d sin tocar, 0 🟡; re-medición vencida hoy: Maestrías Digitales 10/37 y Biblioteca Digital 9/22 (mapas-mentales-multitema-ES); mañana 12-29 Mis Finanzas Pro, 12-30 Atlas/Fenix/Aprendia | sin cambio de estado |
