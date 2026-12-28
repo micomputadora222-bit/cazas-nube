@@ -47,3 +47,5 @@
 ## [2026-12-28] caza-auto | BR A huella (Lun) → 0 candidatos a bandeja
 
 ## [2026-12-28] caza-auto | ES B perforar finanzas-deudas-plantillas-wa → 1 candidato a bandeja
+
+## [2026-12-28] caza-auto | EU A huella Italia (Lun) → 0 candidatos a bandeja

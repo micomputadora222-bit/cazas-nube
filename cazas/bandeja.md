@@ -227,6 +227,13 @@ ES 2026-12-22: nada que pase la vara; se barrió acceso inmediato PDF, guía PDF
 
 <!-- TARJETAS-EU: la sesión EU (Italia · Francia · Rumania · Israel · Hong Kong) inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-28: nada que pase la vara; se barrió Italia: modello excel, guida pratica pdf, schede stampabili, planner 2027, dispense pdf, corso pdf scarica, scarica subito email PDF.
+
+**Señales del día EU (2026-12-28, Lun = Italia)**
+- Smarter Guides HQ (1459644813890377, IT): ≈ 45 ads de guías ilustradas por examen/habilitación (condominio DM 140, antiriciclaggio, bagnino, OSS, agente immobiliare), pero el más viejo ≈ 2,3 d → cohorte 0; re-medir 2027-01-04.
+- Studio Facile (1514140218449201): ≈ 25 ads de ≈ 6,2 d; cruzan 7 d el 12-29 → re-medición ya agendada.
+- Molde «guida illustrata» multi-SKU en IT (Atlas Library, ToolBox Illustrated, Good Library a 19,00 €, Inkora Digital, Study Pages Co., Mindora): todo ≤ 3,5 d, cohorte 0.
+
 **Señales del día EU (2026-12-26, Sáb re-medición)**
 - Alma Ferrer y Escuela Saludable comparten molde: considerar ambas como una sola decisión del dueño (mismo producto, dos operadores).
 - Resto de re-mediciones EU (Dragon Fire, 靈數師, The Monday Folder, Maestrías Digitales IL, Bookbay) vencen 12-29/30; no se midieron hoy.
