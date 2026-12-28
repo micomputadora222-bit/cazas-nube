@@ -140,6 +140,22 @@ BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concurso
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Packs de cursos grabados de finanzas personales e inversión (Pack «Ordená tus Finanzas», «Super Pack» 10 cursos, 12 meses de acceso) — Mujer Financiera 🇦🇷 · `finanzas-deudas-plantillas-wa` · 2026-12-28 · sesión ES
+- **Qué es:** packs de mini-cursos grabados (5 cursos + app para ordenar el dinero; 10 cursos «de ordenar a invertir»; 7 tutoriales, 12 meses de acceso) con presupuesto y objetivo 2027, con descuento «70 % OFF» en el ad. Precio y checkout no verificados (moneda del ad: ARS). El lote viejo (≈ 78 d) trae títulos vacíos: no se sabe si es la misma oferta.
+- **Por qué es ganador:** cohorte 10 / ≈ 55 activos (estimado API 55) de un solo page_id, todos 7+ d (≈ 78 d, 2 lotes de creación) · ≥ 3 fechas de creación distintas en la página y ≈ 40 ads nuevos de hace ≈ 2,7 d (operador vivo, relanzamiento «plan 2027») · marca de producto, sin cara de persona en el nombre de página · un solo operador (no hay hermanas).
+- **Qué hacer:** modelar «mini-cursos grabados de orden financiero + objetivo 2027» a ticket bajo, sin la parte de inversión (regulada) · destino sugerido: España, luego Italia · ángulo: «tu plan 2027 con monto y mes, 30 minutos por mes».
+- **Ads Library:** [Mujer Financiera](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1354537267968822)
+- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC embudo, precio, si la oferta vieja es la misma y si lo grabado es video o PDF.
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-28-es-perforar-finanzas-deudas-plantillas-wa.md`.
+
+**Señales del día ES (2026-12-28)**
+- Organizando Con Excel (455004797705877, PE, «Único pago 10 soles», entrega inmediata): 4 / 21 activos con 7+ d (3 de ≈ 15,9 d, 1 de ≈ 38,9 d), el resto ≤ 3,8 d → re-medir 2026-12-31.
+- Mira Finance (1306456249227662, USD, freelancers): 13 ads con 7+ d, pero los títulos vienen vacíos y no se identifica la oferta (¿app o software?) → no es infoproducto verificable; ver en la PC.
+- Casa en Cuentas (1500822939785029, ES, «Pack Completo 21,90 €», oferta hasta el 6 de enero): 4 ads ≈ 1,6 d, cohorte 0 → re-medir 2026-12-31 (destino directo España).
+- Aprovechando la IA (1549726991554617, CO, plan de ahorro y deudas 2027): 4 ads ≤ 1 d, cohorte 0. Finanzas en la vida real (1392370163967709): 50+ ads «GRATIS HOY» todos ≤ 1 d (lead magnet).
+- Trampa: `ahorro 2027` devuelve 2.318 resultados de ruido (minimarkets, financieras).
+
 ES 2026-12-26: nada que pase la vara; se barrió `acceso inmediato pdf`, `guía paso a paso descarga`, `plantillas editables`, `te lo envío WhatsApp pdf` + page_ids Alud Digital, Lucía Moreno, Salud Didáctica.
 
 **Señales del día ES (2026-12-26)**
