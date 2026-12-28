@@ -26,6 +26,16 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-28: nada que pase la vara; se barrió `ebook completo`, `material digital`, `mapas mentais`, `checklist editável`, `kit pronto editável`, `planilha controle` (ACTIVE) + 8 page_ids (mejor cohorte: Conforme Farma 8/19, Tem Conserto 7/20).
+
+**Señales del día BR (2026-12-28)**
+- Conforme Farma (1325039427366936, POP del SNCR para farmacias, docs B2B): 8 / 19 con 7+ d (más viejo ≈ 10 d, 3 fechas) → re-medir 2026-12-30; ojo, puede ser servicio/consultoría (no verificado).
+- Tem Conserto (987366347789829, «Engenharia Civil — Biblioteca Visual»): 7 / 20 con 7+ d (más viejo ≈ 10 d) → re-medir 2026-12-30.
+- Carlos Fagundes - Mapas Mentais (1215166155004703, «Revisão em 7/30 dias» por concurso): 50+ ads (est. 168) todos ≤ 1 d, cohorte 0; página-persona → re-medir 2026-12-30.
+- Mais Educação (687805627751222, «Kit PEI 2027, 275 planos preenchidos»): ≤ 2 d; Ana Beatriz Ferreira («Kit da Coordenadora de Creche +150 documentos») ≤ 3 d; Atividades Anos Iniciais (Kits 1º ao 5º ano BNCC) ~11 ads ≤ 3 d: todos cohorte 0 (molde docs-gestao-escolar).
+- Victoria Martín (+100 placas de cozinha R$ 37): 2 / 15 (más viejo ≈ 12 d). Negócios Brasil (200 mapas mentais de inglés) 0 / 6, Mapa Concursos (120 mapas enfermagem) 0 / 6, Delegado Fábio (119 artigos CDC visual) 0 / 4: todo ≤ 1,5 d.
+- Trampas: `ebook completo` (4.868), `material digital` (16.039), `planilha controle` (4.436: short-drama «[Dublado]» y SaaS) solo sirven para leer nombres de página.
+
 ### 🎯 «7 volúmenes editables» de modelos jurídicos, R$ 47 acceso vitalicio — Luiz Guedes 🇧🇷 · `docs-juridico-previsional-br` · 2026-12-26 (tarde) · sesión BR
 - **Qué es:** pack de 7 volúmenes editables (tema jurídico: apareció por `kit petições`; el título del ad no dice más) a R$ 47 con acceso vitalicio; formato y público exactos no verificados (probable modelos para abogados). Precio por título del ad, no verificado en checkout.
 - **Por qué es ganador:** cohorte 32 / 32 activos (estimado API = 32, no es piso) de un solo page_id, todos 7+ d · el más viejo ≈ 20 d, 4 fechas de creación distintas (≈ 20 d, ≈ 18 d, ≈ 10 d, y un ad suelto ≈ 59 d), un solo creativo repetido · sin ads de hoy: lote más nuevo hace ≈ 10 d, o sea sostenido sin refresco.

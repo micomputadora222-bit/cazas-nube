@@ -43,3 +43,5 @@
 ## [2026-12-27] caza-auto | BR Dom lint de la cola (tarde, ya hecho en la mañana) → 0 candidatos a bandeja
 
 ## [2026-12-27] caza-auto | ES Dom lint de la cola (tarde, ya hecho en la mañana) → 0 candidatos a bandeja
+
+## [2026-12-28] caza-auto | BR A huella (Lun) → 0 candidatos a bandeja
