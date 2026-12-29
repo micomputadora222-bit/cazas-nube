@@ -51,3 +51,5 @@
 ## [2026-12-28] caza-auto | EU A huella Italia (Lun) → 0 candidatos a bandeja
 
 ## [2026-12-28] caza-auto | BR B perforar mapas-mentais-concursos (tarde) → 1 candidato a bandeja
+
+## [2026-12-28] caza-auto | ES B perforar carpetas-docentes-2027-hispano (tarde) → 0 candidatos a bandeja

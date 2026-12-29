@@ -166,6 +166,11 @@ BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concurso
 - Score 2/4 · escalera n/e · Decisión: —
 - Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-28-es-perforar-finanzas-deudas-plantillas-wa.md`.
 
+**ES 2026-12-28 (tarde): nada que pase la vara; se barrió `carpeta del director`, `planeaciones NEM`, `agenda docente`, `kit docente editable`, `carpeta pedagógica`.**
+**Señales del día ES (2026-12-28, tarde)**
+- Tienda Digital (1246454168550729, PE, título «OFERTA», WA): ≈ 44 / 49 activos con 7+ d (más viejo ≈ 65 d, ≥ 3 lotes, un ad de ≈ 6,4 d); el copy no viene en la API, solo 6 ads matchean `carpeta pedagógica` → oferta n/i, verificar en la PC antes de pensar en tarjeta.
+- Miss Lupita / Recursos Digitales (PE, «Docente Planifica sin Estrés»): 5/6 y 3/5 → < 10. Planeaciones Multigrado (MX, planeación NEM $50) 3/3 ≈ 12 d.
+
 **Señales del día ES (2026-12-28)**
 - Organizando Con Excel (455004797705877, PE, «Único pago 10 soles», entrega inmediata): 4 / 21 activos con 7+ d (3 de ≈ 15,9 d, 1 de ≈ 38,9 d), el resto ≤ 3,8 d → re-medir 2026-12-31.
 - Mira Finance (1306456249227662, USD, freelancers): 13 ads con 7+ d, pero los títulos vienen vacíos y no se identifica la oferta (¿app o software?) → no es infoproducto verificable; ver en la PC.
