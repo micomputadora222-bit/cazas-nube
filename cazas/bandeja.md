@@ -166,6 +166,21 @@ BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concurso
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Mapas y materiales docentes listos (Toda la Historia argentina en 120 mapas, Lengua, teatro/taller; $19.990–21.990) — Maestrías Digitales 🇦🇷 · `mapas-mentales-multitema-ES` · 2026-12-29 · sesión ES
+- **Qué es:** fábrica multi-SKU de material docente descargable: «Toda la Historia argentina en 120 mapas», «Lengua que tus alumnos arman», «40 ejercicios de improvisación», «48 clases de teatro de 2 horas, ya listas», «36 semanas de taller por $21.990», «20 series completas · $19.990». Moneda del precio no confirmada (el ad dice USD; el formato $21.990 sugiere pesos).
+- **Por qué es ganador:** cohorte 13 / 48 activos (3 más cruzan 7 d en minutos) de un solo page_id, hasta ≈ 22 d de longevidad en Historia argentina · ≥ 3 fechas de creación y ads nuevos de hace ≈ 1 d (operador vivo) · marca de producto, sin cara · la cohorte mezcla SKU: 9 ads de Historia 120 mapas + 4 de Lengua (cada SKU suelto está por debajo de 10).
+- **Qué hacer:** modelar el pack «120 mapas» de una materia escolar (historia/lengua) en PDF a ticket bajo · destino sugerido: España (adaptar el contenido al currículo español; el de Argentina es local) · ángulo: «la clase de esta noche, en 60 segundos».
+- **Ads Library:** [Maestrías Digitales](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1242730725591726)
+- **Landing:** no verificada desde la nube: verificar en la PC embudo, precio y si es PDF descargable o plataforma.
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-29-es-operadores-remedicion.md`.
+
+**Señales del día ES (2026-12-29)**
+- Mujer Financiera (AR): cohorte sube a 15/45 (ya tarjeta del 12-28).
+- Academia Contable: 0/178 (≤ 4,7 d); SKU nuevos Mapas Código Fiscal 2027 MX, Exógena 2027, Leyes Tributarias AR; sigue 🟡 por WhatsApp.
+- Tienda Digital (PE): ≈ 42/52 pero todos los ads titulados «OFERTA»: oferta no identificable.
+
+
 ### 🎯 Packs de cursos grabados de finanzas personales e inversión (Pack «Ordená tus Finanzas», «Super Pack» 10 cursos, 12 meses de acceso) — Mujer Financiera 🇦🇷 · `finanzas-deudas-plantillas-wa` · 2026-12-28 · sesión ES
 - **Qué es:** packs de mini-cursos grabados (5 cursos + app para ordenar el dinero; 10 cursos «de ordenar a invertir»; 7 tutoriales, 12 meses de acceso) con presupuesto y objetivo 2027, con descuento «70 % OFF» en el ad. Precio y checkout no verificados (moneda del ad: ARS). El lote viejo (≈ 78 d) trae títulos vacíos: no se sabe si es la misma oferta.
 - **Por qué es ganador:** cohorte 10 / ≈ 55 activos (estimado API 55) de un solo page_id, todos 7+ d (≈ 78 d, 2 lotes de creación) · ≥ 3 fechas de creación distintas en la página y ≈ 40 ads nuevos de hace ≈ 2,7 d (operador vivo, relanzamiento «plan 2027») · marca de producto, sin cara de persona en el nombre de página · un solo operador (no hay hermanas).
