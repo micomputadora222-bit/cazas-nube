@@ -71,6 +71,7 @@ los nichos que emergen.
 | infografias-una-idea-una-imagen-hk | — | EU | virgen | 2026-12-25 (HK): The Monday Folder 14/14 un solo lote (page_id 1400584493141587); Studio Facile multi-SKU «圖解» (1514140218449201) ≤ 3,7 d; Digital ebook worldwide (1472875739241754) ≤ 5,3 d | re-medir los tres 2026-12-29 |
 | guias-ilustradas-examenes-habilitaciones-it | — | EU | virgen | 2026-12-28 (IT): Smarter Guides HQ 0/≈45 (≤ 2,3 d, page_id 1459644813890377); molde multi-SKU también en Atlas Library, ToolBox Illustrated, Good Library, Inkora, Study Pages Co.: todo ≤ 3,5 d | re-medir 2027-01-04; perforar `guida illustrata`, `quiz patente`, `esame` por page_id |
 | mapas-matematica-gramatica-IL | — | EU | virgen | 2026-12-24 (IL): Maestrías Digitales 7/13 («toda la gramática en 55 mapas», «toda la matemática en 120 mapas») | re-medir 2026-12-29 (page_id 1242730725591726) |
+| fitness-yoga-silla-28-dias-fr | — | EU | superficial | 2026-12-29 (FR): Megan Parker (1348832878310187) ≥ 34 / ≈ 50 de hoy → tarjeta; Emma Taylor (634831853049475) ≥ 5; red hermana (Alex Dong Tai Chi, WalkFit Go, Coach's Fitness Challenge) ≤ 1 d; apareció por huella `pack imprimable` | re-medir 2027-01-05; perforar `yoga sur chaise`, `yoga sulla sedia`, `yoga en silla`, `yoga pe scaun`; vigilar frontera con adultos-mayores (excluido) |
 | protocolos-atlas-multiidioma-bookbay | — | EU | virgen | 2026-12-24 (IL): Bookbay Digital 106 est., multi-idioma (HU/UA/RU/RO/TR/HE/FR/PL), todo ≤ 3 d en IL; 3 ads ≈ 20 d | re-medir 2026-12-29 (page_id 1339613552570777) |
 
 ---
@@ -121,6 +122,7 @@ Cada sesión la lee antes de generar keywords y **agrega** las que descubre.
 | `mapas mentais INSS` / `resumo ilustrado` (BR) | 77 y 251 resultados: imersões ao vivo, apostilas y EJ Editora / Vetor Concursos con ads ≤ 3 d | solo para leer nombres de página; contar con page_ids + `search_terms` angosto |
 | `carpeta del director` / `agenda docente` (ES) | 240 / 541 resultados: short-dramas y psicólogos | `kit docente editable`, `carpeta pedagógica` + page_ids |
 | `ahorro 2027` (ES) | 2.318 resultados: ruido (minimarkets, financieras, short-dramas); los 50 son de hoy | `planilla finanzas personales`, `presupuesto familiar excel` + page_ids |
+| `modèle excel` / `guide pdf` (FR) | 353 / 3.785 resultados: short-drama «Leur Fille Retrouvée Est une Tueuse» (≈ 40 páginas-persona) y fitness | solo para leer nombres de página; `pack imprimable` rinde la cola vieja; contar con page_ids + `countries: ["FR"]` |
 
 ## Operadores a seguir (modo C)
 
@@ -156,7 +158,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-29 | EU | A huella (Mar = Francia) | — | en curso | — | — |
+| 2026-12-29 | EU | A huella (Mar = Francia) | — | `modèle excel`, `guide pdf`, `fiches imprimer`, `agenda 2027`, `pack imprimable`, `cartes mentales pdf`, `ebook téléchargement immédiat` + page_ids Megan Parker, Emma Taylor, Valentina Cruz, Smart Learning Academy | 1 tarjeta (Megan Parker FR ≥ 34 yoga sur chaise 28 días; Emma Taylor ≥ 5); resto ≤ 1,6 d | nodo nuevo `fitness-yoga-silla-28-dias-fr` superficial |
 | 2026-12-29 | BR | B perforar (Mar) | docs-profesionales-salud-br | `documentos odontológicos`, `termo de consentimento` (ruido), `prontuário modelos`, `kit documentos psicólogas`, `laudo pronto editável`, `fichas fisioterapia modelos` + page_ids Rafa Souza, Larissa M, Ficha Pronta, PsiDoc Pronto, Perfil Profissional, Kit IA do Consultório, Ana Paula Ferreira, Atlas Visual, Pasta da Psicóloga | 0 tarjetas; Ficha Pronta 6/22 (lote de 11 cumple 7 d el 12-31), Kit IA do Consultório 8/8 un solo lote ≈ 41 d (posible zombi), Rafa Souza 2/30, Larissa M 6/50 | docs-profesionales-salud-br: superficial |
 | 2026-12-29 | BR | B perforar (Mar) | docs-profesionales-salud-br | en curso | — | — |
 | 2026-12-29 | ES | C operadores (Mar) | re-medición Maestrías Digitales, Academia Contable, Mujer Financiera, Tienda Digital | page_ids ×4 (sin keywords nuevas) | 1 tarjeta (Maestrías Digitales AR 13/48, multi-SKU docente); Academia Contable 0/178; Mujer Financiera 15/45; Tienda Digital ≈ 42/52 oferta n/i | mapas-mentales-multitema-ES: superficial (re-medir Biblioteca Digital, Mis Finanzas Pro, Edukla en la tarde) |

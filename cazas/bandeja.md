@@ -273,6 +273,21 @@ ES 2026-12-22: nada que pase la vara; se barrió acceso inmediato PDF, guía PDF
 
 <!-- TARJETAS-EU: la sesión EU (Italia · Francia · Rumania · Israel · Hong Kong) inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Yoga sur chaise «transformación visible en 28 días» (pack imprimible) — Megan Parker 🇫🇷 + Emma Taylor 🇫🇷 · `fitness-yoga-silla-28-dias-fr` · 2026-12-29 · sesión EU
+- **Qué es:** programa de yoga en silla de 28 días vendido como «transformation corporelle VISIBLE»; el matcher lo trae con «pack imprimable» (probable PDF/pack imprimible). Precio y entregable no verificados (el copy no trae URL).
+- **Por qué es ganador:** cohorte 7+ **≥ 34** activos de un solo page_id (Megan Parker, piso) · más viejo ≈ 59 d · ≥ 13 fechas de creación distintas + ≈ 50 ads nuevos de hoy (operador vivo) · la misma oferta corre en una segunda página (Emma Taylor, ≥ 5 con 7+ d, no sumada) · USD / EUR.
+- **Qué hacer:** modelar tal cual (pack imprimible de rutina en silla 28 días, ticket bajo) · destino sugerido **ES / IT / RO** (en FR ya corre) · ángulo «28 días sin salir de la silla». Ojo: nombres de página tipo persona (genéricos) y si el público es 60+ roza el nicho excluido adultos mayores → mirar el creativo antes de decidir.
+- **Ads Library:** [Megan Parker](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1348832878310187) · [Emma Taylor](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=634831853049475)
+- **Landing:** no verificada (el copy no trae URL): verificar en la PC precio, entregable y si hay cara en los creativos.
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-29-eu-huella-francia.md`.
+
+**Señales del día EU (2026-12-29, Mar = Francia)**
+- E-Scape Express (632517443285077): «30 tisanes du soir» ebook + ritual, 19 € / 29 €; 11 ads creados ≈ 5,6 d → cruzan 7 d el 12-31; roza recetarios (excluido) → no perforar, solo re-medir 2026-12-31 si el dueño lo pide.
+- Valentina Cruz (atlas radiología 68 planchas), Smart Learning Academy (150 cartas de matemática), Fernanda Ruiz (300 fiches échographie), Mundo Digital (EMDR): operadores LATAM con ads en FR, todos ≤ 1,4 d, cohorte 0 → re-medir 2027-01-05.
+- Emma Taylor (misma oferta que Megan Parker): ≥ 5 con 7+ d, resto de hoy; red hermana (Alex Dong Tai Chi, WalkFit Go, Coach's Fitness Challenge, Laura Fitness, Milton Brennan Daily Walks) ≤ 1 d.
+- Trampas: `modèle excel` (FR) = short-drama «Leur Fille Retrouvée Est une Tueuse» ×40 páginas-persona; `guide pdf` (FR) 3.785 resultados de fitness; `pack imprimable` (FR) rinde la cola vieja.
+
 EU 2026-12-28: nada que pase la vara; se barrió Italia: modello excel, guida pratica pdf, schede stampabili, planner 2027, dispense pdf, corso pdf scarica, scarica subito email PDF.
 
 **Señales del día EU (2026-12-28, Lun = Italia)**
