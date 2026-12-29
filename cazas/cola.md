@@ -156,6 +156,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-29 | BR | B perforar (Mar) | docs-profesionales-salud-br | en curso | — | — |
 | 2026-12-28 (tarde) | BR | B perforar | mapas-mentais-concursos | `mapas mentais INSS`, `mapas mentais enfermagem`, `mapas mentais ENEM`, `resumo ilustrado` + page_ids Ana Luíza Medeiros, TESTE, Guia Prático Digital, Helena Giacomo (+3 search_terms) | 1 tarjeta (TESTE, 350 mapas enfermagem R$ 17,90, 26/26); Helena Giacomo ≈ 19 multi-SKU (señal), Guia Prático Digital 7/14, EJ Editora ≤ 2 d | mapas-mentais-concursos: superficial |
 | 2026-12-28 (tarde) | ES | B perforar | carpetas-docentes-2027-hispano | `carpeta del director`, `planeaciones NEM`, `agenda docente`, `kit docente editable`, `carpeta pedagógica` + 9 page_ids | 0 tarjetas; Tienda Digital PE ≈ 44/49 pero oferta n/i (título «OFERTA»); Miss Lupita 5/6, Planeaciones Multigrado 3/3 | carpetas-docentes-2027-hispano: superficial |
 | 2026-12-28 (tarde) | BR | B perforar | mapas-mentais-concursos | en curso | — | — |
