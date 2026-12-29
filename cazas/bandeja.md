@@ -26,6 +26,23 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 350 Mapas Mentais de Enfermagem (R$ 17,90) + guía visual de urgencia (29 escenarios) — «TESTE» 🇧🇷 · `mapas-mentais-concursos` · 2026-12-28 (tarde) · sesión BR
+- **Qué es:** pack de 350 mapas mentales de enfermería a R$ 17,90 y, desde ~12-20, una guía visual «29 cenários de urgência e emergência + 7 bônus de consulta». Precio por título del ad, no verificado en checkout.
+- **Por qué es ganador:** cohorte 7+ **26 / 26** activos de un solo page_id · creados en 4 fechas (12-15 → 12-20) · más viejo ≈ 13,6 d · página sin persona ni cara en los títulos · 2 ofertas corriendo en paralelo (17 ads «350 mapas», 9 «29 cenários»). Ojo: ningún ad creado en los últimos 7 d.
+- **Qué hacer:** modelar tal cual (PDF de mapas visuales de enfermería a ticket bajo) · destino sugerido **ES / IT / FR / RO** (enfermería hispana/italiana) · ángulo «350 mapas por el precio de un café» + guía de urgencias.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=332924783241859
+- **Landing:** no verificada (el copy no trae URL).
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (verificar en la PC antes de decidir). Longevidad por API.
+
+**Señales del día BR (2026-12-28 tarde)**
+- Helena Giacomo (100650459497438): catálogo multi-SKU de concursos, cohorte 7+ ≈ 19 sumando 3 ofertas (Planilha de Quitação de Dívidas 8/8 ≈ 18 d; Apostila TJSP R$ 19,90 6; ENEM 2027 mapas 5) + ~40 ads nuevos el 12-27 de otros SKU; persona + catálogo (molde Mapas Visuais 🟡) → no tarjeta; la planilla de deudas sirve al nodo finanzas-deudas (ES).
+- EJ Editora (642249208963420): ≈ 20 ads «o edital em 321/429 páginas ilustradas» (PGE-BA, PC-TO), todos ≤ 2 d → re-medir 2026-12-31.
+- Br Concursos / Vetor Concursos («Farmacologia 2027, 318 anotações ilustradas»): ≈ 9 ads ≤ 3 d, cohorte 0.
+- Guia Prático Digital (724188704118213, «atividades prontas para imprimir»): 7 / 14 con 7+ d (más viejo ≈ 8,5 d) → re-medir 2026-12-30.
+- Ana Luíza Medeiros (353994724464976): 0 ads ACTIVE (desaparecida con ACTIVE).
+- Trampas: `mapas mentais INSS`, `resumo ilustrado` (ads de hoy); «TESTE» es un nombre real de página: mirar por oferta.
+
 BR 2026-12-28: nada que pase la vara; se barrió `ebook completo`, `material digital`, `mapas mentais`, `checklist editável`, `kit pronto editável`, `planilha controle` (ACTIVE) + 8 page_ids (mejor cohorte: Conforme Farma 8/19, Tem Conserto 7/20).
 
 **Señales del día BR (2026-12-28)**
