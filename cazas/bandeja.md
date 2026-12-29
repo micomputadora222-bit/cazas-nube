@@ -26,6 +26,15 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-29: nada que pase la vara; se barrió `documentos odontológicos`, `termo de consentimento`, `prontuário modelos`, `kit documentos psicólogas`, `laudo pronto editável`, `fichas fisioterapia modelos` (ACTIVE) + 9 page_ids (mejor cohorte: Ficha Pronta 6/22).
+
+**Señales del día BR (2026-12-29)**
+- Ficha Pronta (1540297872494100, «Termos e fichas com o nome da sua clínica», un solo creativo): 6 / 22 con 7+ d (≈ 16,7 d); 11 ads más cumplen 7 d el 12-30/31 → cohorte ≈ 17 → re-medir 2026-12-31.
+- Kit IA do Consultório (1491796180674026, «50 comandos de IA para psicólogas»): 8 / 8 con 7+ d pero un solo lote (≈ 41 d, ningún ad en 30 d) → posible zombi, < 10.
+- Rafa Souza 2 / 30 (lote de ≈ 1 d), Larissa M 6 / 50 (piso): sin cohorte. Perfil Profissional 0 / 18 (más viejo ≈ 6,2 d, 3 mañana).
+- Psicología saturándose de copias (PsiDoc Pronto, Pasta da Psicóloga, dabiaachadinhos, Guia Prático Digital «Kit 60 documentos psicológicos»): todo ≤ 4 d.
+- Trampas: `termo de consentimento` (2.425, ~60 % short-drama «(Dublagem)…»); `fichas fisioterapia modelos` = cementerio (ads ≥ 100 d).
+
 ### 🎯 350 Mapas Mentais de Enfermagem (R$ 17,90) + guía visual de urgencia (29 escenarios) — «TESTE» 🇧🇷 · `mapas-mentais-concursos` · 2026-12-28 (tarde) · sesión BR
 - **Qué es:** pack de 350 mapas mentales de enfermería a R$ 17,90 y, desde ~12-20, una guía visual «29 cenários de urgência e emergência + 7 bônus de consulta». Precio por título del ad, no verificado en checkout.
 - **Por qué es ganador:** cohorte 7+ **26 / 26** activos de un solo page_id · creados en 4 fechas (12-15 → 12-20) · más viejo ≈ 13,6 d · página sin persona ni cara en los títulos · 2 ofertas corriendo en paralelo (17 ads «350 mapas», 9 «29 cenários»). Ojo: ningún ad creado en los últimos 7 d.
