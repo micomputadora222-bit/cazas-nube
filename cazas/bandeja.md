@@ -192,6 +192,22 @@ BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concurso
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Pack de Mantenimiento Industrial (plantillas Excel + IA: preventivo, OT, MTBF, tablero, informe de falla) — Ingeniero Industrial con IA 🇲🇽 · `mantenimiento-industrial-excel-ia` · 2026-12-30 · sesión ES
+- **Qué es:** «Pack de Mantenimiento Industrial» para ingenieros/jefes de mantenimiento: plan preventivo del año, órdenes de trabajo, MTBF, tablero para gerencia e informe de falla, armados con Excel + IA (los títulos de los ads lo nombran; formato exacto y precio no verificados).
+- **Por qué es ganador:** cohorte 20 / 47 activos de un solo page_id, hasta ≈ 29 d de longevidad · ≥ 3 fechas de creación y lotes nuevos de hace ≈ 1-2 d (operador vivo) · corre en MX 30, PE 27, CO 22, AR 22, CL 21, ES 12 · marca de nicho, sin cara ni nombre de persona.
+- **Qué hacer:** modelar un pack Excel + prompts para técnicos/ingenieros de mantenimiento a ticket bajo · destino sugerido: España (ES), luego Italia (IT) y Francia (FR) con terminología nativa (OT/MTBF/AMEF) · ángulo: «llega a la reunión con los números listos».
+- **Ads Library:** [Ingeniero Industrial con IA](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1390987664108473)
+- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC embudo, precio y si es PDF/Excel descargable o plataforma.
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-30-es-huella.md`.
+
+**Señales del día ES (2026-12-30)**
+- Aprende en casa (PE, 110643181782006): 32/53 en cohorte, pero 21 ads «Chatea con nosotros» sin oferta visible y parte del catálogo en manualidades (excluido) → oferta n/i, sin tarjeta.
+- Mis Plantillas Premium (1452617851275757, packs Finanzas/Agendas/Calendarios 2027 + bonos): 54 activos, el más viejo ≈ 4,7 d → cohorte 0; re-medir 2027-01-02.
+- Familias Que Educan (MX, 775343609002988, «97 pesos»): 2/5 en cohorte; Estudio Fotografico («Fotografía en Fichas», 120 fichas), Taller en Mano, Claridad y Acción (Notion freelance), Pausa & Plan (BO): todo ≤ 2 d.
+- Huellas ruidosas hoy: `acceso inmediato PDF`, `hotmart`, `pago único acceso de por vida`, `guía paso a paso descarga` (solo ads de ≤ 1 d); rindió `pack plantillas Excel`.
+
+
 ### 🎯 Atlas visual «100 mapas de auriculoterapia por padecimiento» (consulta en el celular, imprimible) — Mapas de Auriculoterapia 🇲🇽 · `auriculoterapia-atlas` · 2026-12-29 (tarde) · sesión ES
 - **Qué es:** atlas digital de 100 mapas de puntos auriculares, uno por padecimiento (lumbalgia, etc.), con material, frecuencia y duración de sesiones anotados en cada mapa; se consulta en el celular o se imprime. Para terapeutas auriculares / quien atiende en camilla. Precio y checkout no verificados.
 - **Por qué es ganador:** cohorte 43 / 50 activos visibles (piso; est. API 81) de un solo page_id, con 7+ d y hasta ≈ 11,8 d (3 lotes de creación: ≈ 12-17, 12-21, 12-27) · ads nuevos de hace ≈ 3 d (operador vivo) · marca de producto; solo una mascota («Orejita»), sin cara de persona · ≥ 3 fechas de inicio de entrega distintas.

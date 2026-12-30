@@ -62,3 +62,5 @@
 
 ## [2026-12-29] caza-auto | ES B perforar auriculoterapia-atlas (tarde) → 1 candidato a bandeja
 ## [2026-12-30] caza-auto | BR C operadores docs-gestao-escolar → 1 candidato a bandeja
+
+## [2026-12-30] caza-auto | ES A huella → 1 candidato a bandeja
