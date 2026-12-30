@@ -158,6 +158,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-29 (tarde) | BR | B perforar | pdf-visual-R$3,90-multisku (MZ Materiais) | en curso | — | — |
 | 2026-12-29 | EU | A huella (Mar = Francia) | — | `modèle excel`, `guide pdf`, `fiches imprimer`, `agenda 2027`, `pack imprimable`, `cartes mentales pdf`, `ebook téléchargement immédiat` + page_ids Megan Parker, Emma Taylor, Valentina Cruz, Smart Learning Academy | 1 tarjeta (Megan Parker FR ≥ 34 yoga sur chaise 28 días; Emma Taylor ≥ 5); resto ≤ 1,6 d | nodo nuevo `fitness-yoga-silla-28-dias-fr` superficial |
 | 2026-12-29 | BR | B perforar (Mar) | docs-profesionales-salud-br | `documentos odontológicos`, `termo de consentimento` (ruido), `prontuário modelos`, `kit documentos psicólogas`, `laudo pronto editável`, `fichas fisioterapia modelos` + page_ids Rafa Souza, Larissa M, Ficha Pronta, PsiDoc Pronto, Perfil Profissional, Kit IA do Consultório, Ana Paula Ferreira, Atlas Visual, Pasta da Psicóloga | 0 tarjetas; Ficha Pronta 6/22 (lote de 11 cumple 7 d el 12-31), Kit IA do Consultório 8/8 un solo lote ≈ 41 d (posible zombi), Rafa Souza 2/30, Larissa M 6/50 | docs-profesionales-salud-br: superficial |
 | 2026-12-29 | BR | B perforar (Mar) | docs-profesionales-salud-br | en curso | — | — |
