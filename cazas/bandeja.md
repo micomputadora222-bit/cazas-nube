@@ -330,6 +330,15 @@ ES 2026-12-22: nada que pase la vara; se barrió acceso inmediato PDF, guía PDF
 
 <!-- TARJETAS-EU: la sesión EU (Italia · Francia · Rumania · Israel · Hong Kong) inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-30 (Mié = Rumania): nada que pase la vara; se barrió Rumania: șabloane excel, ghid pdf, planificator 2027, curs pdf, carte digitală, fișe imprimabile, ebook pdf descarcă, pdf instant lei, șabloane editabile (ALL), pachet digital bonusuri + 9 page_ids.
+
+**Señales del día EU (2026-12-30, Mié = Rumania)**
+- Massage Atlas (1466040673251709, RO): 25 ads activos, 0 con 7+ d hoy, pero 15 creados el 12-25 (≈ 5 d) + 3 del 12-26 → cohorte ≈ 18 el 2027-01-01; atlas de masaje por zona del cuerpo en rumano (USD) → re-medir 2027-01-02.
+- Praxis Editorial (1274332672438046): kits para docentes («caracterizări», teste de screening, fișe de defecte), 9 activos, el más viejo ≈ 4,9 d, cohorte 0; Sophie Bennett (1544781238711006, «63 șabloane în 7 dosare» para creșă/grădiniță) ≈ 25 ads ≤ 3,5 d → re-medir 2027-01-02.
+- Digital Corner (1358074294058687, hărți mentale de română / lecții PPTX / colorimetría, multi-SKU ≈ 12 temas) y Smart Books (flores de papel en PDF) ≤ 3,3 d; Editorial Ambrosia (74 est., multi-SKU: off-grid 76 lei, ho'oponopono, mobilă) ≤ 1,2 d, cohorte 0.
+- Terman (107027512070407): «Ghid TERMAN» termopane 39 lei, solo 4 ads (≈ 13-14 d el más viejo) → < 10. Klara Press (SSM/ITM en desenhos) 3 ads ≈ 3,6 d; Nova Digital (educación inclusiva) 3 ads ≈ 2,5 d.
+- Trampas: `ghid pdf` (RO) 939 resultados de ads de hoy; `șabloane excel` / `planificator 2027` (RO) casi vacíos.
+
 ### 🎯 Yoga sur chaise «transformación visible en 28 días» (pack imprimible) — Megan Parker 🇫🇷 + Emma Taylor 🇫🇷 · `fitness-yoga-silla-28-dias-fr` · 2026-12-29 · sesión EU
 - **Qué es:** programa de yoga en silla de 28 días vendido como «transformation corporelle VISIBLE»; el matcher lo trae con «pack imprimable» (probable PDF/pack imprimible). Precio y entregable no verificados (el copy no trae URL).
 - **Por qué es ganador:** cohorte 7+ **≥ 34** activos de un solo page_id (Megan Parker, piso) · más viejo ≈ 59 d · ≥ 13 fechas de creación distintas + ≈ 50 ads nuevos de hoy (operador vivo) · la misma oferta corre en una segunda página (Emma Taylor, ≥ 5 con 7+ d, no sumada) · USD / EUR.
