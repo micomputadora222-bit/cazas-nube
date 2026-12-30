@@ -26,6 +26,23 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Kit «Sua Coordenação 2027 Pronta» (documentos listos para coordinación pedagógica) — María López 🇧🇷 · `docs-gestao-escolar` · 2026-12-30 · sesión BR
+- **Qué es:** kit de documentos editables para coordinadoras pedagógicas (inicio de año 2027), una sola oferta; precio no visible (cuenta en USD; molde del nicho R$ 19,90-27,90, aproximado).
+- **Por qué es ganador:** cohorte 7+ **18 / 37** activos de un solo page_id y una sola oferta · creados en 4+ fechas (12-19 → 12-28) · más viejo ≈ 11 d · ads de ≤ 2 d (operador vivo) · es el mismo molde de la tarjeta de 12-22 (Coordenação Pronta / en Dia) y ya corre en ≥ 8 operadores (Prof Giovanna, EducaFormar, Na Sala da Prô…): molde probado pero saturado.
+- **Qué hacer:** modelar el kit de coordinación (planes, actas, devolutivas, formaciones) · destino sugerido **ES / IT / FR / RO** (coordinación/dirección escolar; adaptar a normativa local) · ángulo «tu coordinación del año lista» con fecha de inicio de curso.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=487927427736773
+- **Landing:** no verificada (el copy no trae URL).
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (verificar en la PC antes de decidir; nombre de página = persona, comprobar que no vende con cara). Longevidad por API.
+
+**Señales del día BR (2026-12-30)**
+- Guia Prático Digital (724188704118213, «Atividades prontas para imprimir»): 14 / 26 con 7+ d (3 fechas, ≈ 10 d), pero oferta exacta no identificable por API (puede ser actividades-adultos-mayores/manualidades, excluidos) y 12 ads nuevos de otra oferta («Tudo em um único app», ≈ 1 d) → verificar en la PC.
+- Rafa Souza (754051071116622): 11 / 27 repartido en 3 ofertas B2B (reequilíbrio 5, Kit Margem Pública 4, laudos 2), máx 5 por oferta → catálogo.
+- Ficha Pronta (1540297872494100): 5 / 22 hoy; lote de 11 cumple 7 d esta tarde → ≈ 16 mañana → re-medir 2026-12-31.
+- Estudos Visuais & Ilustrado (1320611344463908): 0 / 50; lote de ≈ 11 cumple 7 d hoy → re-medir 2026-12-31. Mapas Visuais ≈ 27 / 50 (piso), catálogo 🟡 sin cambio.
+- Domitila Machado (191143954673990): 12 / 12 un solo lote del mismo minuto (≈ 19 d) y abogada → posible zombi. Helena Giacomo (Planilha de Quitação de Dívidas) 8 / 8, una sola fecha, < 10. Mundo Saudável 7 / 11 con promo vencida. Laís Oliveira: 0 ACTIVE.
+- Kit de coordinación 2027 saturado: Coordenação em Dia (4 ads ≈ 7 d), Prof Giovanna, EducaFormar, Na Sala da Prô, Maria Silva (AEE R$ 27,90), Je Lindsay.
+
 BR 2026-12-29 (tarde): nada que pase la vara; se barrió `guia visual R$ 3,90`, `páginas ilustradas PDF`, `100 guias visuais` (ACTIVE) + 12 page_ids (mejor cohorte por oferta: MZ Materiais 7, Mapas Visuais 32/50 en catálogo 🟡).
 
 **Señales del día BR (2026-12-29 tarde)**
