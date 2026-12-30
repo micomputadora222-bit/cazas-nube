@@ -26,6 +26,15 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-29 (tarde): nada que pase la vara; se barrió `guia visual R$ 3,90`, `páginas ilustradas PDF`, `100 guias visuais` (ACTIVE) + 12 page_ids (mejor cohorte por oferta: MZ Materiais 7, Mapas Visuais 32/50 en catálogo 🟡).
+
+**Señales del día BR (2026-12-29 tarde)**
+- Estudos Visuais & Ilustrado (1320611344463908): página hermana del molde Mapas Visuais («100 fichas/nós/penteados…» ≈ 15 SKU, 102 est.), cohorte 0 / 50 hoy (más viejo ≈ 6,2 d); un lote de ≈ 25 ads cumple 7 d el 12-30 → re-medir 2026-12-31; mezcla nichos excluidos (recetas, manualidades) y ya es catálogo (Mapas Visuais 🟡).
+- MZ Materiais (844848748719291): 26 / 43 con 7+ d pero repartidos en 5 ofertas (Prescrição de Dieta 7, NutriMapas 7, MTC 5, 38 NRs 5); lote nuevo de ≈ 24 SKU a R$ 3,90, todo ≤ 3,6 d → catálogo, sin vara.
+- Mapas Visuais (1316538911539485): 32 / 50 (piso, 88 est.), catálogo 🟡 sin cambio.
+- Guia Visual / Cartões de NR (1533448369854854, «120 cartões de NR por < R$ 10»), Mariana Lopes (Civil 3D, USD), Guia Inteligente 360 (solar off grid), 100 Guias Visuais PRF: cohorte 0, todo ≤ 2,5 d.
+- Trampa: `páginas ilustradas PDF` (1.035) devuelve Atlas Força / Elevify / Digital Base, todo de hoy.
+
 BR 2026-12-29: nada que pase la vara; se barrió `documentos odontológicos`, `termo de consentimento`, `prontuário modelos`, `kit documentos psicólogas`, `laudo pronto editável`, `fichas fisioterapia modelos` (ACTIVE) + 9 page_ids (mejor cohorte: Ficha Pronta 6/22).
 
 **Señales del día BR (2026-12-29)**
