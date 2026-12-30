@@ -59,3 +59,5 @@
 
 ## [2026-12-29] caza-auto | EU A huella Francia → 1 candidato a bandeja
 ## [2026-12-29] caza-auto | BR B perforar pdf-visual-R$3,90-multisku (tarde) → 0 candidatos a bandeja
+
+## [2026-12-29] caza-auto | ES B perforar auriculoterapia-atlas (tarde) → 1 candidato a bandeja
