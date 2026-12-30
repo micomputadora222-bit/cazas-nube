@@ -175,6 +175,21 @@ BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concurso
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Atlas visual «100 mapas de auriculoterapia por padecimiento» (consulta en el celular, imprimible) — Mapas de Auriculoterapia 🇲🇽 · `auriculoterapia-atlas` · 2026-12-29 (tarde) · sesión ES
+- **Qué es:** atlas digital de 100 mapas de puntos auriculares, uno por padecimiento (lumbalgia, etc.), con material, frecuencia y duración de sesiones anotados en cada mapa; se consulta en el celular o se imprime. Para terapeutas auriculares / quien atiende en camilla. Precio y checkout no verificados.
+- **Por qué es ganador:** cohorte 43 / 50 activos visibles (piso; est. API 81) de un solo page_id, con 7+ d y hasta ≈ 11,8 d (3 lotes de creación: ≈ 12-17, 12-21, 12-27) · ads nuevos de hace ≈ 3 d (operador vivo) · marca de producto; solo una mascota («Orejita»), sin cara de persona · ≥ 3 fechas de inicio de entrega distintas.
+- **Qué hacer:** modelar un atlas PDF/consulta-móvil «un mapa por padecimiento» en auriculoterapia o acupresión, a ticket bajo · destino sugerido: España (traducción y terminología nativa) · ángulo: «deja de buscar el punto a media sesión».
+- **Ads Library:** [Mapas de Auriculoterapia](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1553358867852639)
+- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC embudo, precio y si es PDF o plataforma. País principal MX asumido, no confirmado; ojo, ya existe la tarjeta de Edukla (auriculoterapia CO) del 12-23: posible mismo molde.
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-29-es-perforar-auriculoterapia-atlas-tarde.md`.
+
+**Señales del día ES (2026-12-29, tarde)**
+- La Casa de la MTC (1453935534478146, acupuntura «+500 mapas mentales»): 13/13 con 7+ d (≈ 8,1 d) pero todo un solo lote de creación → no pasa el filtro de zombis/operador vivo; re-medir 2027-01-02.
+- Casa de la Acupuntura (1522456830952885, MX «mapasacupunturamx»): ≈ 15 ads de ≈ 2,6 d, cohorte 0; NovaDigitals (500 mapas) sigue ≤ 3 d.
+- `puntos auriculares PDF`: 0 resultados (keyword muerta, usar `auriculoterapia mapas`).
+
+
 ### 🎯 Mapas y materiales docentes listos (Toda la Historia argentina en 120 mapas, Lengua, teatro/taller; $19.990–21.990) — Maestrías Digitales 🇦🇷 · `mapas-mentales-multitema-ES` · 2026-12-29 · sesión ES
 - **Qué es:** fábrica multi-SKU de material docente descargable: «Toda la Historia argentina en 120 mapas», «Lengua que tus alumnos arman», «40 ejercicios de improvisación», «48 clases de teatro de 2 horas, ya listas», «36 semanas de taller por $21.990», «20 series completas · $19.990». Moneda del precio no confirmada (el ad dice USD; el formato $21.990 sugiere pesos).
 - **Por qué es ganador:** cohorte 13 / 48 activos (3 más cruzan 7 d en minutos) de un solo page_id, hasta ≈ 22 d de longevidad en Historia argentina · ≥ 3 fechas de creación y ads nuevos de hace ≈ 1 d (operador vivo) · marca de producto, sin cara · la cohorte mezcla SKU: 9 ads de Historia 120 mapas + 4 de Lengua (cada SKU suelto está por debajo de 10).
