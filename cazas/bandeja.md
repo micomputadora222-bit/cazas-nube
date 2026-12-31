@@ -386,6 +386,15 @@ ES 2026-12-22: nada que pase la vara; se barrió acceso inmediato PDF, guía PDF
 
 <!-- TARJETAS-EU: la sesión EU (Italia · Francia · Rumania · Israel · Hong Kong) inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-31 (Jue = Israel): nada que pase la vara; se barrió Israel: תבנית אקסל (ALL), קובץ להדפסה, מדריך דיגיטלי להורדה, מפות חשיבה + 6 page_ids (Maestrías Digitales, Bookbay, Escuela Saludable, Manual de Arte Terapia, Nora Hale, Planeta Digital).
+
+**Señales del día EU (2026-12-31, Jue = Israel)**
+- Maestrías Digitales (1242730725591726, IL): 8/18 (era 7/13); mapas «toda la matemática en 120 / gramática en 55» → re-medir 2027-01-02.
+- Manual de Arte Terapia (1213147361873813): 8/16, «100 ejercicios, uno por página» + 6 bonos (molde arteterapia como Alma Ferrer / Escuela Saludable) → re-medir 2027-01-02.
+- Escuela Saludable (100723261734448): ya tarjeta; ahora ≥ 14/50 visibles (piso) en IL, 71 est.
+- Bookbay Digital: 146 est., multi-idioma, 0 de cohorte (≤ 2,3 d). Nora Hale (nervio vago «+200 herramientas somáticas») 0/28 (≤ 3,3 d). Planeta Digital (glosario judo/BJJ) 0/10. Golden Resources / Impulso digital / Clara Bennett (mapas de pensamiento) ≤ 1,5 d.
+- Trampas: `תבנית אקסל` (IL) 1 resultado con ALL; `קובץ להדפסה` (IL) = ruido de exámenes locales.
+
 EU 2026-12-30 (Mié = Rumania): nada que pase la vara; se barrió Rumania: șabloane excel, ghid pdf, planificator 2027, curs pdf, carte digitală, fișe imprimabile, ebook pdf descarcă, pdf instant lei, șabloane editabile (ALL), pachet digital bonusuri + 9 page_ids.
 
 **Señales del día EU (2026-12-30, Mié = Rumania)**
