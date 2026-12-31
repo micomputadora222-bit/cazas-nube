@@ -26,6 +26,16 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-31: nada que pase la vara; se barrió `planilha pronta`, `ebook completo`, `material digital`, `mapas mentais`, `planilhas editáveis excel` (ACTIVE) + 8 page_ids y la re-medición de Ficha Pronta y Estudos Visuais (mejor cohorte por oferta: Planilhas Premium «+15.000 planilhas» 7/7).
+
+**Señales del día BR (2026-12-31)**
+- Ficha Pronta (1540297872494100): 12 / 18, sin cambio (el lote de 6 del 12-26 cruza 7 d el 2027-01-02); ya fue tarjeta el 12-30, no repite.
+- Estudos Visuais & Ilustrado (1320611344463908): ≥ 12 / 50 visibles (102 est.), ≥ 15 ofertas con máx 4 ads cada una y nichos excluidos mezclados → catálogo; lote de ≈ 11 cruza 7 d esta noche.
+- Planilhas Premium (112495725159611): 12 / 17 en la página pero repartido: «+15.000 planilhas e dashboards editáveis» 7/7 (ads desde el 17-may hasta el 05-dic, longevo), «Horário Escolar» 5/5 (≈ 10 d), «Revenda de Carros» 0/5 (hoy) → máx 7 por oferta, catálogo; vigilar si el pack de 15.000 llega a 10.
+- Rigging na Prática (1253946224478102): 17 ads del 12-27 (0 con 7 d; cruzan el 2027-01-03), «Baixe o Kit» = lead magnet gratuito, probable carnada.
+- Kit Profissional de RH (350626974802768): 7 ads «Acesso Imediato» ≈ 3,7 d; re-medir ≈ 2027-01-03.
+- Descartado por Filtro C: Tiago Pereira (imersão previdenciária ao vivo, ≥ 25 ads); Caixa Pronta (moldes de papel, manualidades excluido).
+
 ### 🎯 «Termos e fichas com o nome da sua clínica» (documentos editables de clínica) — Ficha Pronta 🇧🇷 · `docs-profesionales-salud-br` · 2026-12-30 (tarde) · sesión BR
 - **Qué es:** pack de términos de consentimiento y fichas editables a los que el profesional pone el nombre de su clínica; una sola oferta, precio no visible (molde del nicho R$ 19,90-47, aproximado).
 - **Por qué es ganador:** cohorte 7+ **12 / 18** activos de un solo page_id y una sola oferta · creados en 3 fechas (12-15, 12-23, 12-27) · más viejo ≈ 15,5 d · lote nuevo de 6 ads de ≈ 3,5 d (operador vivo) · molde repetido por ≥ 6 operadores (Clínica Blindada, Juliana Miranda, Noemi Avila vet, Caminho da Podologia, EstheKit).
