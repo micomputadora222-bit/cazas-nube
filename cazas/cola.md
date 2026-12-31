@@ -169,6 +169,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-31 | ES | B perforar (Jue) | contabilidad-kits-excel-por-pais (superficial ES más viejo, último toque 12-24) | en curso | — | — |
 | 2026-12-31 | BR | A huella (Jue) | (sin nodo; huellas br) + re-medir Ficha Pronta, Estudos Visuais | en curso | — | — |
 | 2026-12-30 (tarde) | ES | B perforar | consulta-visual-pdf-multitema (nodo ES más viejo; re-medir vencida 12-30) | `temario ilustrado`, `atlas visual` (ruido), `mapas visuales` (ruido), `temario oposiciones mapas` + page_ids Pablo Herrera, Adrián Gallego, Maestro Eléctrico, Cédula A Ilustrada, Mapas Mentales, Lucía Moreno, Estudia en Mapas, Elaris | 1 tarjeta (Pablo Herrera ES 18/39, temarios de oposiciones en mapas); molde con ≥ 5 operadores | superficial |
 | 2026-12-30 (tarde) | BR | B perforar | planner-2027-br-multi (+ re-medir Ficha Pronta, Estudos Visuais) | `agenda 2027 pdf`, `planner professora 2027`, `planejamento anual 2027`, `fichas com o nome da sua clínica` + page_ids Ficha Pronta, Estudos Visuais | 1 tarjeta (Ficha Pronta 12/18); planner todo ≤ 3 d, cohorte 0 | planner-2027-br-multi: superficial (re-medir 2027-01-04); docs-profesionales-salud-br: superficial |
