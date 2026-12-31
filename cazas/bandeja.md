@@ -206,6 +206,22 @@ BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concurso
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Temarios «mapeados» de oposiciones españolas (mapas ilustrados PDF por oposición: GACE, Seguridad Social, Correos, Auxiliar C2, AGE) — Pablo Herrera 🇪🇸 · `consulta-visual-pdf-multitema` · 2026-12-30 (tarde) · sesión ES
+- **Qué es:** temarios de oposiciones del Estado convertidos en mapas ilustrados (p. ej. «Los 58 temas del GACE en mapas», «36 temas de la Seguridad Social», «Temario Mapeado · Correos / Auxiliar C2 / Administrativo AGE / Tramitación Procesal»), multi-SKU, formato digital; precio y checkout no verificados.
+- **Por qué es ganador:** cohorte 18 / 39 activos de un solo page_id (92 est. con ALL), más viejo ≈ 20 d · ≥ 3 fechas de creación y lotes de hace ≈ 1-4 d (operador vivo) · corre solo en ES · sin cara visible en los títulos (nombre de página de persona: a confirmar en la PC).
+- **Qué hacer:** modelar «temario en mapas» por oposición a ticket bajo (un SKU por convocatoria) · destino: España (ES) directo; luego IT (concorsi pubblici) y FR (concours) con convocatorias nativas · ángulo: «deja de releer temas de 40 páginas».
+- **Ads Library:** [Pablo Herrera](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&view_all_page_id=1509040442293427)
+- **Landing:** no verificada desde la nube: verificar en la PC embudo, precio, si es PDF descargable y si hay cara de persona.
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-30-es-perforar-consulta-visual-pdf-multitema-tarde.md`.
+
+**Señales del día ES (2026-12-30, tarde)**
+- Adrián Gallego (ES, 1459148790619438, «Temario Ilustrado» Justicia/Guardia Civil): 6/18, no llega a 10; mismo molde que Pablo Herrera.
+- Maestro Eléctrico (1027617017094389, mapas esquemas/solar, «comentá Yo quiero»): 5/28; Mapas Mentales (TAI/Policía Local) 3/8; Lucía Moreno (SAS) 1/6; Estudia en Mapas 0/12 (≤ 3,3 d): el molde «oposiciones en mapas» tiene ≥ 5 operadores en ES.
+- Cédula A Ilustrada (AR, PAS/AEA 771 «+ 2 libros de regalo»): ≥ 1/50 truncado, casi todo ≤ 4 d; Elaris Digital (PE, 50 láminas puntos gatillo) 0/6 ≤ 1,5 d: re-medir 2027-01-03.
+- Ruido: `atlas visual` y `mapas visuales` (tarot, Aprendia, red BR de hoy); rindió `temario ilustrado` (56).
+
+
 ### 🎯 Pack de Mantenimiento Industrial (plantillas Excel + IA: preventivo, OT, MTBF, tablero, informe de falla) — Ingeniero Industrial con IA 🇲🇽 · `mantenimiento-industrial-excel-ia` · 2026-12-30 · sesión ES
 - **Qué es:** «Pack de Mantenimiento Industrial» para ingenieros/jefes de mantenimiento: plan preventivo del año, órdenes de trabajo, MTBF, tablero para gerencia e informe de falla, armados con Excel + IA (los títulos de los ads lo nombran; formato exacto y precio no verificados).
 - **Por qué es ganador:** cohorte 20 / 47 activos de un solo page_id, hasta ≈ 29 d de longevidad · ≥ 3 fechas de creación y lotes nuevos de hace ≈ 1-2 d (operador vivo) · corre en MX 30, PE 27, CO 22, AR 22, CL 21, ES 12 · marca de nicho, sin cara ni nombre de persona.
