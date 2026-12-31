@@ -26,6 +26,20 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Termos e fichas com o nome da sua clínica» (documentos editables de clínica) — Ficha Pronta 🇧🇷 · `docs-profesionales-salud-br` · 2026-12-30 (tarde) · sesión BR
+- **Qué es:** pack de términos de consentimiento y fichas editables a los que el profesional pone el nombre de su clínica; una sola oferta, precio no visible (molde del nicho R$ 19,90-47, aproximado).
+- **Por qué es ganador:** cohorte 7+ **12 / 18** activos de un solo page_id y una sola oferta · creados en 3 fechas (12-15, 12-23, 12-27) · más viejo ≈ 15,5 d · lote nuevo de 6 ads de ≈ 3,5 d (operador vivo) · molde repetido por ≥ 6 operadores (Clínica Blindada, Juliana Miranda, Noemi Avila vet, Caminho da Podologia, EstheKit).
+- **Qué hacer:** modelar el kit de documentos de clínica (términos, anamnesis, fichas de seguimiento) personalizable con el nombre del profesional · destino sugerido **ES / IT / FR / RO** (adaptar consentimientos a normativa local, RGPD) · ángulo «tus documentos con el nombre de tu clínica, listos hoy».
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1540297872494100
+- **Landing:** no verificada (el copy no trae URL).
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (verificar en la PC antes de decidir). Longevidad por API.
+
+**Señales del día BR (2026-12-30 tarde)**
+- Nodo `planner-2027-br-multi`: `agenda 2027 pdf`, `planner professora 2027`, `planejamento anual 2027` → todo ≤ 3 d, cohorte 7+ = 0 (Planner da Professora ≈ 20 ads ≤ 2 d, Prof Eduarda Armond 7, Marcia Dias, Kits para Imprimir, Cora Lúdico); re-medir ≈ 2027-01-04.
+- Estudos Visuais & Ilustrado (1320611344463908): 102 est., sin cohorte por delivery; multi-SKU con nichos excluidos mezclados → catálogo.
+- Molde «pasta sanitária / documentos de clínica» poblado: Clínica Blindada, Juh França, Juliana Miranda, Noemi Avila (66 documentos vet), DrthiagoNascimento (28 documentos estética).
+
 ### 🎯 Kit «Sua Coordenação 2027 Pronta» (documentos listos para coordinación pedagógica) — María López 🇧🇷 · `docs-gestao-escolar` · 2026-12-30 · sesión BR
 - **Qué es:** kit de documentos editables para coordinadoras pedagógicas (inicio de año 2027), una sola oferta; precio no visible (cuenta en USD; molde del nicho R$ 19,90-27,90, aproximado).
 - **Por qué es ganador:** cohorte 7+ **18 / 37** activos de un solo page_id y una sola oferta · creados en 4+ fechas (12-19 → 12-28) · más viejo ≈ 11 d · ads de ≤ 2 d (operador vivo) · es el mismo molde de la tarjeta de 12-22 (Coordenação Pronta / en Dia) y ya corre en ≥ 8 operadores (Prof Giovanna, EducaFormar, Na Sala da Prô…): molde probado pero saturado.

@@ -65,3 +65,4 @@
 
 ## [2026-12-30] caza-auto | ES A huella → 1 candidato a bandeja
 ## [2026-12-30] caza-auto | EU A huella Rumania → 0 candidatos a bandeja
+## [2026-12-30] caza-auto | BR B perforar planner-2027-br-multi (tarde) → 1 candidato a bandeja
