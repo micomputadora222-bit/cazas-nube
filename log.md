@@ -68,3 +68,4 @@
 ## [2026-12-30] caza-auto | BR B perforar planner-2027-br-multi (tarde) → 1 candidato a bandeja
 ## [2026-12-30] caza-auto | ES B perforar consulta-visual-pdf-multitema (tarde) → 1 candidato a bandeja
 ## [2026-12-31] caza-auto | BR A huella (+ re-medir Ficha Pronta, Estudos Visuais) → 0 candidatos a bandeja
+## [2026-12-31] caza-auto | ES B perforar contabilidad-kits-excel-por-pais → 1 candidato a bandeja

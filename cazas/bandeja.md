@@ -216,6 +216,22 @@ BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concurso
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 El Sistema RRHH: +120 herramientas de Recursos Humanos (Word y Excel: legajo digital, vencimientos, altas y bajas) — Mind Digital Studio 🇦🇷 · `contabilidad-kits-excel-por-pais` · 2026-12-31 · sesión ES
+- **Qué es:** kit de +120 plantillas de RR.HH. en Word y Excel para encargados de personal / pymes (legajo digital, vencimientos del legajo, altas, bajas y datos); una sola oferta; precio y checkout no verificados.
+- **Por qué es ganador:** cohorte ≥ 29 / 50 activos de un solo page_id (piso: 56 est.), más viejo ≈ 16,5 d · lotes nuevos cada ≈ 2 días (≥ 3 fechas, último hace ≈ 1 d: operador vivo) · todo en AR (0 en los otros 8 países) · sin cara ni nombre de persona · segundo operador del mismo molde: Escuela del Oficio («83 herramientas listas para usar», 15/15 con 8+ d, MX).
+- **Qué hacer:** modelar «kit RR.HH. listo para usar» a ticket bajo, reescrito con la ley laboral española (contrato, vacaciones, finiquito, registro de jornada) · destino: España (ES), luego IT y FR con normativa nativa · ángulo: «tu área de personal en orden en un día».
+- **Ads Library:** [Mind Digital Studio](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=100484571813019)
+- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC embudo, precio y si es descarga o plataforma.
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-31-es-perforar-contabilidad-kits-excel-por-pais.md`.
+
+**Señales del día ES (2026-12-31)**
+- Escuela del Oficio (MX/otros, 1199353899937042): «83 herramientas listas para usar» + «Tu área, por fin en orden» (RR.HH.) 15/15 con 8+ d, pero sin país primario claro y mezcla otras ofertas → va en la tarjeta como segundo operador; re-medir con `countries` por país 2027-01-05.
+- Mind Digital Studio también corre «Coaching Ilustrado · 52 semanas + 6 bonus» (≥ 5 con 7+ d visibles) → otra oferta, re-medir.
+- Kit RR.HH. Chile 1/9 (≤ 4 d); Kit Contable México 0/3 (hoy); Obrakit GT «90 plantillas Guatemala» ≥ 9 ads ≤ 3 d (mismo SKU de Ebookify, ya es Idea); Academia Contable: SKU nuevos «Guía de la DIOT 2027» y «Kit del Contador Colombia» ≤ 2 d (en descartados, 🟡).
+- Todo ≤ 4 d, cohorte 0: Andrea («7 cuadernillos + 5 plantillas Excel»), Mostrador Rentable, Mati Aguirre, Excel Listo, Mis Soluciones IA (nómina), Toolkap, GESTA PE (S/ 10), Punto Contable IA → re-medir 2027-01-05. Rogeight Academy (MX, WA $99 MXN) 4/14 mezcla cursos.
+- Ruido: `nómina excel` (416: software y despachos).
+
 ### 🎯 Temarios «mapeados» de oposiciones españolas (mapas ilustrados PDF por oposición: GACE, Seguridad Social, Correos, Auxiliar C2, AGE) — Pablo Herrera 🇪🇸 · `consulta-visual-pdf-multitema` · 2026-12-30 (tarde) · sesión ES
 - **Qué es:** temarios de oposiciones del Estado convertidos en mapas ilustrados (p. ej. «Los 58 temas del GACE en mapas», «36 temas de la Seguridad Social», «Temario Mapeado · Correos / Auxiliar C2 / Administrativo AGE / Tramitación Procesal»), multi-SKU, formato digital; precio y checkout no verificados.
 - **Por qué es ganador:** cohorte 18 / 39 activos de un solo page_id (92 est. con ALL), más viejo ≈ 20 d · ≥ 3 fechas de creación y lotes de hace ≈ 1-4 d (operador vivo) · corre solo en ES · sin cara visible en los títulos (nombre de página de persona: a confirmar en la PC).
