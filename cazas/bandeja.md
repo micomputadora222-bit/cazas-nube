@@ -26,6 +26,31 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Cadernos ilustrados de estudio por carrera (saúde y concursos) — Br Concursos 🇧🇷 · `mapas-mentais-concursos` · 2027-01-01 · sesión BR
+- **Qué es:** catálogo de «Caderno Ilustrado / 400 anotações ilustradas» por carrera (Enfermagem, Farmacologia «colorindo +200 páginas», Medicina Veterinária, Fisioterapia, Análises Clínicas…); PDF de repaso visual, precio no visible (molde del nicho R$ 10-40, aproximado).
+- **Por qué es ganador:** cohorte 7+ **≥ 17 / 81** activos de un solo page_id (piso: API corta en 50) · máx ≈ 8 por oferta (Enfermagem 8, Farmacologia 5, Vet 3) · creados en ≥ 6 fechas, el último ≈ 1,3 d (operador vivo) · más viejo ≈ 20 d · hermana Vetor Concur con la misma plantilla (83 activos, Pedagogia 7 de ≈ 10,7 d; no se suma).
+- **Qué hacer:** modelar la plantilla «cuaderno ilustrado por carrera» empezando por enfermería/farmacología · destino sugerido **ES / IT / FR / RO** (oposiciones y exámenes sanitarios: SES/SAS, concorso infermiere) · ángulo «todo el temario en dibujos, repasalo en 7 días».
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1504244422762055
+- **Landing:** no verificada (el copy no trae URL).
+- Score 1/4 (④ sin verificar; multi-SKU, rotación alta: ≈ 125 inactivos) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (verificar en la PC antes de decidir). Longevidad por API.
+
+### 🎯 Mapas mentais de Português y 9 disciplinas para concursos (acceso vitalício + bonus) — Método Mapeei 🇧🇷 · `mapas-mentais-concursos` · 2027-01-01 · sesión BR
+- **Qué es:** pack de mapas mentales de Português (gramática en 15 min) y «nove matérias em um só lugar» para concurseros, acceso vitalício + bonus; precio no visible (molde del nicho R$ 17-20, aproximado).
+- **Por qué es ganador:** cohorte 7+ **13 / 18** activos (sin truncado) de un solo page_id · 13 fechas de creación distintas, goteo constante desde oct · más viejo ≈ 65 d · el más nuevo ≈ 3,5 d (operador vivo) · hooks repetidos «ESTUDE MENOS E APRENDA MAIS!».
+- **Qué hacer:** modelar «mapas mentales de gramática + temario en un solo pack» · destino sugerido **ES** (oposiciones: lengua/gramática, temario común) y **IT / FR** (concorsi, fiches de révision) · ángulo «repasá la materia en 15 minutos».
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=662952730238078
+- **Landing:** no verificada; 3 ads salen a «instagram.com» (posible persona detrás: revisar antes de decidir).
+- Score 1-2/4 (① 65 d; ④ sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (verificar en la PC antes de decidir). Longevidad por API.
+
+**Señales del día BR (2027-01-01)**
+- Beatriz Souza (1222285370965331): «70 Resumos Ilustrados por R$ 5,90», 6 / 11 con 7+ d (goteo desde ≈ 12-08, cinco fechas); < 10.
+- Vetor Concur (950384814834297): 83 activos, multi-SKU; «Caderno de Pedagogia» 7 con ≈ 10,7 d, resto ≤ 5 d; cola de ≈ 33 no visible; re-medir ≈ 2027-01-05.
+- Mapeia Estudos (1438804845971404): «+3000 Mapas Mentais R$ 19,90» y «Receita em Mapas 2027 R$ 19,90», 2 / 17 (lote de ≈ 1,8 d); cruza 7 d ≈ 2027-01-07.
+- Foco Resumos+ Mapas Mentais (110462758461712): ≈ 30 ads de hoy (farmacología, ECG, neonatología), cohorte 0; re-medir ≈ 2027-01-08.
+- Ruido: Atividades Anos Iniciais (35 ads de actividades impresas ≤ 4,6 d); Clube do Idioma (turco, ≤ 3 d); CapiResumo (151 mapas PM-PE, ≈ 1 d).
+
 BR 2026-12-31 (tarde): nada que pase la vara; se barrió `peças prontas advogado`, `modelos de contratos editáveis`, `contratos imobiliários modelos`, `planilha cálculos trabalhistas rescisão`, `kit petições modelos editáveis Word` (ALL) + 8 page_ids (mejor cohorte: Zariv 16/16 pero un solo lote de creación).
 
 **Señales del día BR (2026-12-31 tarde)**

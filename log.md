@@ -73,3 +73,4 @@
 ## [2026-12-31] caza-auto | BR B perforar docs-juridico-previsional-br (tarde) → 0 candidatos a bandeja
 ## [2026-12-31] caza-auto | ES B perforar mapas-mentales-multitema-ES (tarde) → 1 candidato a bandeja
 ## [2027-01-01] caza-auto | ES C operadores re-medición operadores ES → 0 candidatos a bandeja
+## [2027-01-01] caza-auto | BR B perforar mapas-mentais-concursos → 2 candidatos a bandeja
