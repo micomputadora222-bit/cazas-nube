@@ -173,6 +173,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2027-01-01 | ES | C operadores (Vie) | re-medición operadores ES (Pablo Herrera, Mente Académica, Digital nova, Mis Finanzas Pro, Biblioteca Digital, Atlas Auriculoterapia, Mujer Financiera) | en curso | — | — |
 | 2027-01-01 | BR | B perforar (Vie) | mapas-mentais-concursos (BR más viejo, último toque 12-28 tarde) | en curso | — | — |
 | 2026-12-31 (tarde) | BR | B perforar | docs-juridico-previsional-br (BR más viejo, último toque 12-26) | `peças prontas advogado`, `modelos de contratos editáveis`, `contratos imobiliários modelos`, `planilha cálculos trabalhistas rescisão`, `kit petições modelos editáveis Word` (ALL) + 8 page_ids | 0 tarjetas; Zariv 16/16 un solo lote de creación (posible zombi) | superficial; re-medir Zariv |
 | 2026-12-31 (tarde) | ES | B perforar | mapas-mentales-multitema-ES (ES más viejo con perforación pendiente, último toque 12-25 tarde) | `mapas mentales medicina`, `mapas mentales inglés`, `mapas historia` + page_ids Digital nova, Apuntes Salud, Mi Aula Online, Mente Académica, Educación Online, DigitalShop, Maestrías Digitales | 1 tarjeta (Mente Académica, neuropsicología 12/50 MX); Digital nova 9/15 | mapas-mentales-multitema-ES: superficial (re-medir Digital nova 2027-01-05) |
