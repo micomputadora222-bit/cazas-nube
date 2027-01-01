@@ -26,6 +26,15 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-31 (tarde): nada que pase la vara; se barrió `peças prontas advogado`, `modelos de contratos editáveis`, `contratos imobiliários modelos`, `planilha cálculos trabalhistas rescisão`, `kit petições modelos editáveis Word` (ALL) + 8 page_ids (mejor cohorte: Zariv 16/16 pero un solo lote de creación).
+
+**Señales del día BR (2026-12-31 tarde)**
+- Zariv (1379938228537722): «39 contratos imobiliários por R$ 37,90», 16 / 16 con 7+ d (≈ 10-12 d), una sola oferta, pero los 16 ads se crearon en el mismo minuto (una sola fecha) → posible zombi, no tarjeta; si crea ads nuevos pasa. Re-medir ≈ 2027-01-04. Copy sin URL.
+- Kit Passageiro Aéreo (1444597505405708): «22 peças em Word» para advogados R$ 97, 6 / 6 activos, ads creados en ≥ 5 fechas (12-01 → 12-19); < 10, precio alto para el molde.
+- Fotografia é o Meu Negócio (1738059673077819): contratos para fotógrafos, 3 / 10 (lote nuevo de 7 ≈ 3,5 d); re-medir ≈ 2027-01-05.
+- Jéssica Abreu (Kit de Petições Bancárias): ≈ 27 ads en ALL pero 1 ACTIVE → lote apagado. Plenum Jurídico: 0 ACTIVE. Jusfy Tecnologia: SaaS (no infoproducto).
+- Molde «documentos para psicólogas»: Natália Dias (40 documentos R$ 27) y PsiDoc Pronto (158 modelos R$ 67), ambos ≤ 2 d / 1 de 3.
+
 BR 2026-12-31: nada que pase la vara; se barrió `planilha pronta`, `ebook completo`, `material digital`, `mapas mentais`, `planilhas editáveis excel` (ACTIVE) + 8 page_ids y la re-medición de Ficha Pronta y Estudos Visuais (mejor cohorte por oferta: Planilhas Premium «+15.000 planilhas» 7/7).
 
 **Señales del día BR (2026-12-31)**
