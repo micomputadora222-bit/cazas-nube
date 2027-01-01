@@ -71,3 +71,4 @@
 ## [2026-12-31] caza-auto | ES B perforar contabilidad-kits-excel-por-pais → 1 candidato a bandeja
 ## [2026-12-31] caza-auto | EU B perforar mapas-matematica-gramatica-IL (Israel) → 0 candidatos a bandeja
 ## [2026-12-31] caza-auto | BR B perforar docs-juridico-previsional-br (tarde) → 0 candidatos a bandeja
+## [2026-12-31] caza-auto | ES B perforar mapas-mentales-multitema-ES (tarde) → 1 candidato a bandeja

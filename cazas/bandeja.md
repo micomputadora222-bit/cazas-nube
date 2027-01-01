@@ -225,6 +225,20 @@ BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concurso
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 200 Mapas Visuales de Neuropsicología (fichas/mapas PDF de estudio) — Mente Académica 🇲🇽 · `mapas-mentales-multitema-ES` · 2026-12-31 (tarde) · sesión ES
+- **Qué es:** pack de 200 mapas visuales de neuropsicología para estudiantes y profesionales de psicología; una sola oferta, formato PDF/mapas; precio y checkout no verificados.
+- **Por qué es ganador:** cohorte 12 / 50 activos de un solo page_id (piso: página con 565 est.; 23/50 creados hace ≈ 8,4 d) · más viejo ≈ 8,4 d · página viva (lotes nuevos cada pocos días, «El Piano Revelado» lanzado hace ≈ 1,5 d) · corre en los 9 países del bloque (MX 424, CO 387, AR 370, ES 355) · sin cara ni nombre de persona.
+- **Qué hacer:** modelar tal cual «200 mapas de neuropsicología» a ticket bajo, con terminología y temario europeo · destino: España (ES), luego IT y FR · ángulo: «toda la neuropsicología en una imagen por tema».
+- **Ads Library:** [Mente Académica (MX)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1239880759219492)
+- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC embudo, precio y si es descarga o plataforma.
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-31-es-perforar-mapas-mentales-multitema-ES-tarde.md`.
+
+**Señales del día ES (2026-12-31 tarde)**
+- Digital nova (113987581660285): 9 / 15 con 7+ d («Toda la medicina de urgencias en una sola colección», más viejo ≈ 19,7 d) → a 1 ad de la vara; re-medir 2027-01-05.
+- Mente Académica también corre «El Piano Revelado | 216 Fichas Visuales» ×27 (≤ 1,5 d; música = excluido, se ignora).
+- Maestrías Digitales ≥ 19 con 7+ d repartidos en 3 ofertas (ya tarjeta anterior); Apuntes Salud 0 / 18 (≤ 3,5 d); To Be Simple, Aprende Inglés, Mi Aula Online, Olivia Williams, Guía Fácil: todo ≤ 1 d.
+
 ### 🎯 El Sistema RRHH: +120 herramientas de Recursos Humanos (Word y Excel: legajo digital, vencimientos, altas y bajas) — Mind Digital Studio 🇦🇷 · `contabilidad-kits-excel-por-pais` · 2026-12-31 · sesión ES
 - **Qué es:** kit de +120 plantillas de RR.HH. en Word y Excel para encargados de personal / pymes (legajo digital, vencimientos del legajo, altas, bajas y datos); una sola oferta; precio y checkout no verificados.
 - **Por qué es ganador:** cohorte ≥ 29 / 50 activos de un solo page_id (piso: 56 est.), más viejo ≈ 16,5 d · lotes nuevos cada ≈ 2 días (≥ 3 fechas, último hace ≈ 1 d: operador vivo) · todo en AR (0 en los otros 8 países) · sin cara ni nombre de persona · segundo operador del mismo molde: Escuela del Oficio («83 herramientas listas para usar», 15/15 con 8+ d, MX).
