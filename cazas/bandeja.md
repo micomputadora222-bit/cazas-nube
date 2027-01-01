@@ -225,6 +225,8 @@ BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concurso
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2027-01-01: nada que pase la vara; se re-midieron Digital nova (0/6), Mis Plantillas Premium (0/50, ≤ 2,3 d → re-medir 2027-01-03), La Casa de la MTC (0 ACTIVE), Tienda Digital PE (34/34 pero oferta «OFERTA» no identificable), Adrián Gallego (3/15), Escuela del Oficio (≈ 21/50 repartido en ≥ 6 ofertas, catálogo) y Aprende en casa (oferta n/i + manualidades).
+
 ### 🎯 200 Mapas Visuales de Neuropsicología (fichas/mapas PDF de estudio) — Mente Académica 🇲🇽 · `mapas-mentales-multitema-ES` · 2026-12-31 (tarde) · sesión ES
 - **Qué es:** pack de 200 mapas visuales de neuropsicología para estudiantes y profesionales de psicología; una sola oferta, formato PDF/mapas; precio y checkout no verificados.
 - **Por qué es ganador:** cohorte 12 / 50 activos de un solo page_id (piso: página con 565 est.; 23/50 creados hace ≈ 8,4 d) · más viejo ≈ 8,4 d · página viva (lotes nuevos cada pocos días, «El Piano Revelado» lanzado hace ≈ 1,5 d) · corre en los 9 países del bloque (MX 424, CO 387, AR 370, ES 355) · sin cara ni nombre de persona.
