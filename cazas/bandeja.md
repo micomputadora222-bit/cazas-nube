@@ -436,6 +436,21 @@ ES 2026-12-22: nada que pase la vara; se barrió acceso inmediato PDF, guía PDF
 
 <!-- TARJETAS-EU: la sesión EU (Italia · Francia · Rumania · Israel · Hong Kong) inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Colección «全圖解» de PDF ilustrados por tema (futuros 63 p., drones 46 p., ECG, refrigeración 53 p., bienes raíces, audio, proyectos) — Studio Facile 🇭🇰 · `infografias-una-idea-una-imagen-hk` · 2027-01-01 · sesión EU
+- **Qué es:** catálogo de PDF ilustrados «una página, un tema» (46-63 páginas) de oficios y certificaciones (futuros, drones, ECG, refrigeración, inmobiliario, audio, gestión de proyectos, topografía…), ads en chino y en inglés («Made Visual 48 illustrated pages»). Precio y entregable exacto no verificados.
+- **Por qué es ganador:** cohorte 7+ **14 / 31** activos de un solo page_id (conteo completo, 31 est.) · 9 fechas de creación distintas, el más viejo ≈ 10,9 d y ads nuevos hoy (operador vivo) · USD · **ojo:** los 14 son ofertas distintas (1-2 ads por SKU) → es catálogo, como Mapas Visuais (tirado por el auditor por eso); no es una sola oferta con 14 ads.
+- **Qué hacer:** modelar 1 o 2 SKU del catálogo como PDF ilustrado de ~50 páginas en temas con demanda en Europa (p. ej. refrigeración/climatización, ECG, gestión de proyectos) · destino sugerido **ES / IT / FR / RO** (aún sin anunciantes vistos en esos países para este molde) · ángulo «todo el tema en 50 páginas ilustradas, una idea por página».
+- **Ads Library:** [Studio Facile (HK)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=HK&view_all_page_id=1514140218449201)
+- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC embudo, precio, que sea descarga y cuántas ofertas reales hay (catálogo vs. 1 oferta).
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2027-01-01-eu-perforar-infografias-una-idea-una-imagen-hk.md`.
+
+**Señales del día EU (2027-01-01, Vie = Hong Kong)**
+- The Monday Folder (1400584493141587): 14/14 ≥ 7 d (≈ 25,7 d) pero los 14 creados en el mismo minuto y sin ad nuevo en 25 d → posible zombi; no pasa.
+- Learnora (1357080554157237, `全圖解` de certificaciones AWS/PMP/CCNA/CFP/impuestos HK/EMS): ≈ 30 ads, 0 de cohorte (≤ 1,5 d); cruzan 7 d el 01-06/01-07 → re-medir 2027-01-07.
+- Digital ebook worldwide (medicina china «100 gráficos», abuelas RU, japonés): 0/19 (≤ 2,6 d); Digital Guides (reglamento HK cantonés) ≤ 0,6 d; Download Studio, Clear Steps Co. (0/3), EMS Visual Notes, Ready Systems: cohorte 0.
+- Trampas: `一頁一主題` (ALL) = 54.001 resultados; `圖卡 下載` (HK) = juegos móviles.
+
 EU 2026-12-31 (Jue = Israel): nada que pase la vara; se barrió Israel: תבנית אקסל (ALL), קובץ להדפסה, מדריך דיגיטלי להורדה, מפות חשיבה + 6 page_ids (Maestrías Digitales, Bookbay, Escuela Saludable, Manual de Arte Terapia, Nora Hale, Planeta Digital).
 
 **Señales del día EU (2026-12-31, Jue = Israel)**
