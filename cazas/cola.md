@@ -188,6 +188,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2027-01-02 | ES | A huella (Sáb) | (sin nodo; huellas es) | en curso | — | — |
 | 2027-01-02 | BR | C operadores (Sáb) | re-medición operadores BR | en curso | — | — |
 | 2027-01-01 (tarde) | ES | B perforar | carpetas-docentes-2027-hispano | `carpeta del director` (ruido), `planeación docente 2027`, `agenda docente`, `planificaciones 2027 docentes`, `planeaciones maestros pdf` + 14 page_ids | 1 tarjeta (CMDigital AR «Mega Pack Profesor 2027» 30/30, catálogo multi-SKU); Biblioteca Digital PRO 14/14 posible zombi (≈ 73 d); Kit Digital CL 0/12 (8 lote a 7 d el 01-04) | carpetas-docentes-2027-hispano: superficial (re-medir Kit Digital 2027-01-04, Creativa Store 2027-01-05) |
 | 2027-01-01 (tarde) | BR | B perforar | pdf-visual-R$3,90-multisku (BR más viejo, último toque 12-29 tarde) | `guia visual R$ 3,90` (ruido ≤ 3 d), `mapas visuais` (ruido) + page_ids O Neto Nerd, Especialistavilhena (+`fichas`, `projetos`), Estudos Visuais, Roberto Ferreira, Atlas Visual do Computador, Materia Nova, Leitura Divertida, Folha a Folha | 1 tarjeta (O Neto Nerd ≥ 22/70); Estudos Visuais ≥ 14/118 y Especialistavilhena ≥ 22/161 como señal | superficial |
