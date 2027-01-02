@@ -37,3 +37,12 @@ cierra el nicho.
 | (nicho entero: tai chi y qigong para seniors) | — | tai-chi-qigong-seniors | todos | excluido por el dueño (lista Sin filtros, 2027-01-01) | 🔴 permanente | 2027-01-01 |
 | (nicho entero: antiedad y cuidado personal) | — | antiedad-cuidado-personal | todos | excluido por el dueño (lista Sin filtros, 2027-01-01) | 🔴 permanente | 2027-01-01 |
 | (moldes ya testeados: ver lista «Sin filtros» en cazas/nube/prompts/*.md) | — | varios | todos | probados y cerrados por el dueño/academia | 🔴 permanente | 2027-01-01 |
+| Atlas visuales «em Mapas» (O Neto Nerd 🇧🇷) | — | varios | BR/ES/EU | catálogo; molde Mapas Visuais y láminas de salud ya testeadas | 🔴 permanente | 2027-01-01 |
+| Cadernos ilustrados por carrera (Br Concursos 🇧🇷) | — | varios | BR/ES/EU | choca con Farmácia Mapeada, Véto en 1 Page y enfermería (lista Sin filtros) | 🔴 permanente | 2027-01-01 |
+| 350 Mapas Mentais de Enfermagem («TESTE» 🇧🇷) | — | varios | BR/ES/EU | choca con Mappe Infusionali (lista Sin filtros) | 🔴 permanente | 2027-01-01 |
+| PDF visual R$ 3,90 (MZ Materiais 🇧🇷) | — | varios | BR/ES/EU | catálogo; molde Mapas Visuais tirado por el auditor | 🔴 permanente | 2027-01-01 |
+| 200 Mapas Visuales de Neuropsicología (Mente Académica 🇲🇽) | — | varios | BR/ES/EU | láminas visuales de estudio para salud ya testeadas | 🔴 permanente | 2027-01-01 |
+| Atlas «100 mapas de auriculoterapia» (🇲🇽) | — | varios | BR/ES/EU | salud/cuidado personal; molde cercano a remedios caseros | 🔴 permanente | 2027-01-01 |
+| Atlas de auriculoterapia (Edukla 🇨🇴) | — | varios | BR/ES/EU | salud/cuidado personal; molde cercano a remedios caseros | 🔴 permanente | 2027-01-01 |
+| Colección «全圖解» (Studio Facile 🇭🇰) | — | varios | BR/ES/EU | catálogo de 1-2 anuncios por SKU; molde Mapas Visuais | 🔴 permanente | 2027-01-01 |
+| Yoga sur chaise 28 días (🇫🇷) | — | varios | BR/ES/EU | fitness genérico/antiedad (lista Sin filtros) | 🔴 permanente | 2027-01-01 |

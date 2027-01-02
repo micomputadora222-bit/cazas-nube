@@ -26,29 +26,11 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
-### 🎯 Atlas visuales «Tempo a Tempo / em Mapas» por especialidad (odonto, estética, AutoCAD, QGIS) — O Neto Nerd 🇧🇷 · `pdf-visual-R$3,90-multisku` · 2027-01-01 · sesión BR
-- **Qué es:** catálogo de atlas/guías visuales en PDF por especialidad (Endodontia, Anestesia Odontológica, Colorimetria Capilar, Pontos-Gatilho y Dor Referida, AutoCAD/QGIS/Georreferenciamento «em Mapas», Instrumentação, Fonema por Fonema); precio no visible (molde del nicho R$ 5,90-29,90, aproximado).
-- **Por qué es ganador:** cohorte 7+ **≥ 22 / 70** activos de un solo page_id (piso: 50 visibles) · máx 5 por oferta · ≥ 8 fechas de creación, el último lote de hoy (operador vivo) · más viejo visible ≈ 14 d · sin ads de 30+ d.
-- **Qué hacer:** modelar un atlas de un nicho NO excluido (colorimetría capilar, puntos gatillo, endodoncia) en formato «ficha por página» · destino sugerido **ES / IT / FR / RO** · ángulo «consultalo en 10 segundos, con dibujos».
-- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1180261625179431
-- **Landing:** no verificada (el API no trae URL).
-- Score 1/4 (④ sin verificar; catálogo multi-SKU, mismo molde que Mapas Visuais 🟡; «O Neto Nerd» puede ser persona: revisar) · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube (verificar en la PC antes de decidir). Longevidad por API.
-
 **Señales del día BR (2027-01-01 tarde)**
 - Estudos Visuais & Ilustrado (1320611344463908): cruzó la vara, ≥ 14 / 118 (50 visibles; máx 6 por oferta; CRAS, Motobombas, Desenho Mecânico, Nova CPA…); catálogo mixto con nichos excluidos y mismo molde que Mapas Visuais (🟡) → no tarjeta; decide el dueño.
 - Especialistavilhena (1256106467591044): 161 activos, ≥ 22 con 7+ d repartidos en 6 temas (alternadores, elétrica residencial, ⭐(5.7) de ≈ 46 d, Python); factoría «100 Mapas Visuais R$ 5,90», mucho obra-y-taller (excluido) → no tarjeta.
 - Roberto Ferreira (1043057118894960): «Código de Trânsito explicado R$ 10», cohorte ≈ 2, ads ≤ 6,5 d; Materia Nova (pavimentos, 9 ads de hoy) y Eletricista Residencial (obra-y-taller): ruido.
 
-
-### 🎯 Cadernos ilustrados de estudio por carrera (saúde y concursos) — Br Concursos 🇧🇷 · `mapas-mentais-concursos` · 2027-01-01 · sesión BR
-- **Qué es:** catálogo de «Caderno Ilustrado / 400 anotações ilustradas» por carrera (Enfermagem, Farmacologia «colorindo +200 páginas», Medicina Veterinária, Fisioterapia, Análises Clínicas…); PDF de repaso visual, precio no visible (molde del nicho R$ 10-40, aproximado).
-- **Por qué es ganador:** cohorte 7+ **≥ 17 / 81** activos de un solo page_id (piso: API corta en 50) · máx ≈ 8 por oferta (Enfermagem 8, Farmacologia 5, Vet 3) · creados en ≥ 6 fechas, el último ≈ 1,3 d (operador vivo) · más viejo ≈ 20 d · hermana Vetor Concur con la misma plantilla (83 activos, Pedagogia 7 de ≈ 10,7 d; no se suma).
-- **Qué hacer:** modelar la plantilla «cuaderno ilustrado por carrera» empezando por enfermería/farmacología · destino sugerido **ES / IT / FR / RO** (oposiciones y exámenes sanitarios: SES/SAS, concorso infermiere) · ángulo «todo el temario en dibujos, repasalo en 7 días».
-- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1504244422762055
-- **Landing:** no verificada (el copy no trae URL).
-- Score 1/4 (④ sin verificar; multi-SKU, rotación alta: ≈ 125 inactivos) · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube (verificar en la PC antes de decidir). Longevidad por API.
 
 ### 🎯 Mapas mentais de Português y 9 disciplinas para concursos (acceso vitalício + bonus) — Método Mapeei 🇧🇷 · `mapas-mentais-concursos` · 2027-01-01 · sesión BR
 - **Qué es:** pack de mapas mentales de Português (gramática en 15 min) y «nove matérias em um só lugar» para concurseros, acceso vitalício + bonus; precio no visible (molde del nicho R$ 17-20, aproximado).
@@ -133,15 +115,6 @@ BR 2026-12-29: nada que pase la vara; se barrió `documentos odontológicos`, `t
 - Rafa Souza 2 / 30 (lote de ≈ 1 d), Larissa M 6 / 50 (piso): sin cohorte. Perfil Profissional 0 / 18 (más viejo ≈ 6,2 d, 3 mañana).
 - Psicología saturándose de copias (PsiDoc Pronto, Pasta da Psicóloga, dabiaachadinhos, Guia Prático Digital «Kit 60 documentos psicológicos»): todo ≤ 4 d.
 - Trampas: `termo de consentimento` (2.425, ~60 % short-drama «(Dublagem)…»); `fichas fisioterapia modelos` = cementerio (ads ≥ 100 d).
-
-### 🎯 350 Mapas Mentais de Enfermagem (R$ 17,90) + guía visual de urgencia (29 escenarios) — «TESTE» 🇧🇷 · `mapas-mentais-concursos` · 2026-12-28 (tarde) · sesión BR
-- **Qué es:** pack de 350 mapas mentales de enfermería a R$ 17,90 y, desde ~12-20, una guía visual «29 cenários de urgência e emergência + 7 bônus de consulta». Precio por título del ad, no verificado en checkout.
-- **Por qué es ganador:** cohorte 7+ **26 / 26** activos de un solo page_id · creados en 4 fechas (12-15 → 12-20) · más viejo ≈ 13,6 d · página sin persona ni cara en los títulos · 2 ofertas corriendo en paralelo (17 ads «350 mapas», 9 «29 cenários»). Ojo: ningún ad creado en los últimos 7 d.
-- **Qué hacer:** modelar tal cual (PDF de mapas visuales de enfermería a ticket bajo) · destino sugerido **ES / IT / FR / RO** (enfermería hispana/italiana) · ángulo «350 mapas por el precio de un café» + guía de urgencias.
-- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=332924783241859
-- **Landing:** no verificada (el copy no trae URL).
-- Score 3/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube (verificar en la PC antes de decidir). Longevidad por API.
 
 **Señales del día BR (2026-12-28 tarde)**
 - Helena Giacomo (100650459497438): catálogo multi-SKU de concursos, cohorte 7+ ≈ 19 sumando 3 ofertas (Planilha de Quitação de Dívidas 8/8 ≈ 18 d; Apostila TJSP R$ 19,90 6; ENEM 2027 mapas 5) + ~40 ads nuevos el 12-27 de otros SKU; persona + catálogo (molde Mapas Visuais 🟡) → no tarjeta; la planilla de deudas sirve al nodo finanzas-deudas (ES).
@@ -236,15 +209,6 @@ BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concurso
 - Rafa Souza (754051071116622): kits de documentos para contadores/ingenieros («laudos prontos», «dossiês de IR R$ 10», «Pasta CAC»), 50+ ads pero todos ≤ 5 días, nombre de persona → re-medir 2026-12-29.
 - Rota da Coordenação (1604315689428346): sexto operador de gestión escolar, 9 ads ≤ 3 días, cohorte 0.
 
-### 🎯 PDF visual a R$ 3,90 (MTC, nutrición, NRs) — MZ Materiais 🇧🇷 · `pdf-visual-R$3,90-multisku` · 2026-12-22 (tarde) · sesión BR
-- **Qué es:** PDFs ilustrados de 40-70 páginas a R$ 3,90 (11,99 el pack de 38 NRs): mapas de MTC, prescripción de dietas, micronutrientes, botánica.
-- **Por qué es ganador:** cohorte 12 / 24 a nivel de página (repartida en 2 SKU: dieta ≥ 7, NRs ≥ 5; ayer 14 / 20: baja) · NRs ~25 días y dieta ~9 días · 12 ads nuevos en 48 h (operador vivo). Justo sobre la vara.
-- **Qué hacer:** usarlo como molde de ticket ancla ~US$ 1 para validar tema: «páginas ilustradas de MTC / nutrición» · destino sugerido: México y España.
-- **Ads Library:** [MZ Materiais](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=844848748719291)
-- **Landing:** no verificada desde la nube. La página alterna el nombre «Fernanda Ribeiro» ↔ «MZ Materiais»; los creativos son de producto, sin cara.
-- Score 2/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-22-br-perforar-pdf-visual-multisku-tarde.md`.
-
 **Señales del día BR (2026-12-22, tarde)**
 - Danilo Santos (1182794948231012): «20 Mapas Visuais de SketchUp», 4 ads de 4-12 días, nombre de persona → marca personal probable, sin cohorte.
 - Mapeia Estudos, Mapa das unhas, Ficando bonita (mapas mentais / mapas visuais, 1 ad cada una): sin cohorte.
@@ -281,15 +245,6 @@ BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concurso
 - Camlua Digital (BO, «Mega Pack IA para Docentes · 29 Bs»): 8 activos, 0 con 7+ d (más viejo ≈ 6,3 d; lote vence 7 d el 2027-01-02); Recursos Digitales (AR, agenda docente $3.900-14.900) 0 / 3; Guía del docente (MX) 1 / 3; Materiales Miss Josyu 5 (MX, ≤ 5 ads).
 
 ES 2027-01-01: nada que pase la vara; se re-midieron Digital nova (0/6), Mis Plantillas Premium (0/50, ≤ 2,3 d → re-medir 2027-01-03), La Casa de la MTC (0 ACTIVE), Tienda Digital PE (34/34 pero oferta «OFERTA» no identificable), Adrián Gallego (3/15), Escuela del Oficio (≈ 21/50 repartido en ≥ 6 ofertas, catálogo) y Aprende en casa (oferta n/i + manualidades).
-
-### 🎯 200 Mapas Visuales de Neuropsicología (fichas/mapas PDF de estudio) — Mente Académica 🇲🇽 · `mapas-mentales-multitema-ES` · 2026-12-31 (tarde) · sesión ES
-- **Qué es:** pack de 200 mapas visuales de neuropsicología para estudiantes y profesionales de psicología; una sola oferta, formato PDF/mapas; precio y checkout no verificados.
-- **Por qué es ganador:** cohorte 12 / 50 activos de un solo page_id (piso: página con 565 est.; 23/50 creados hace ≈ 8,4 d) · más viejo ≈ 8,4 d · página viva (lotes nuevos cada pocos días, «El Piano Revelado» lanzado hace ≈ 1,5 d) · corre en los 9 países del bloque (MX 424, CO 387, AR 370, ES 355) · sin cara ni nombre de persona.
-- **Qué hacer:** modelar tal cual «200 mapas de neuropsicología» a ticket bajo, con terminología y temario europeo · destino: España (ES), luego IT y FR · ángulo: «toda la neuropsicología en una imagen por tema».
-- **Ads Library:** [Mente Académica (MX)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1239880759219492)
-- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC embudo, precio y si es descarga o plataforma.
-- Score 3/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-31-es-perforar-mapas-mentales-multitema-ES-tarde.md`.
 
 **Señales del día ES (2026-12-31 tarde)**
 - Digital nova (113987581660285): 9 / 15 con 7+ d («Toda la medicina de urgencias en una sola colección», más viejo ≈ 19,7 d) → a 1 ad de la vara; re-medir 2027-01-05.
@@ -343,15 +298,6 @@ ES 2027-01-01: nada que pase la vara; se re-midieron Digital nova (0/6), Mis Pla
 - Familias Que Educan (MX, 775343609002988, «97 pesos»): 2/5 en cohorte; Estudio Fotografico («Fotografía en Fichas», 120 fichas), Taller en Mano, Claridad y Acción (Notion freelance), Pausa & Plan (BO): todo ≤ 2 d.
 - Huellas ruidosas hoy: `acceso inmediato PDF`, `hotmart`, `pago único acceso de por vida`, `guía paso a paso descarga` (solo ads de ≤ 1 d); rindió `pack plantillas Excel`.
 
-
-### 🎯 Atlas visual «100 mapas de auriculoterapia por padecimiento» (consulta en el celular, imprimible) — Mapas de Auriculoterapia 🇲🇽 · `auriculoterapia-atlas` · 2026-12-29 (tarde) · sesión ES
-- **Qué es:** atlas digital de 100 mapas de puntos auriculares, uno por padecimiento (lumbalgia, etc.), con material, frecuencia y duración de sesiones anotados en cada mapa; se consulta en el celular o se imprime. Para terapeutas auriculares / quien atiende en camilla. Precio y checkout no verificados.
-- **Por qué es ganador:** cohorte 43 / 50 activos visibles (piso; est. API 81) de un solo page_id, con 7+ d y hasta ≈ 11,8 d (3 lotes de creación: ≈ 12-17, 12-21, 12-27) · ads nuevos de hace ≈ 3 d (operador vivo) · marca de producto; solo una mascota («Orejita»), sin cara de persona · ≥ 3 fechas de inicio de entrega distintas.
-- **Qué hacer:** modelar un atlas PDF/consulta-móvil «un mapa por padecimiento» en auriculoterapia o acupresión, a ticket bajo · destino sugerido: España (traducción y terminología nativa) · ángulo: «deja de buscar el punto a media sesión».
-- **Ads Library:** [Mapas de Auriculoterapia](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1553358867852639)
-- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC embudo, precio y si es PDF o plataforma. País principal MX asumido, no confirmado; ojo, ya existe la tarjeta de Edukla (auriculoterapia CO) del 12-23: posible mismo molde.
-- Score 2/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-29-es-perforar-auriculoterapia-atlas-tarde.md`.
 
 **Señales del día ES (2026-12-29, tarde)**
 - La Casa de la MTC (1453935534478146, acupuntura «+500 mapas mentales»): 13/13 con 7+ d (≈ 8,1 d) pero todo un solo lote de creación → no pasa el filtro de zombis/operador vivo; re-medir 2027-01-02.
@@ -427,15 +373,6 @@ ES 2026-12-24: nada que pase la vara; se barrió Academia Contable (0/50), `mapa
 - Productos Digitales ANT (guías prácticas e ilustradas por país: Chile herencias, AR sucesiones, GT penal) y Derecho Claro Digital (Código Civil CO): ≤ 3 d, cohorte 0.
 - Obrakit: 3/16 (3 ads de ~12 d); Pequeños Genios: 1/16 (más viejo ≈ 7,0 d) → ninguno llega a 10.
 
-### 🎯 Atlas/guía de auriculoterapia («Auriculoterapia fácil») — Edukla 🇨🇴 · `auriculoterapia-atlas` · 2026-12-23 (tarde) · sesión ES
-- **Qué es:** material digital «Auriculoterapia fácil» (atlas/guía de puntos de la oreja) a ticket bajo; la página es una fábrica multi-SKU (la mayoría de sus otros SKU —partituras, guitarra, teología— cae en nichos excluidos: se ignoran). Precio y formato (PDF vs curso grabado) no verificados.
-- **Por qué es ganador:** cohorte 10 / 59 activos de un solo page_id, solo del SKU de auriculoterapia (ads de 7,2 a 7,7 días; en la API se ven 50 de 59, así que es un piso) · ≥ 6 fechas de creación en la página y varios SKU vivos (no zombi) · segundo operador en el mismo tema: Atlas de Auriculoterapia (USD, 69 ads, ≤ 3,7 d, cohorte 0 todavía) y Magic Digital Store en PE.
-- **Qué hacer:** modelar «atlas visual de auriculoterapia/puntos» como PDF de ticket ancla · destino sugerido: España (hispanohablantes y terapeutas holísticos); el hispano no se propone mientras siga en pausa · ángulo: «encontrá los puntos más fácil, de un vistazo».
-- **Ads Library:** [Edukla](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=105761638107328)
-- **Landing:** no verificada desde la nube (la API no trae URL ni copy): verificar en la PC el embudo (checkout o WhatsApp), precio real y si es PDF o curso en vivo/servicio; si es curso en vivo o terapia con sede, cae.
-- Score 2/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API; los 10 ads del SKU se crearon en un mismo lote (1 fecha) y no hay ads nuevos del SKU en 8 días (señal débil de operador vivo). Informe: `RAW/cazas-auto/2026-12-23-es-perforar-consulta-visual-pdf-multitema-tarde.md`.
-
 ES 2026-12-23: nada que pase la vara; se barrió agenda 2027, planner 2027, pack digital PDF, material digital descarga, mapas mentales PDF, cuadernillo digital, guía completa descarga + 12 page_ids contados (todos con cohorte 0: nada pasa de ~6,5 días).
 
 **Señales del día ES (2026-12-23)**
@@ -466,15 +403,6 @@ ES 2026-12-22: nada que pase la vara; se barrió acceso inmediato PDF, guía PDF
 
 <!-- TARJETAS-EU: la sesión EU (Italia · Francia · Rumania · Israel · Hong Kong) inserta sus tarjetas del día justo debajo de esta línea -->
 
-### 🎯 Colección «全圖解» de PDF ilustrados por tema (futuros 63 p., drones 46 p., ECG, refrigeración 53 p., bienes raíces, audio, proyectos) — Studio Facile 🇭🇰 · `infografias-una-idea-una-imagen-hk` · 2027-01-01 · sesión EU
-- **Qué es:** catálogo de PDF ilustrados «una página, un tema» (46-63 páginas) de oficios y certificaciones (futuros, drones, ECG, refrigeración, inmobiliario, audio, gestión de proyectos, topografía…), ads en chino y en inglés («Made Visual 48 illustrated pages»). Precio y entregable exacto no verificados.
-- **Por qué es ganador:** cohorte 7+ **14 / 31** activos de un solo page_id (conteo completo, 31 est.) · 9 fechas de creación distintas, el más viejo ≈ 10,9 d y ads nuevos hoy (operador vivo) · USD · **ojo:** los 14 son ofertas distintas (1-2 ads por SKU) → es catálogo, como Mapas Visuais (tirado por el auditor por eso); no es una sola oferta con 14 ads.
-- **Qué hacer:** modelar 1 o 2 SKU del catálogo como PDF ilustrado de ~50 páginas en temas con demanda en Europa (p. ej. refrigeración/climatización, ECG, gestión de proyectos) · destino sugerido **ES / IT / FR / RO** (aún sin anunciantes vistos en esos países para este molde) · ángulo «todo el tema en 50 páginas ilustradas, una idea por página».
-- **Ads Library:** [Studio Facile (HK)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=HK&view_all_page_id=1514140218449201)
-- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC embudo, precio, que sea descarga y cuántas ofertas reales hay (catálogo vs. 1 oferta).
-- Score 2/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2027-01-01-eu-perforar-infografias-una-idea-una-imagen-hk.md`.
-
 **Señales del día EU (2027-01-01, Vie = Hong Kong)**
 - The Monday Folder (1400584493141587): 14/14 ≥ 7 d (≈ 25,7 d) pero los 14 creados en el mismo minuto y sin ad nuevo en 25 d → posible zombi; no pasa.
 - Learnora (1357080554157237, `全圖解` de certificaciones AWS/PMP/CCNA/CFP/impuestos HK/EMS): ≈ 30 ads, 0 de cohorte (≤ 1,5 d); cruzan 7 d el 01-06/01-07 → re-medir 2027-01-07.
@@ -498,15 +426,6 @@ EU 2026-12-30 (Mié = Rumania): nada que pase la vara; se barrió Rumania: șabl
 - Digital Corner (1358074294058687, hărți mentale de română / lecții PPTX / colorimetría, multi-SKU ≈ 12 temas) y Smart Books (flores de papel en PDF) ≤ 3,3 d; Editorial Ambrosia (74 est., multi-SKU: off-grid 76 lei, ho'oponopono, mobilă) ≤ 1,2 d, cohorte 0.
 - Terman (107027512070407): «Ghid TERMAN» termopane 39 lei, solo 4 ads (≈ 13-14 d el más viejo) → < 10. Klara Press (SSM/ITM en desenhos) 3 ads ≈ 3,6 d; Nova Digital (educación inclusiva) 3 ads ≈ 2,5 d.
 - Trampas: `ghid pdf` (RO) 939 resultados de ads de hoy; `șabloane excel` / `planificator 2027` (RO) casi vacíos.
-
-### 🎯 Yoga sur chaise «transformación visible en 28 días» (pack imprimible) — Megan Parker 🇫🇷 + Emma Taylor 🇫🇷 · `fitness-yoga-silla-28-dias-fr` · 2026-12-29 · sesión EU
-- **Qué es:** programa de yoga en silla de 28 días vendido como «transformation corporelle VISIBLE»; el matcher lo trae con «pack imprimable» (probable PDF/pack imprimible). Precio y entregable no verificados (el copy no trae URL).
-- **Por qué es ganador:** cohorte 7+ **≥ 34** activos de un solo page_id (Megan Parker, piso) · más viejo ≈ 59 d · ≥ 13 fechas de creación distintas + ≈ 50 ads nuevos de hoy (operador vivo) · la misma oferta corre en una segunda página (Emma Taylor, ≥ 5 con 7+ d, no sumada) · USD / EUR.
-- **Qué hacer:** modelar tal cual (pack imprimible de rutina en silla 28 días, ticket bajo) · destino sugerido **ES / IT / RO** (en FR ya corre) · ángulo «28 días sin salir de la silla». Ojo: nombres de página tipo persona (genéricos) y si el público es 60+ roza el nicho excluido adultos mayores → mirar el creativo antes de decidir.
-- **Ads Library:** [Megan Parker](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1348832878310187) · [Emma Taylor](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=634831853049475)
-- **Landing:** no verificada (el copy no trae URL): verificar en la PC precio, entregable y si hay cara en los creativos.
-- Score 2/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-29-eu-huella-francia.md`.
 
 **Señales del día EU (2026-12-29, Mar = Francia)**
 - E-Scape Express (632517443285077): «30 tisanes du soir» ebook + ritual, 19 € / 29 €; 11 ads creados ≈ 5,6 d → cruzan 7 d el 12-31; roza recetarios (excluido) → no perforar, solo re-medir 2026-12-31 si el dueño lo pide.
@@ -557,6 +476,7 @@ EU 2026-12-28: nada que pase la vara; se barrió Italia: modello excel, guida pr
 |---|---|---|---|---|---|---|
 | 2026-12-27 | 7 | 7 | 0 | 0 | 0 | 100 % sobre las decididas (8 siguen pendientes) |
 | 2026-12-28 | 3 | 3 | 0 | 0 | 0 | 100 % (las 3 ya validadas por el auditor) |
+| 2027-01-01 | 9 | 0 | 9 | 0 | 0 | barrido contra la lista «Sin filtros»; quedan 11 pendientes |
 
 > Tasa = `Idea` / revisadas. Por debajo de 20 % se sube la vara; por encima de 70 % se baja.
 
@@ -566,6 +486,15 @@ EU 2026-12-28: nada que pase la vara; se barrió Italia: modello excel, guida pr
 
 | Fecha | Sesión | Producto | Decisión | A dónde fue |
 |---|---|---|---|---|
+| 2027-01-01 | — | Atlas visuales «em Mapas» (O Neto Nerd 🇧🇷) | `tirar` (catálogo; molde Mapas Visuais y láminas de salud ya testeadas) | `cazas/descartados.md` |
+| 2027-01-01 | — | Cadernos ilustrados por carrera (Br Concursos 🇧🇷) | `tirar` (choca con Farmácia Mapeada, Véto en 1 Page y enfermería (lista Sin filtros)) | `cazas/descartados.md` |
+| 2027-01-01 | — | 350 Mapas Mentais de Enfermagem («TESTE» 🇧🇷) | `tirar` (choca con Mappe Infusionali (lista Sin filtros)) | `cazas/descartados.md` |
+| 2027-01-01 | — | PDF visual R$ 3,90 (MZ Materiais 🇧🇷) | `tirar` (catálogo; molde Mapas Visuais tirado por el auditor) | `cazas/descartados.md` |
+| 2027-01-01 | — | 200 Mapas Visuales de Neuropsicología (Mente Académica 🇲🇽) | `tirar` (láminas visuales de estudio para salud ya testeadas) | `cazas/descartados.md` |
+| 2027-01-01 | — | Atlas «100 mapas de auriculoterapia» (🇲🇽) | `tirar` (salud/cuidado personal; molde cercano a remedios caseros) | `cazas/descartados.md` |
+| 2027-01-01 | — | Atlas de auriculoterapia (Edukla 🇨🇴) | `tirar` (salud/cuidado personal; molde cercano a remedios caseros) | `cazas/descartados.md` |
+| 2027-01-01 | — | Colección «全圖解» (Studio Facile 🇭🇰) | `tirar` (catálogo de 1-2 anuncios por SKU; molde Mapas Visuais) | `cazas/descartados.md` |
+| 2027-01-01 | — | Yoga sur chaise 28 días (🇫🇷) | `tirar` (fitness genérico/antiedad (lista Sin filtros)) | `cazas/descartados.md` |
 | 2026-12-28 | — | Guía Visual PDDE (Augusto Santos 🇧🇷) | `Idea` | `wiki/productos/guia-visual-pdde/guia-visual-pdde.md` |
 | 2026-12-28 | — | Kit de documentos HOF/estética (Larissa M 🇧🇷) | `Idea` | `wiki/productos/kit-documentos-hof-estetica/kit-documentos-hof-estetica.md` |
 | 2026-12-28 | — | Excel + informe numerología (靈數師 🇭🇰) | `Idea` | `wiki/productos/numerologia-xlsx-informe/numerologia-xlsx-informe.md` |
