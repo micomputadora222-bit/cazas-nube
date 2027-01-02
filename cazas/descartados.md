@@ -32,3 +32,8 @@ cierra el nicho.
 | Plantilla «Mis Finanzas en Orden 2027» | 1118542624667712 | finanzas-personales-plantillas | CO→ES | auditor 2026-12-23: embudo por WhatsApp | 🟡 revisable | 2026-12-27 |
 | Guía visual Derecho Administrativo (Academia Contable) | 1118542624667712 | mapas-legales | CO→ES | auditor 2026-12-25: embudo por WhatsApp + ley colombiana | 🟡 revisable | 2026-12-27 |
 | Mapas Visuais & ilustrados | 1316538911539485 | pdf-visual-multisku | BR→ES | auditor 2026-12-23: catálogo (≥10 micrositios, máx 6 ads por oferta) | 🟡 revisable | 2026-12-27 |
+| (nicho entero: fitness genérico al consumidor) | — | fitness-generico-consumidor | todos | excluido por el dueño (lista Sin filtros, 2027-01-01) | 🔴 permanente | 2027-01-01 |
+| (nicho entero: running) | — | running | todos | excluido por el dueño (lista Sin filtros, 2027-01-01) | 🔴 permanente | 2027-01-01 |
+| (nicho entero: tai chi y qigong para seniors) | — | tai-chi-qigong-seniors | todos | excluido por el dueño (lista Sin filtros, 2027-01-01) | 🔴 permanente | 2027-01-01 |
+| (nicho entero: antiedad y cuidado personal) | — | antiedad-cuidado-personal | todos | excluido por el dueño (lista Sin filtros, 2027-01-01) | 🔴 permanente | 2027-01-01 |
+| (moldes ya testeados: ver lista «Sin filtros» en cazas/nube/prompts/*.md) | — | varios | todos | probados y cerrados por el dueño/academia | 🔴 permanente | 2027-01-01 |
