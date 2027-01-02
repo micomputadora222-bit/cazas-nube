@@ -397,6 +397,14 @@ ES 2026-12-22: nada que pase la vara; se barrió acceso inmediato PDF, guía PDF
 
 <!-- TARJETAS-EU: la sesión EU (Italia · Francia · Rumania · Israel · Hong Kong) inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2027-01-02 (Sáb re-medición, Rumania/Israel): nada que pase la vara; se re-midieron Massage Atlas (RO), Maestrías Digitales (IL), Manual de Arte Terapia (IL), Sophie Bennett (RO), Praxis Editorial (RO).
+
+**Señales del día EU (2027-01-02, Sáb re-medición)**
+- Massage Atlas (1466040673251709, RO): **15/30** en cohorte (un page_id, 5 fechas de creación, ads de ayer), atlas de automasaje por zona del cuerpo (ciática, cervicales, hernia de disco) en rumano, USD; en IT/FR/ES 0 ads. Lo frené como señal porque cae en el molde de salud/cuidado personal que el dueño ya cerró (atlas de auriculoterapia 🔴); embudo no verificado desde la nube. Si el dueño lo quiere igual, decirlo y se perfora con `atlas masaj`.
+- Maestrías Digitales (IL): 5/27 (molde Mapas Visuais 🔴); el lote del 12-30 cruza 7 d el 01-06.
+- Manual de Arte Terapia (IL): 7/19; re-medir 2027-01-09.
+- Sophie Bennett (RO): apagó sus 22 ads (0 activos) → no va. Praxis Editorial (RO): 0/5.
+
 **Señales del día EU (2027-01-01, Vie = Hong Kong)**
 - The Monday Folder (1400584493141587): 14/14 ≥ 7 d (≈ 25,7 d) pero los 14 creados en el mismo minuto y sin ad nuevo en 25 d → posible zombi; no pasa.
 - Learnora (1357080554157237, `全圖解` de certificaciones AWS/PMP/CCNA/CFP/impuestos HK/EMS): ≈ 30 ads, 0 de cohorte (≤ 1,5 d); cruzan 7 d el 01-06/01-07 → re-medir 2027-01-07.

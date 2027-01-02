@@ -79,3 +79,4 @@
 ## [2027-01-01] caza-auto | BR B perforar pdf-visual-R$3,90-multisku (tarde) → 1 candidato a bandeja
 ## [2027-01-02] caza-auto | ES A huella (sin nodo) → 0 candidatos a bandeja
 ## [2027-01-02] caza-auto | BR C operadores (Sáb) → 1 candidato a bandeja
+## [2027-01-02] caza-auto | EU Sáb re-medición atlas-masaje-ro + IL (Rumania/Israel) → 0 candidatos a bandeja
