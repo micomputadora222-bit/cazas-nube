@@ -80,6 +80,18 @@ los nichos que emergen.
 
 ---
 
+## Por verificar en la PC (profundizar, 2027-01-01)
+
+Las 5 tarjetas que el dueño mandó a `profundizar`. **Las rutinas de la nube no las vuelven a tarjetear ni gastan keywords en ellas** (no tienen navegador): el embudo, el precio y la marca personal se verifican en la PC con Claude Code. Al verificar: `Idea` o `tirar`.
+
+| Producto | Nodo | Ads Library | Qué verificar |
+|---|---|---|---|
+| Termos e fichas com o nome da sua clínica (Ficha Pronta 🇧🇷) | docs-profesionales-salud-br | https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1540297872494100 | landing, precio, descarga vs WhatsApp, marca personal · 12/18 con 7+ d, una oferta; molde poblado por ≥ 6 operadores |
+| «7 volúmenes editables» modelos jurídicos R$ 47 (Luiz Guedes 🇧🇷) | docs-juridico-previsional-br | https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=171636530162948 | landing, precio, descarga vs WhatsApp, marca personal · página = persona: comprobar que no venda con cara |
+| Sistema RRHH +120 herramientas (Mind Digital Studio 🇦🇷) | contabilidad-kits-excel-por-pais | https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=100484571813019 | landing, precio, descarga vs WhatsApp, marca personal · ≥ 29/50; ver si es descarga o plataforma |
+| Temarios «mapeados» de oposiciones (Pablo Herrera 🇪🇸) | consulta-visual-pdf-multitema | https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&view_all_page_id=1509040442293427 | landing, precio, descarga vs WhatsApp, marca personal · 18/39; ver si es PDF descargable y si hay cara |
+| Pack «300 plantillas Word y Excel» (Dragon Fire Method 🇭🇰) | plantillas-word-excel-300-multitema | https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=HK&view_all_page_id=163589696835008 | landing, precio, descarga vs WhatsApp, marca personal · OJO: el auditor (2026-12-25) lo dejó «no validado»; comprobar que no sea marca personal |
+
 ## Trampas de keyword (no se repiten)
 
 Cada sesión la lee antes de generar keywords y **agrega** las que descubre.

@@ -67,15 +67,6 @@ BR 2026-12-31: nada que pase la vara; se barrió `planilha pronta`, `ebook compl
 - Kit Profissional de RH (350626974802768): 7 ads «Acesso Imediato» ≈ 3,7 d; re-medir ≈ 2027-01-03.
 - Descartado por Filtro C: Tiago Pereira (imersão previdenciária ao vivo, ≥ 25 ads); Caixa Pronta (moldes de papel, manualidades excluido).
 
-### 🎯 «Termos e fichas com o nome da sua clínica» (documentos editables de clínica) — Ficha Pronta 🇧🇷 · `docs-profesionales-salud-br` · 2026-12-30 (tarde) · sesión BR
-- **Qué es:** pack de términos de consentimiento y fichas editables a los que el profesional pone el nombre de su clínica; una sola oferta, precio no visible (molde del nicho R$ 19,90-47, aproximado).
-- **Por qué es ganador:** cohorte 7+ **12 / 18** activos de un solo page_id y una sola oferta · creados en 3 fechas (12-15, 12-23, 12-27) · más viejo ≈ 15,5 d · lote nuevo de 6 ads de ≈ 3,5 d (operador vivo) · molde repetido por ≥ 6 operadores (Clínica Blindada, Juliana Miranda, Noemi Avila vet, Caminho da Podologia, EstheKit).
-- **Qué hacer:** modelar el kit de documentos de clínica (términos, anamnesis, fichas de seguimiento) personalizable con el nombre del profesional · destino sugerido **ES / IT / FR / RO** (adaptar consentimientos a normativa local, RGPD) · ángulo «tus documentos con el nombre de tu clínica, listos hoy».
-- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1540297872494100
-- **Landing:** no verificada (el copy no trae URL).
-- Score 2/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube (verificar en la PC antes de decidir). Longevidad por API.
-
 **Señales del día BR (2026-12-30 tarde)**
 - Nodo `planner-2027-br-multi`: `agenda 2027 pdf`, `planner professora 2027`, `planejamento anual 2027` → todo ≤ 3 d, cohorte 7+ = 0 (Planner da Professora ≈ 20 ads ≤ 2 d, Prof Eduarda Armond 7, Marcia Dias, Kits para Imprimir, Cora Lúdico); re-medir ≈ 2027-01-04.
 - Estudos Visuais & Ilustrado (1320611344463908): 102 est., sin cohorte por delivery; multi-SKU con nichos excluidos mezclados → catálogo.
@@ -133,15 +124,6 @@ BR 2026-12-28: nada que pase la vara; se barrió `ebook completo`, `material dig
 - Mais Educação (687805627751222, «Kit PEI 2027, 275 planos preenchidos»): ≤ 2 d; Ana Beatriz Ferreira («Kit da Coordenadora de Creche +150 documentos») ≤ 3 d; Atividades Anos Iniciais (Kits 1º ao 5º ano BNCC) ~11 ads ≤ 3 d: todos cohorte 0 (molde docs-gestao-escolar).
 - Victoria Martín (+100 placas de cozinha R$ 37): 2 / 15 (más viejo ≈ 12 d). Negócios Brasil (200 mapas mentais de inglés) 0 / 6, Mapa Concursos (120 mapas enfermagem) 0 / 6, Delegado Fábio (119 artigos CDC visual) 0 / 4: todo ≤ 1,5 d.
 - Trampas: `ebook completo` (4.868), `material digital` (16.039), `planilha controle` (4.436: short-drama «[Dublado]» y SaaS) solo sirven para leer nombres de página.
-
-### 🎯 «7 volúmenes editables» de modelos jurídicos, R$ 47 acceso vitalicio — Luiz Guedes 🇧🇷 · `docs-juridico-previsional-br` · 2026-12-26 (tarde) · sesión BR
-- **Qué es:** pack de 7 volúmenes editables (tema jurídico: apareció por `kit petições`; el título del ad no dice más) a R$ 47 con acceso vitalicio; formato y público exactos no verificados (probable modelos para abogados). Precio por título del ad, no verificado en checkout.
-- **Por qué es ganador:** cohorte 32 / 32 activos (estimado API = 32, no es piso) de un solo page_id, todos 7+ d · el más viejo ≈ 20 d, 4 fechas de creación distintas (≈ 20 d, ≈ 18 d, ≈ 10 d, y un ad suelto ≈ 59 d), un solo creativo repetido · sin ads de hoy: lote más nuevo hace ≈ 10 d, o sea sostenido sin refresco.
-- **Qué hacer:** modelar «pack de modelos editables para profesionales del derecho» · destino sugerido: España, luego Italia (avvocati) · se traslada el molde (volúmenes por área + acceso de por vida a precio piso), no el contenido brasileño · ángulo: «deja de redactar desde cero».
-- **Ads Library:** [Luiz Guedes](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=171636530162948)
-- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC embudo, precio, de qué trata cada volumen y que el nombre de página (persona) no venda con cara.
-- Score 2/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-26-br-perforar-docs-juridico-previsional-br-tarde.md`.
 
 **Señales del día BR (2026-12-26 tarde)**
 - Domitila Machado (191143954673990, «PPP · Pack de Petições Previdenciárias»): 12 / 12 con 7+ d (≈ 15,6 d) pero los 12 se crearon en un solo minuto → un solo lote, no pasa el filtro de zombis (≥ 3 fechas); además página de abogada (persona). Re-medir 2026-12-29.
@@ -251,30 +233,12 @@ ES 2027-01-01: nada que pase la vara; se re-midieron Digital nova (0/6), Mis Pla
 - Mente Académica también corre «El Piano Revelado | 216 Fichas Visuales» ×27 (≤ 1,5 d; música = excluido, se ignora).
 - Maestrías Digitales ≥ 19 con 7+ d repartidos en 3 ofertas (ya tarjeta anterior); Apuntes Salud 0 / 18 (≤ 3,5 d); To Be Simple, Aprende Inglés, Mi Aula Online, Olivia Williams, Guía Fácil: todo ≤ 1 d.
 
-### 🎯 El Sistema RRHH: +120 herramientas de Recursos Humanos (Word y Excel: legajo digital, vencimientos, altas y bajas) — Mind Digital Studio 🇦🇷 · `contabilidad-kits-excel-por-pais` · 2026-12-31 · sesión ES
-- **Qué es:** kit de +120 plantillas de RR.HH. en Word y Excel para encargados de personal / pymes (legajo digital, vencimientos del legajo, altas, bajas y datos); una sola oferta; precio y checkout no verificados.
-- **Por qué es ganador:** cohorte ≥ 29 / 50 activos de un solo page_id (piso: 56 est.), más viejo ≈ 16,5 d · lotes nuevos cada ≈ 2 días (≥ 3 fechas, último hace ≈ 1 d: operador vivo) · todo en AR (0 en los otros 8 países) · sin cara ni nombre de persona · segundo operador del mismo molde: Escuela del Oficio («83 herramientas listas para usar», 15/15 con 8+ d, MX).
-- **Qué hacer:** modelar «kit RR.HH. listo para usar» a ticket bajo, reescrito con la ley laboral española (contrato, vacaciones, finiquito, registro de jornada) · destino: España (ES), luego IT y FR con normativa nativa · ángulo: «tu área de personal en orden en un día».
-- **Ads Library:** [Mind Digital Studio](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=100484571813019)
-- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC embudo, precio y si es descarga o plataforma.
-- Score 3/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-31-es-perforar-contabilidad-kits-excel-por-pais.md`.
-
 **Señales del día ES (2026-12-31)**
 - Escuela del Oficio (MX/otros, 1199353899937042): «83 herramientas listas para usar» + «Tu área, por fin en orden» (RR.HH.) 15/15 con 8+ d, pero sin país primario claro y mezcla otras ofertas → va en la tarjeta como segundo operador; re-medir con `countries` por país 2027-01-05.
 - Mind Digital Studio también corre «Coaching Ilustrado · 52 semanas + 6 bonus» (≥ 5 con 7+ d visibles) → otra oferta, re-medir.
 - Kit RR.HH. Chile 1/9 (≤ 4 d); Kit Contable México 0/3 (hoy); Obrakit GT «90 plantillas Guatemala» ≥ 9 ads ≤ 3 d (mismo SKU de Ebookify, ya es Idea); Academia Contable: SKU nuevos «Guía de la DIOT 2027» y «Kit del Contador Colombia» ≤ 2 d (en descartados, 🟡).
 - Todo ≤ 4 d, cohorte 0: Andrea («7 cuadernillos + 5 plantillas Excel»), Mostrador Rentable, Mati Aguirre, Excel Listo, Mis Soluciones IA (nómina), Toolkap, GESTA PE (S/ 10), Punto Contable IA → re-medir 2027-01-05. Rogeight Academy (MX, WA $99 MXN) 4/14 mezcla cursos.
 - Ruido: `nómina excel` (416: software y despachos).
-
-### 🎯 Temarios «mapeados» de oposiciones españolas (mapas ilustrados PDF por oposición: GACE, Seguridad Social, Correos, Auxiliar C2, AGE) — Pablo Herrera 🇪🇸 · `consulta-visual-pdf-multitema` · 2026-12-30 (tarde) · sesión ES
-- **Qué es:** temarios de oposiciones del Estado convertidos en mapas ilustrados (p. ej. «Los 58 temas del GACE en mapas», «36 temas de la Seguridad Social», «Temario Mapeado · Correos / Auxiliar C2 / Administrativo AGE / Tramitación Procesal»), multi-SKU, formato digital; precio y checkout no verificados.
-- **Por qué es ganador:** cohorte 18 / 39 activos de un solo page_id (92 est. con ALL), más viejo ≈ 20 d · ≥ 3 fechas de creación y lotes de hace ≈ 1-4 d (operador vivo) · corre solo en ES · sin cara visible en los títulos (nombre de página de persona: a confirmar en la PC).
-- **Qué hacer:** modelar «temario en mapas» por oposición a ticket bajo (un SKU por convocatoria) · destino: España (ES) directo; luego IT (concorsi pubblici) y FR (concours) con convocatorias nativas · ángulo: «deja de releer temas de 40 páginas».
-- **Ads Library:** [Pablo Herrera](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&view_all_page_id=1509040442293427)
-- **Landing:** no verificada desde la nube: verificar en la PC embudo, precio, si es PDF descargable y si hay cara de persona.
-- Score 3/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-30-es-perforar-consulta-visual-pdf-multitema-tarde.md`.
 
 **Señales del día ES (2026-12-30, tarde)**
 - Adrián Gallego (ES, 1459148790619438, «Temario Ilustrado» Justicia/Guardia Civil): 6/18, no llega a 10; mismo molde que Pablo Herrera.
@@ -445,15 +409,6 @@ EU 2026-12-28: nada que pase la vara; se barrió Italia: modello excel, guida pr
 - Resto de re-mediciones EU (Dragon Fire, 靈數師, The Monday Folder, Maestrías Digitales IL, Bookbay) vencen 12-29/30; no se midieron hoy.
 
 
-### 🎯 Pack «300 plantillas Word y Excel» (finanzas, proyectos, gestión IT) — Dragon Fire Method 🇭🇰 · `plantillas-word-excel-300-multitema` · 2026-12-25 · sesión EU
-- **Qué es:** paquete digital de 300 plantillas en Word y Excel por área (finanzas/contabilidad, gestión de proyectos, gestión IT), con ganchos de «recién heredé el equipo/proyecto sin manual». Precio no verificado.
-- **Por qué es ganador:** cohorte **11 / 19 activos en HK** de un solo page_id (conteo completo, < 50) · lotes de creación de ≈ 17, 16, 15, 12 y 10 d y ads de los últimos 7 d (≥ 5 fechas, operador vivo) · versiones también en ES y FR; ya corre en IT/FR/ES/RO (28 activos, 15 con ≥ 7 d, conteo combinado) → **no es hueco de arbitraje, valida el molde en Europa**.
-- **Qué hacer:** modelar el pack «300 plantillas» por área, con los ganchos «heredé el equipo/proyecto» · destino sugerido: España, Italia, Francia, Rumania (hay competidor activo en el destino: diferenciar por país/idioma o por área, p. ej. RR.HH.) · ángulo: «no empieces de cero: 300 plantillas listas para tu puesto».
-- **Ads Library:** [Dragon Fire Method (HK)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=HK&view_all_page_id=163589696835008) · [Dragon Fire Method (IT/FR/ES/RO)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&view_all_page_id=163589696835008)
-- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC embudo, precio, que sea descarga y no marca personal («Dragon Fire Method» suena a método; los títulos venden el producto).
-- Score 2/4 · escalera n/e · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-25-eu-huella-hongkong.md`.
-
 **Señales del día EU (2026-12-25, Hong Kong)**
 - The Monday Folder (1400584493141587): 14/14 activos ≥ 7 d (≈ 18,7 d), infografías «una idea, una imagen» de informática/redes («310 imágenes», «Algoritmos 45 + código»), pero **un solo lote de creación** (2,5 min) → falla el filtro de ≥ 3 fechas → re-medir 2026-12-29 (si suma ads de otras fechas, pasa).
 - Studio Facile (1514140218449201): fábrica multi-SKU de PDF «圖解» (futuros 63 p., ECG, drones 46 p., refrigeración 53 p., inmobiliario), todo ≤ 3,7 d, cohorte 0 → re-medir 2026-12-29.
@@ -477,6 +432,7 @@ EU 2026-12-28: nada que pase la vara; se barrió Italia: modello excel, guida pr
 | 2026-12-27 | 7 | 7 | 0 | 0 | 0 | 100 % sobre las decididas (8 siguen pendientes) |
 | 2026-12-28 | 3 | 3 | 0 | 0 | 0 | 100 % (las 3 ya validadas por el auditor) |
 | 2027-01-01 | 9 | 0 | 9 | 0 | 0 | barrido contra la lista «Sin filtros»; quedan 11 pendientes |
+| 2027-01-01 | 5 | 0 | 0 | 0 | 5 | las 5 más limpias van a verificar embudo y precio; quedan 7 pendientes |
 
 > Tasa = `Idea` / revisadas. Por debajo de 20 % se sube la vara; por encima de 70 % se baja.
 
@@ -486,6 +442,11 @@ EU 2026-12-28: nada que pase la vara; se barrió Italia: modello excel, guida pr
 
 | Fecha | Sesión | Producto | Decisión | A dónde fue |
 |---|---|---|---|---|
+| 2027-01-01 | — | Termos e fichas com o nome da sua clínica (Ficha Pronta 🇧🇷) | `profundizar` (verificar embudo y precio en la PC) | `cazas/cola.md` §Por verificar en la PC |
+| 2027-01-01 | — | «7 volúmenes editables» modelos jurídicos R$ 47 (Luiz Guedes 🇧🇷) | `profundizar` (verificar embudo y precio en la PC) | `cazas/cola.md` §Por verificar en la PC |
+| 2027-01-01 | — | Sistema RRHH +120 herramientas (Mind Digital Studio 🇦🇷) | `profundizar` (verificar embudo y precio en la PC) | `cazas/cola.md` §Por verificar en la PC |
+| 2027-01-01 | — | Temarios «mapeados» de oposiciones (Pablo Herrera 🇪🇸) | `profundizar` (verificar embudo y precio en la PC) | `cazas/cola.md` §Por verificar en la PC |
+| 2027-01-01 | — | Pack «300 plantillas Word y Excel» (Dragon Fire Method 🇭🇰) | `profundizar` (verificar embudo y precio en la PC) | `cazas/cola.md` §Por verificar en la PC |
 | 2027-01-01 | — | Atlas visuales «em Mapas» (O Neto Nerd 🇧🇷) | `tirar` (catálogo; molde Mapas Visuais y láminas de salud ya testeadas) | `cazas/descartados.md` |
 | 2027-01-01 | — | Cadernos ilustrados por carrera (Br Concursos 🇧🇷) | `tirar` (choca con Farmácia Mapeada, Véto en 1 Page y enfermería (lista Sin filtros)) | `cazas/descartados.md` |
 | 2027-01-01 | — | 350 Mapas Mentais de Enfermagem («TESTE» 🇧🇷) | `tirar` (choca con Mappe Infusionali (lista Sin filtros)) | `cazas/descartados.md` |
