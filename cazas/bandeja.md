@@ -211,6 +211,18 @@ BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concurso
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2027-01-02: nada que pase la vara; se barrió `acceso inmediato PDF`, `plantillas Excel editables`, `guía descargable paso a paso`, `pack digital 2027 descarga`, `Pack Office Excel Word plantillas` + page_ids Aura Digital, DigitalShop, C-Ingeniería, Excelentia Academy.
+
+**Señales del día ES (2027-01-02)**
+- Aura Digital (1011688118683665, PE): 14 / 14 con 7+ d (más viejo ≈ 17 d, más nuevo ≈ 10,4 d; ≥ 3 fechas de creación) pero repartidos en 3 ofertas distintas («PACK OFFICE» ×7, «+328 ya compraron / Descargas» ×5, «IA para Docentes + Certificación» ×2) y la API no trae el copy → no hay una oferta con cohorte 10; re-medir 2027-01-05 (¿«+328 Descargas» es el mismo Pack Office?; molde Office Fácil, modelable).
+- Vekino (1393987453800008): «La guía visual de activos para tu cabina» ≥ 26 ads, todos ≤ 4 d (ARS/USD), cohorte 0 → re-medir 2027-01-05 (nicho sin identificar: ¿cabina de estética o aviación?).
+- C-Ingeniería (837918803252851, PE): «Todo el RNE Ilustrado · 66 Manuales · S/ 49» + Ley 32069 + Excel, 20 activos, más viejo ≈ 4,7 d → cohorte 0; re-medir 2027-01-05 (S/ 49; mezcla cursos en vivo = no entra).
+- Excelentia Academy (105844450952711, USD): «Plantillas ISO 9001/14001/27001/45001/37001 + Megapack de 5 ISO» 17 activos, todos ≤ 2,9 d → re-medir 2027-01-05.
+- Tu Aula Digital (404787432725802): 19 ads «ÚLTIMOS CUPOS» (cupos → cae el test del copy).
+- DigitalShop (112053687360360, BO): 10 ads en 7 SKUs de salud (fisioterapia, farmacología, residencia), máx 2 por oferta → catálogo; molde salud ya testeado.
+- Todo ≤ 4 d: TodoAprende (MX, 13 ads), El Rincón de Mamá (PE, «+150 calendarios 2027», 8 ads, más viejo ≈ 4,3 d), Anilva (plantillas de tesis, 2 ads), Escala Digital («Pack profesional 3 en 1», 2 ads).
+- Ruido: novelas/short-dramas (Romance Novel, Novel Nest), Alibaba, Estudio Fotografico (fotografía hobby = excluido, ignorado).
+
 ### 🎯 «Mega Pack Profesor de <asignatura> 2027» (packs de planificación y clases para docentes de secundaria técnica, una asignatura por pack) — CMDigital 🇦🇷 · `carpetas-docentes-2027-hispano` · 2027-01-01 (tarde) · sesión ES
 - **Qué es:** línea de packs digitales por asignatura («Mega Pack Profesor de Turismo / Sociología / Educación Artística / Economía y Administración / Automatización y PLC 2027», más Informática y Python): planificación anual + clases + recursos para el docente; precio y formato de entrega no verificados (moneda del ad USD). Ojo: la misma página también vende packs de oficios/reparaciones (excluido) que no cuentan.
 - **Por qué es ganador:** cohorte 30 / 30 activos de la línea docente, de un solo page_id (página con 87 est.; búsqueda acotada a `Mega Pack Profesor 2027`) · más viejo ≈ 29 d, más nuevo ≈ 10 d · ≥ 3 fechas distintas de creación en cada asignatura y lotes desde hace ≈ 4 semanas (operador vivo) · solo AR (0 en MX). Riesgo: catálogo multi-SKU, máx ≈ 6 ads por asignatura (Turismo) — mismo molde que Mapas Visuais (🟡 auditor).
