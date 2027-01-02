@@ -26,6 +26,24 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+**Señales del día BR (2027-01-02)**
+- Larissa M → «Materiais premium HOF» (100994798301898): 24 / 45 con 7+ d, 13 fechas, una oferta (Kit HOF); ya tiene ficha `kit-documentos-hof-estetica` → solo señal: sigue viva, 21 ads nuevos 12-27 → 01-01.
+- Mapas Visuais & ilustrados (1316538911539485): ≥ 27 / 50 (piso, ≈ 93 est.); catálogo «100 X» multi-nicho, la mayor oferta (31 ads, cohorte 10) sin producto identificable; en descartados por catálogo → señal.
+- MZ Materiais (844848748719291): 20 / 25; nutrición visual R$ 3,90 con 13 de cohorte, pero molde «láminas visuales de estudio para salud» ya probado por el dueño + multi-tema; 5 ads nuevos de manualidades/cocina (excluidos) → señal.
+- Estudos Visuais & Ilustrado (1320611344463908): ≥ 15 / 50 (118 est.), ninguna oferta con más de 3 de cohorte; catálogo rotativo con nichos excluidos → señal.
+- Zariv (1379938228537722): 16 / 16 pero los 16 creados el 12-20 en 50 s, sin ads nuevos hace 13 d → posible zombi, no tarjeta.
+- Rafa Souza (754051071116622): 10 / 15 repartidos en 3 ofertas (5 / 3 / 2); licitaciones/ingeniería → no pasa por oferta.
+- Mapeia Estudos (1438804845971404): 2 / 22 (lote del 01-01), cruza 7 d ≈ 2027-01-08. Foco Resumos+ (110462758461712): 0 / 50, lote 12-31 → 01-01 (farmacología, ECG, obstetricia), cruza ≈ 2027-01-08.
+
+### 🎯 Anotações ilustradas para concursos (Biblioteconomia 300, Pedagogia 356, INSS 300… por carrera) — Vetor Concur 🇧🇷 · `mapas-mentais-concursos` · 2027-01-02 · sesión BR
+- **Qué es:** catálogo de cuadernos de «anotações ilustradas» por concurso/carrera (Biblioteconomia 2027 300 anotações, Caderno de Pedagogia 356, INSS 2027 300, Terapia Ocupacional 400; nuevos: Psicologia, Banco do Brasil, Arquivologia, GCM); precio no visible (molde del nicho R$ 17-20, aproximado).
+- **Por qué es ganador:** cohorte 7+ **≥ 17 / 50** visibles (piso; ≈ 73 est., la cola no vista es más vieja) de un solo page_id · 5 fechas de creación distintas (12-21 → 12-31), ads nuevos hasta ayer (operador vivo) · oferta mayor «Biblioteconomia 2027» 10 de cohorte.
+- **Qué hacer:** modelar «apuntes ilustrados por oposición/concorso» · destino **ES** (oposiciones por cuerpo: auxiliar, administrativo, bibliotecario) y **IT / FR** (concorsi, concours de la fonction publique) · ángulo «todo el temario en cuadernos visuales».
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=950384814834297
+- **Landing:** no verificada (el copy no trae URL); sin señal de persona ni cara en nombres de página ni títulos.
+- Score 2/4 (① ≈ 11 d el lote dominante, lote de 10 creado el mismo día; ④ sin verificar) · molde cercano a Método Mapeei (misma bandeja) y catálogo multi-SKU: decide el dueño · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (verificar en la PC antes de decidir). Longevidad por API.
+
 **Señales del día BR (2027-01-01 tarde)**
 - Estudos Visuais & Ilustrado (1320611344463908): cruzó la vara, ≥ 14 / 118 (50 visibles; máx 6 por oferta; CRAS, Motobombas, Desenho Mecânico, Nova CPA…); catálogo mixto con nichos excluidos y mismo molde que Mapas Visuais (🟡) → no tarjeta; decide el dueño.
 - Especialistavilhena (1256106467591044): 161 activos, ≥ 22 con 7+ d repartidos en 6 temas (alternadores, elétrica residencial, ⭐(5.7) de ≈ 46 d, Python); factoría «100 Mapas Visuais R$ 5,90», mucho obra-y-taller (excluido) → no tarjeta.
