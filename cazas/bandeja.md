@@ -26,6 +26,21 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Atlas visuales «Tempo a Tempo / em Mapas» por especialidad (odonto, estética, AutoCAD, QGIS) — O Neto Nerd 🇧🇷 · `pdf-visual-R$3,90-multisku` · 2027-01-01 · sesión BR
+- **Qué es:** catálogo de atlas/guías visuales en PDF por especialidad (Endodontia, Anestesia Odontológica, Colorimetria Capilar, Pontos-Gatilho y Dor Referida, AutoCAD/QGIS/Georreferenciamento «em Mapas», Instrumentação, Fonema por Fonema); precio no visible (molde del nicho R$ 5,90-29,90, aproximado).
+- **Por qué es ganador:** cohorte 7+ **≥ 22 / 70** activos de un solo page_id (piso: 50 visibles) · máx 5 por oferta · ≥ 8 fechas de creación, el último lote de hoy (operador vivo) · más viejo visible ≈ 14 d · sin ads de 30+ d.
+- **Qué hacer:** modelar un atlas de un nicho NO excluido (colorimetría capilar, puntos gatillo, endodoncia) en formato «ficha por página» · destino sugerido **ES / IT / FR / RO** · ángulo «consultalo en 10 segundos, con dibujos».
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1180261625179431
+- **Landing:** no verificada (el API no trae URL).
+- Score 1/4 (④ sin verificar; catálogo multi-SKU, mismo molde que Mapas Visuais 🟡; «O Neto Nerd» puede ser persona: revisar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (verificar en la PC antes de decidir). Longevidad por API.
+
+**Señales del día BR (2027-01-01 tarde)**
+- Estudos Visuais & Ilustrado (1320611344463908): cruzó la vara, ≥ 14 / 118 (50 visibles; máx 6 por oferta; CRAS, Motobombas, Desenho Mecânico, Nova CPA…); catálogo mixto con nichos excluidos y mismo molde que Mapas Visuais (🟡) → no tarjeta; decide el dueño.
+- Especialistavilhena (1256106467591044): 161 activos, ≥ 22 con 7+ d repartidos en 6 temas (alternadores, elétrica residencial, ⭐(5.7) de ≈ 46 d, Python); factoría «100 Mapas Visuais R$ 5,90», mucho obra-y-taller (excluido) → no tarjeta.
+- Roberto Ferreira (1043057118894960): «Código de Trânsito explicado R$ 10», cohorte ≈ 2, ads ≤ 6,5 d; Materia Nova (pavimentos, 9 ads de hoy) y Eletricista Residencial (obra-y-taller): ruido.
+
+
 ### 🎯 Cadernos ilustrados de estudio por carrera (saúde y concursos) — Br Concursos 🇧🇷 · `mapas-mentais-concursos` · 2027-01-01 · sesión BR
 - **Qué es:** catálogo de «Caderno Ilustrado / 400 anotações ilustradas» por carrera (Enfermagem, Farmacologia «colorindo +200 páginas», Medicina Veterinária, Fisioterapia, Análises Clínicas…); PDF de repaso visual, precio no visible (molde del nicho R$ 10-40, aproximado).
 - **Por qué es ganador:** cohorte 7+ **≥ 17 / 81** activos de un solo page_id (piso: API corta en 50) · máx ≈ 8 por oferta (Enfermagem 8, Farmacologia 5, Vet 3) · creados en ≥ 6 fechas, el último ≈ 1,3 d (operador vivo) · más viejo ≈ 20 d · hermana Vetor Concur con la misma plantilla (83 activos, Pedagogia 7 de ≈ 10,7 d; no se suma).
