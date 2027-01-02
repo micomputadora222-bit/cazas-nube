@@ -75,3 +75,4 @@
 ## [2027-01-01] caza-auto | ES C operadores re-medición operadores ES → 0 candidatos a bandeja
 ## [2027-01-01] caza-auto | BR B perforar mapas-mentais-concursos → 2 candidatos a bandeja
 ## [2027-01-01] caza-auto | EU B perforar infografias-una-idea-una-imagen-hk (Hong Kong) → 1 candidato a bandeja
+## [2027-01-01] caza-auto | ES B perforar carpetas-docentes-2027-hispano (tarde) → 1 candidato a bandeja

@@ -250,6 +250,21 @@ BR 2026-12-23 (tarde): nada que pase la vara; se barrió `mapas mentais concurso
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Mega Pack Profesor de <asignatura> 2027» (packs de planificación y clases para docentes de secundaria técnica, una asignatura por pack) — CMDigital 🇦🇷 · `carpetas-docentes-2027-hispano` · 2027-01-01 (tarde) · sesión ES
+- **Qué es:** línea de packs digitales por asignatura («Mega Pack Profesor de Turismo / Sociología / Educación Artística / Economía y Administración / Automatización y PLC 2027», más Informática y Python): planificación anual + clases + recursos para el docente; precio y formato de entrega no verificados (moneda del ad USD). Ojo: la misma página también vende packs de oficios/reparaciones (excluido) que no cuentan.
+- **Por qué es ganador:** cohorte 30 / 30 activos de la línea docente, de un solo page_id (página con 87 est.; búsqueda acotada a `Mega Pack Profesor 2027`) · más viejo ≈ 29 d, más nuevo ≈ 10 d · ≥ 3 fechas distintas de creación en cada asignatura y lotes desde hace ≈ 4 semanas (operador vivo) · solo AR (0 en MX). Riesgo: catálogo multi-SKU, máx ≈ 6 ads por asignatura (Turismo) — mismo molde que Mapas Visuais (🟡 auditor).
+- **Qué hacer:** modelar el molde «Mega Pack Profesor de X» con un pack por asignatura (planificación + secuencia de clases + recursos imprimibles), empezando por 1-2 asignaturas de formación profesional · destino: España (ES) (FP / ESO), luego IT y FR · ángulo: «de improvisar a seguir una ruta clara» / «tu 2027 organizado».
+- **Ads Library:** [CMDigital (AR)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=962417550298160)
+- **Landing:** no verificada desde la nube (la API no trae URL): verificar en la PC embudo, precio y si es descarga o WhatsApp.
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2027-01-01-es-perforar-carpetas-docentes-2027-hispano-tarde.md`.
+
+**Señales del día ES (2027-01-01 tarde)**
+- Biblioteca Digital PRO (1250687791451242, MX): 14 / 14 con 7+ d pero el más nuevo tiene ≈ 73 d y ninguno en 30 d → posible zombi, no pasa (docentes: programa analítico secundaria, agenda directiva).
+- Kit Digital (433531919848589, CL): 12 activos, 8 de «Planificaciones 2027 listas» creados hace ≈ 4,9 d (cumplen 7 d el 2027-01-04; embudo WA parcial) → re-medir 2027-01-04.
+- Creativa Store (1139007105961692, «+5420 / +15632 han comprado», USD): 3 / 13 con 7+ d, el resto ≤ 4,9 d → re-medir 2027-01-05.
+- Camlua Digital (BO, «Mega Pack IA para Docentes · 29 Bs»): 8 activos, 0 con 7+ d (más viejo ≈ 6,3 d; lote vence 7 d el 2027-01-02); Recursos Digitales (AR, agenda docente $3.900-14.900) 0 / 3; Guía del docente (MX) 1 / 3; Materiales Miss Josyu 5 (MX, ≤ 5 ads).
+
 ES 2027-01-01: nada que pase la vara; se re-midieron Digital nova (0/6), Mis Plantillas Premium (0/50, ≤ 2,3 d → re-medir 2027-01-03), La Casa de la MTC (0 ACTIVE), Tienda Digital PE (34/34 pero oferta «OFERTA» no identificable), Adrián Gallego (3/15), Escuela del Oficio (≈ 21/50 repartido en ≥ 6 ofertas, catálogo) y Aprende en casa (oferta n/i + manualidades).
 
 ### 🎯 200 Mapas Visuales de Neuropsicología (fichas/mapas PDF de estudio) — Mente Académica 🇲🇽 · `mapas-mentales-multitema-ES` · 2026-12-31 (tarde) · sesión ES
